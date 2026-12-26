@@ -130,7 +130,7 @@ def emu(iso, out, steps, extra):
     (out / "route.txt").write_text(route(steps), encoding="utf-8")
     cmd = [sys.executable, "-X", "utf8", str(ROOT / "tools/skill.py"), "emu.py", str(iso), "--out", str(out),
            "--route", str(out / "route.txt"), *extra]
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     if r.returncode:
         raise RuntimeError(f"emu.py exit {r.returncode}: {r.stdout[-800:]} {r.stderr[-800:]}")
     return r.stdout

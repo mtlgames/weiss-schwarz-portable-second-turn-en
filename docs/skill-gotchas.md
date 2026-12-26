@@ -40,3 +40,5 @@
   reachable modes); one of 130 entries was wrong and only a faded frame showed it.
 - graphics.md §Edit: a sprite's box hides slanted and stepped edges: rasterise the model's triangles before widening a label
   ("Hand" lost its d in most skins and left a stray letter in the neighbouring mesh).
+- pipeline.md §Checks: a harness may start the check with an invalid stdin handle: on Windows `subprocess.run` with captured
+  output then dies with WinError 6. Pass `stdin=subprocess.DEVNULL` in every captured call of a gate script.

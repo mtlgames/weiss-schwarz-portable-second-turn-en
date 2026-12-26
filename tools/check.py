@@ -19,7 +19,8 @@ TEXT = [ROOT / f"tools/{x}.py" for x in ("batches", "reach", "textboxes", "revie
 
 def run(path):
     args = [str(path), "check"] if path in TEXT else ["-m", "pytest", "-q", str(path)]
-    r = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT,
+    # stdin: a harness may start us with an invalid stdin handle, which Windows can't pass on (WinError 6)
+    r = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, stdin=subprocess.DEVNULL,
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     return path, r.returncode, r.stdout + r.stderr
 
