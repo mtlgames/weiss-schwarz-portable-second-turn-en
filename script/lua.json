@@ -16,7 +16,7 @@
   {
    "id": "lua:7902f7bd",
    "jp": "追加パワー：",
-   "en": "",
+   "en": "Added power:",
    "box": "lua",
    "at": [
     "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 44"
@@ -25,7 +25,7 @@
   {
    "id": "lua:5c58914b",
    "jp": "追加ソウル：",
-   "en": "",
+   "en": "Added soul:",
    "box": "lua",
    "at": [
     "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 47"
@@ -34,7 +34,7 @@
   {
    "id": "lua:1799aebd",
    "jp": "追加レベル：",
-   "en": "",
+   "en": "Added level:",
    "box": "lua",
    "at": [
     "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 49"
@@ -43,7 +43,7 @@
   {
    "id": "lua:93127ed7",
    "jp": "追加特徴：",
-   "en": "",
+   "en": "Added traits:",
    "box": "lua",
    "at": [
     "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 51"
@@ -52,7 +52,7 @@
   {
    "id": "lua:033c75f0",
    "jp": "追加能力：",
-   "en": "",
+   "en": "Added abilities:",
    "box": "lua",
    "at": [
     "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 70"
@@ -929,7 +929,7 @@
   {
    "id": "lua:652612f3",
    "jp": "マイペースあずさ",
-   "en": "My-Pace Azusa",
+   "en": "Azusa at Her Own Pace",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0132.LUA 0 36"
@@ -1112,7 +1112,7 @@
   {
    "id": "lua:90912f38",
    "jp": "生徒会",
-   "en": "",
+   "en": "Student Council",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0226.LUA 0 29",
@@ -1570,7 +1570,7 @@
   {
    "id": "lua:59046023",
    "jp": "マルチアーティスト絵理",
-   "en": "Multi-Artist Eri",
+   "en": "Versatile Artist Eri",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0458.LUA 0 29"
@@ -1637,7 +1637,7 @@
   {
    "id": "lua:c2eaba59",
    "jp": "異時間同位体 みくる＆みくる（大）",
-   "en": "Time Selves, Mikuru & Mikuru (Adult)",
+   "en": "Time Twins, Mikuru & Mikuru (Adult)",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0476.LUA 0 36"
@@ -1754,7 +1754,7 @@
   {
    "id": "lua:f5e5684a",
    "jp": "チャイナドレスの長門",
-   "en": "Nagato in a China Dress",
+   "en": "Nagato in a Cheongsam",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0534.LUA 0 36"
@@ -1765,7 +1765,7 @@
   {
    "id": "lua:074948bf",
    "jp": "“スリーカード”トゥエンティ",
-   "en": "“Three of a Kind” Twenty",
+   "en": "“Three Cards” Twenty",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 28"
@@ -1776,7 +1776,7 @@
   {
    "id": "lua:df8a64aa",
    "jp": "“スリーカード”ストーンリバー",
-   "en": "“Three of a Kind” Stone River",
+   "en": "“Three Cards” Stone River",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 30"
@@ -1787,7 +1787,7 @@
   {
    "id": "lua:64dd758b",
    "jp": "“スリーカード”ラット",
-   "en": "“Three of a Kind” Rat",
+   "en": "“Three Cards” Rat",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 31"
@@ -3063,7 +3063,7 @@
   {
    "id": "lua:d92113ac",
    "jp": "八重歯",
-   "en": "Snaggletooth",
+   "en": "Fangs",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 175",

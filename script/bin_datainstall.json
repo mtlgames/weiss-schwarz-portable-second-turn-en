@@ -6,25 +6,25 @@
   {
    "id": "bin:datainstall:1:3",
    "jp": "ヴァイスシュヴァルツ ポータブル",
-   "en": "",
+   "en": "Weiss Schwarz Portable",
    "box": "datainstall.1"
   },
   {
    "id": "bin:datainstall:1:4",
    "jp": "インストールデータ",
-   "en": "",
+   "en": "Install data",
    "box": "datainstall.1"
   },
   {
    "id": "bin:datainstall:1:5",
    "jp": "ヴァイスシュヴァルツ ポータブルの§インストールデータです。",
-   "en": "",
+   "en": "This is the install data for§Weiss Schwarz Portable.",
    "box": "datainstall.1"
   },
   {
    "id": "bin:datainstall:1:6",
    "jp": "インストールに失敗しました。§記憶メディアの空き容量が不足しています。§　§データインストールには§約700MB以上の空き容量が必要です。",
-   "en": "",
+   "en": "Installation failed.§There is not enough free space on the storage media.§　§Installing the data requires§about 700 MB or more of free space.",
    "box": "datainstall.1"
   }
  ]

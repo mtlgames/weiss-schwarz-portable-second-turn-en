@@ -6,55 +6,55 @@
   {
    "id": "bin:limited_menu:28:3",
    "jp": "８名のキャラクターと順に§ファイトします。§全てに勝利を収めたとき、§新たな扉が開かれるでしょう。",
-   "en": "",
+   "en": "Fight 8 characters in order.§When you have triumphed§over them all, a new door§will open before you.",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:4",
    "jp": "８名のさらなる強敵とファイト§していきます。§見事勝ち残ることができれば、§莫大な報酬があなたの手に。",
-   "en": "",
+   "en": "Fight 8 even stronger rivals.§If you can survive to the§end, a vast reward will§be yours.",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:5",
    "jp": "一度勝利したことのある相手を§選び、１戦勝負ができます。§通算勝利数によって、報酬が§増加します。",
-   "en": "",
+   "en": "Choose a rival you have§beaten before for a single§fight. The reward grows with§your total number of wins.",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:6",
    "jp": "デッキの編集ができます。§本編から持ち込んだデッキの§情報は上書きされます。",
-   "en": "",
+   "en": "Edit your decks.§Deck data brought over from§the main game will be§overwritten.",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:7",
    "jp": "[ea54]決定[ea5c][ea5d]セーブ",
-   "en": "",
+   "en": "[ea54]OK[ea5c][ea5d]Save",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:8",
    "jp": "セーブデータがありません＃この限定版をプレイするには＃本編のセーブデータが必要です",
-   "en": "",
+   "en": "There is no save data＃To play this limited edition, you need＃save data from the main game",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:9",
    "jp": "記録メディアが見つかりません＃この限定版をプレイするには＃本編のセーブデータが必要です",
-   "en": "",
+   "en": "No storage media was found＃To play this limited edition, you need＃save data from the main game",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:10",
    "jp": "セーブデータが壊れています＃この限定版をプレイするには＃本編のセーブデータが必要です",
-   "en": "",
+   "en": "The save data is corrupted＃To play this limited edition, you need＃save data from the main game",
    "box": "limited_menu.28"
   },
   {
    "id": "bin:limited_menu:28:11",
    "jp": "セーブデータの読み込みに失敗しました＃この限定版をプレイするには＃本編のセーブデータが必要です",
-   "en": "",
+   "en": "Failed to load the save data＃To play this limited edition, you need＃save data from the main game",
    "box": "limited_menu.28"
   }
  ]

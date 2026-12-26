@@ -12,13 +12,13 @@
   {
    "id": "bin:network_menu:1:4",
    "jp": "スタンダード",
-   "en": "",
+   "en": "Standard",
    "box": "network_menu.1"
   },
   {
    "id": "bin:network_menu:1:5",
    "jp": "[ea54]決定[ea55]戻る",
-   "en": "",
+   "en": "[ea54]OK[ea55]Back",
    "box": "network_menu.1"
   },
   {
@@ -132,13 +132,13 @@
   {
    "id": "bin:network_menu:1:25",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "network_menu.1"
   },
   {
    "id": "bin:network_menu:1:26",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "network_menu.1"
   },
   {

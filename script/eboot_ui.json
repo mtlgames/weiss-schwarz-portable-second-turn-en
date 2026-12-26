@@ -3,35 +3,35 @@
   {
    "id": "eb:109998",
    "jp": "記録メディアが見つかりません。\nインストールデータの読み込みを中止し\nＵＭＤ",
-   "en": "",
+   "en": "No storage media was found.\nLoading of the install data will stop,\nand the game will load from the UMD",
    "box": "eboot.ui",
    "slot": 75
   },
   {
    "id": "eb:1099e4",
    "jp": "インストールデータが壊れています。\nデータインストールし直して下さい。\nインストールデータの読み込みを中止し\nＵＭＤ",
-   "en": "",
+   "en": "The install data is corrupted.\nPlease install the data again.\nLoading of the install data will stop,\nand the game will load from the UMD",
    "box": "eboot.ui",
    "slot": 115
   },
   {
    "id": "eb:109a58",
    "jp": "インストールデータが見つかりません。\nインストールデータの読み込みを中止し\nＵＭＤ",
-   "en": "",
+   "en": "The install data was not found.\nLoading of the install data will stop,\nand the game will load from the UMD",
    "box": "eboot.ui",
    "slot": 83
   },
   {
    "id": "eb:109aac",
    "jp": "インストールデータの読み込みに失敗しました。\nインストールデータの読み込みを中止し\nＵＭＤ",
-   "en": "",
+   "en": "Failed to load the install data.\nLoading of the install data will stop,\nand the game will load from the UMD",
    "box": "eboot.ui",
    "slot": 91
   },
   {
    "id": "eb:109b08",
    "jp": "読み込みに切り替えます。\n\nデータインストール設定をOFFにしました。",
-   "en": "",
+   "en": " instead.\n\nThe data install setting is now OFF.",
    "box": "eboot.ui",
    "slot": 71
   },

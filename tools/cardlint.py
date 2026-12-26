@@ -21,6 +21,7 @@ KEYWORDS = {"応援": "ASSIST", "記憶": "RECOLLECTION", "経験": "EXPERIENCE"
             "絆／": "BOND/", "チェンジ": "CHANGE", "アラーム": "ALARM", "助太刀": "BACKUP"}
 # 愛 is a trait (Love) and, in these scripts, a character (Ai) searched in card names
 AS_NAME = {"愛": ("Ai", {f"LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT{n}.LUA" for n in ("0440", "0442", "0445", "0449", "0457")})}
+CONDENSED = {"Student Council", "Shrine Maiden", "Phantom Thief", "Womenswear", "Brigade Chief"}    # traits wider than their plate: bfont.condense
 NOT_NAMES = {"なし", "☆射", "☆戻", "溜", "拾", "引", "宝", "元気", *KEYWORDS}
 TRAIT = re.compile("《([^》]*)》")
 NAME = re.compile("「([^」]*)」")
@@ -82,8 +83,9 @@ class Cards:
         if box == "card.name":
             out += self.name_problems(jp, en, strict)
         if box == "card.ability":
+            bare = re.sub("(?<!／)「[^」]*」|アンコールステップ", "", jp)        # not a card's name, not the encore step
             for j, k in KEYWORDS.items():
-                if (j in jp) != (k in en):
+                if (j in bare) != (k in en):
                     out.append(f"keyword {j} -> {k}: " + ("missing" if j in jp else "not in the Japanese"))
             if re.search("[０-９Ｘ＋－：／（）]", en):
                 out.append("full-width characters")

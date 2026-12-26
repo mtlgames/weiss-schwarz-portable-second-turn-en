@@ -6,619 +6,619 @@
   {
    "id": "bin:deck:0:4",
    "jp": "なのはトライアル",
-   "en": "",
+   "en": "Nanoha Trial",
    "box": "deck.0"
   },
   {
    "id": "bin:deck:1:4",
    "jp": "ハルヒトライアル",
-   "en": "",
+   "en": "Haruhi Trial",
    "box": "deck.1"
   },
   {
    "id": "bin:deck:2:4",
    "jp": "超電磁砲トライアル",
-   "en": "",
+   "en": "Railgun Trial",
    "box": "deck.2"
   },
   {
    "id": "bin:deck:3:4",
    "jp": "ＡＢ＆クドトライアル",
-   "en": "",
+   "en": "AB & Kud Trial",
    "box": "deck.3"
   },
   {
    "id": "bin:deck:4:4",
    "jp": "ｉＭ＠Ｓトライアル",
-   "en": "",
+   "en": "iM@S Trial",
    "box": "deck.4"
   },
   {
    "id": "bin:deck:5:4",
    "jp": "Ｆａｔｅトライアル",
-   "en": "",
+   "en": "Fate Trial",
    "box": "deck.5"
   },
   {
    "id": "bin:deck:6:4",
    "jp": "ミルキィトライアル",
-   "en": "",
+   "en": "Milky Trial",
    "box": "deck.6"
   },
   {
    "id": "bin:deck:7:4",
    "jp": "マクロスＦトライアル",
-   "en": "",
+   "en": "Macross F Trial",
    "box": "deck.7"
   },
   {
    "id": "bin:deck:8:4",
    "jp": "第１講座用",
-   "en": "",
+   "en": "For Lesson 1",
    "box": "deck.8"
   },
   {
    "id": "bin:deck:9:4",
    "jp": "第２講座用",
-   "en": "",
+   "en": "For Lesson 2",
    "box": "deck.9"
   },
   {
    "id": "bin:deck:10:4",
    "jp": "第２講座用（体験版）",
-   "en": "",
+   "en": "For Lesson 2 (Demo)",
    "box": "deck.10"
   },
   {
    "id": "bin:deck:11:4",
    "jp": "第３講座自分　製品版",
-   "en": "",
+   "en": "Lesson 3 You (Full)",
    "box": "deck.11"
   },
   {
    "id": "bin:deck:12:4",
    "jp": "第３講座相手　製品版",
-   "en": "",
+   "en": "Lesson 3 Rival (Full)",
    "box": "deck.12"
   },
   {
    "id": "bin:deck:13:4",
    "jp": "第３講座自分　体験版",
-   "en": "",
+   "en": "Lesson 3 You (Demo)",
    "box": "deck.13"
   },
   {
    "id": "bin:deck:14:4",
    "jp": "第３講座相手　体験版",
-   "en": "",
+   "en": "Lesson 3 Rival (Demo)",
    "box": "deck.14"
   },
   {
    "id": "bin:deck:15:4",
    "jp": "第４講座自分　製品版",
-   "en": "",
+   "en": "Lesson 4 You (Full)",
    "box": "deck.15"
   },
   {
    "id": "bin:deck:16:4",
    "jp": "第４講座相手　製品版",
-   "en": "",
+   "en": "Lesson 4 Rival (Full)",
    "box": "deck.16"
   },
   {
    "id": "bin:deck:17:4",
    "jp": "第４講座自分　体験版",
-   "en": "",
+   "en": "Lesson 4 You (Demo)",
    "box": "deck.17"
   },
   {
    "id": "bin:deck:18:4",
    "jp": "第４講座相手　体験版",
-   "en": "",
+   "en": "Lesson 4 Rival (Demo)",
    "box": "deck.18"
   },
   {
    "id": "bin:deck:19:4",
    "jp": "第５講座自分　製品版",
-   "en": "",
+   "en": "Lesson 5 You (Full)",
    "box": "deck.19"
   },
   {
    "id": "bin:deck:20:4",
    "jp": "第５講座相手　製品版",
-   "en": "",
+   "en": "Lesson 5 Rival (Full)",
    "box": "deck.20"
   },
   {
    "id": "bin:deck:21:4",
    "jp": "第５講座自分　体験版",
-   "en": "",
+   "en": "Lesson 5 You (Demo)",
    "box": "deck.21"
   },
   {
    "id": "bin:deck:22:4",
    "jp": "第５講座相手　体験版",
-   "en": "",
+   "en": "Lesson 5 Rival (Demo)",
    "box": "deck.22"
   },
   {
    "id": "bin:deck:23:4",
    "jp": "武器持つ英雄の超能力",
-   "en": "",
+   "en": "Armed Psychic Heroes",
    "box": "deck.23"
   },
   {
    "id": "bin:deck:24:4",
    "jp": "科学が生みしメカの王",
-   "en": "",
+   "en": "Mech King of Science",
    "box": "deck.24"
   },
   {
    "id": "bin:deck:25:4",
    "jp": "体験版Wサイドデッキ",
-   "en": "",
+   "en": "Demo W Side Deck",
    "box": "deck.25"
   },
   {
    "id": "bin:deck:26:4",
    "jp": "体験版Sサイドデッキ",
-   "en": "",
+   "en": "Demo S Side Deck",
    "box": "deck.26"
   },
   {
    "id": "bin:deck:27:4",
    "jp": "お姉さん尽くし",
-   "en": "",
+   "en": "All About Big Sisters",
    "box": "deck.27"
   },
   {
    "id": "bin:deck:28:4",
    "jp": "眼鏡っ娘は人類の宝",
-   "en": "",
+   "en": "Glasses Girls Are Gems",
    "box": "deck.28"
   },
   {
    "id": "bin:deck:29:4",
    "jp": "素敵なメイドいます",
-   "en": "",
+   "en": "We Have Lovely Maids",
    "box": "deck.29"
   },
   {
    "id": "bin:deck:30:4",
    "jp": "スーパー水着ビート",
-   "en": "",
+   "en": "Super Swimsuit Beat",
    "box": "deck.30"
   },
   {
    "id": "bin:deck:31:4",
    "jp": "獣人襲来",
-   "en": "",
+   "en": "Beastfolk Invasion",
    "box": "deck.31"
   },
   {
    "id": "bin:deck:32:4",
    "jp": "男をなめるなよ！",
-   "en": "",
+   "en": "Don't Mess with Men!",
    "box": "deck.32"
   },
   {
    "id": "bin:deck:33:4",
    "jp": "主役は強いんだ！",
-   "en": "",
+   "en": "The Leads Are Strong!",
    "box": "deck.33"
   },
   {
    "id": "bin:deck:34:4",
    "jp": "ツインテールに萌えろ",
-   "en": "",
+   "en": "Fall for the Twintails",
    "box": "deck.34"
   },
   {
    "id": "bin:deck:35:4",
    "jp": "ＴＤスペシャル",
-   "en": "",
+   "en": "TD Special",
    "box": "deck.35"
   },
   {
    "id": "bin:deck:36:4",
    "jp": "美しい金髪に魅かれて",
-   "en": "",
+   "en": "Lure of Lovely Blondes",
    "box": "deck.36"
   },
   {
    "id": "bin:deck:37:4",
    "jp": "赤単スペシャル",
-   "en": "",
+   "en": "Mono-Red Special",
    "box": "deck.37"
   },
   {
    "id": "bin:deck:38:4",
    "jp": "青単スペシャル",
-   "en": "",
+   "en": "Mono-Blue Special",
    "box": "deck.38"
   },
   {
    "id": "bin:deck:39:4",
    "jp": "黄単スペシャル",
-   "en": "",
+   "en": "Mono-Yellow Special",
    "box": "deck.39"
   },
   {
    "id": "bin:deck:40:4",
    "jp": "緑単スペシャル",
-   "en": "",
+   "en": "Mono-Green Special",
    "box": "deck.40"
   },
   {
    "id": "bin:deck:41:4",
    "jp": "効果なんて飾りだから",
-   "en": "",
+   "en": "Effects Are for Show",
    "box": "deck.41"
   },
   {
    "id": "bin:deck:42:4",
    "jp": "レベル３から本気出す",
-   "en": "",
+   "en": "Serious from Level 3",
    "box": "deck.42"
   },
   {
    "id": "bin:deck:43:4",
    "jp": "３０人いれば敵無し！",
-   "en": "",
+   "en": "Unbeatable with 30!",
    "box": "deck.43"
   },
   {
    "id": "bin:deck:44:4",
    "jp": "暑い季節に涼を呼ぶ",
-   "en": "",
+   "en": "Cooling Off in Summer",
    "box": "deck.44"
   },
   {
    "id": "bin:deck:45:4",
    "jp": "健康スポーツ少女系",
-   "en": "",
+   "en": "Healthy Sporty Girls",
    "box": "deck.45"
   },
   {
    "id": "bin:deck:46:4",
    "jp": "毎ターンがイベント！",
-   "en": "",
+   "en": "Every Turn's an Event!",
    "box": "deck.46"
   },
   {
    "id": "bin:deck:47:4",
    "jp": "白黒動物学園",
-   "en": "",
+   "en": "B&W Animal Academy",
    "box": "deck.47"
   },
   {
    "id": "bin:deck:48:4",
    "jp": "メカ！メカ！メカ！",
-   "en": "",
+   "en": "Mecha! Mecha! Mecha!",
    "box": "deck.48"
   },
   {
    "id": "bin:deck:49:4",
    "jp": "こいつら武器持ってる",
-   "en": "",
+   "en": "These Guys Are Armed",
    "box": "deck.49"
   },
   {
    "id": "bin:deck:50:4",
    "jp": "本から始まるバトル術",
-   "en": "",
+   "en": "Battle Arts from Books",
    "box": "deck.50"
   },
   {
    "id": "bin:deck:51:4",
    "jp": "集中していくよ！",
-   "en": "",
+   "en": "Let's Brainstorm!",
    "box": "deck.51"
   },
   {
    "id": "bin:deck:52:4",
    "jp": "チェンジ速攻！",
-   "en": "",
+   "en": "Change Rush!",
    "box": "deck.52"
   },
   {
    "id": "bin:deck:53:4",
    "jp": "決め手はＳＯＳ団！",
-   "en": "",
+   "en": "SOS Brigade Seals It!",
    "box": "deck.53"
   },
   {
    "id": "bin:deck:54:4",
    "jp": "このパワー強暴につき",
-   "en": "",
+   "en": "This Power Is Violent",
    "box": "deck.54"
   },
   {
    "id": "bin:deck:55:4",
    "jp": "超時空生徒会長　長門",
-   "en": "",
+   "en": "Star President Nagato",
    "box": "deck.55"
   },
   {
    "id": "bin:deck:56:4",
    "jp": "シンクロ双子パワー",
-   "en": "",
+   "en": "Synchro Twin Power",
    "box": "deck.56"
   },
   {
    "id": "bin:deck:57:4",
    "jp": "ＴＤヴァイス",
-   "en": "",
+   "en": "TD Weiss",
    "box": "deck.57"
   },
   {
    "id": "bin:deck:58:4",
    "jp": "名前のデッキ　Ｗ",
-   "en": "",
+   "en": "Name Deck W",
    "box": "deck.58"
   },
   {
    "id": "bin:deck:59:4",
    "jp": "少女乱舞",
-   "en": "",
+   "en": "Girls' Wild Dance",
    "box": "deck.59"
   },
   {
    "id": "bin:deck:60:4",
    "jp": "とある制服のビーツ",
-   "en": "",
+   "en": "Certain Uniform Beats",
    "box": "deck.60"
   },
   {
    "id": "bin:deck:61:4",
    "jp": "科学と魔法が交差する",
-   "en": "",
+   "en": "Science & Magic Cross",
    "box": "deck.61"
   },
   {
    "id": "bin:deck:62:4",
    "jp": "リリカル禁書目録",
-   "en": "",
+   "en": "Lyrical Index",
    "box": "deck.62"
   },
   {
    "id": "bin:deck:63:4",
    "jp": "赤単ヴァイス",
-   "en": "",
+   "en": "Mono-Red Weiss",
    "box": "deck.63"
   },
   {
    "id": "bin:deck:64:4",
    "jp": "青単ヴァイス",
-   "en": "",
+   "en": "Mono-Blue Weiss",
    "box": "deck.64"
   },
   {
    "id": "bin:deck:65:4",
    "jp": "黄単ヴァイス",
-   "en": "",
+   "en": "Mono-Yellow Weiss",
    "box": "deck.65"
   },
   {
    "id": "bin:deck:66:4",
    "jp": "緑単ヴァイス",
-   "en": "",
+   "en": "Mono-Green Weiss",
    "box": "deck.66"
   },
   {
    "id": "bin:deck:67:4",
    "jp": "ヴァイスの実力",
-   "en": "",
+   "en": "Weiss's True Power",
    "box": "deck.67"
   },
   {
    "id": "bin:deck:68:4",
    "jp": "ハルヒエクストリーム",
-   "en": "",
+   "en": "Haruhi Extreme",
    "box": "deck.68"
   },
   {
    "id": "bin:deck:69:4",
    "jp": "なのはブレイカー",
-   "en": "",
+   "en": "Nanoha Breaker",
    "box": "deck.69"
   },
   {
    "id": "bin:deck:70:4",
    "jp": "《科学》実験の時間",
-   "en": "",
+   "en": "《Science》 Lab Time",
    "box": "deck.70"
   },
   {
    "id": "bin:deck:71:4",
    "jp": "双子じゃないクローン",
-   "en": "",
+   "en": "Clones, Not Twins",
    "box": "deck.71"
   },
   {
    "id": "bin:deck:72:4",
    "jp": "ＴＤシュヴァルツ",
-   "en": "",
+   "en": "TD Schwarz",
    "box": "deck.72"
   },
   {
    "id": "bin:deck:73:4",
    "jp": "名前のデッキ　Ｓ",
-   "en": "",
+   "en": "Name Deck S",
    "box": "deck.73"
   },
   {
    "id": "bin:deck:74:4",
    "jp": "男装　Ｘ　女装",
-   "en": "",
+   "en": "Drag Kings X Queens",
    "box": "deck.74"
   },
   {
    "id": "bin:deck:75:4",
    "jp": "「愛」入ってます",
-   "en": "",
+   "en": "Contains \"Ai\"",
    "box": "deck.75"
   },
   {
    "id": "bin:deck:76:4",
    "jp": "マネージャー付デッキ",
-   "en": "",
+   "en": "Deck with a Manager",
    "box": "deck.76"
   },
   {
    "id": "bin:deck:77:4",
    "jp": "アイドルの座をかけて",
-   "en": "",
+   "en": "For the Idol's Throne",
    "box": "deck.77"
   },
   {
    "id": "bin:deck:78:4",
    "jp": "赤単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Red Schwarz",
    "box": "deck.78"
   },
   {
    "id": "bin:deck:79:4",
    "jp": "青単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Blue Schwarz",
    "box": "deck.79"
   },
   {
    "id": "bin:deck:80:4",
    "jp": "黄単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Yellow Schwarz",
    "box": "deck.80"
   },
   {
    "id": "bin:deck:81:4",
    "jp": "緑単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Green Schwarz",
    "box": "deck.81"
   },
   {
    "id": "bin:deck:82:4",
    "jp": "シュヴァルツの実力",
-   "en": "",
+   "en": "Schwarz's True Power",
    "box": "deck.82"
   },
   {
    "id": "bin:deck:83:4",
    "jp": "ネコミミアイドル士郎",
-   "en": "",
+   "en": "Cat-Eared Idol Shirou",
    "box": "deck.83"
   },
   {
    "id": "bin:deck:84:4",
    "jp": "武器王になる！",
-   "en": "",
+   "en": "I'll Be Weapon King!",
    "box": "deck.84"
   },
   {
    "id": "bin:deck:85:4",
    "jp": "タイトル混ざる音楽会",
-   "en": "",
+   "en": "Mixed-Title Concert",
    "box": "deck.85"
   },
   {
    "id": "bin:deck:86:4",
    "jp": "何事も経験！",
-   "en": "",
+   "en": "Experience Everything!",
    "box": "deck.86"
   },
   {
    "id": "bin:deck:87:4",
    "jp": "バジュラの逆襲",
-   "en": "",
+   "en": "The Vajra Strike Back",
    "box": "deck.87"
   },
   {
    "id": "bin:deck:88:4",
    "jp": "ｉＭ＠Ｓオールスター",
-   "en": "",
+   "en": "iM@S All-Stars",
    "box": "deck.88"
   },
   {
    "id": "bin:deck:89:4",
    "jp": "ＳＳＳオペレーション",
-   "en": "",
+   "en": "SSS Operation",
    "box": "deck.89"
   },
   {
    "id": "bin:deck:90:4",
    "jp": "キョンと仲間たち",
-   "en": "",
+   "en": "Kyon and Friends",
    "box": "deck.90"
   },
   {
    "id": "bin:deck:91:4",
    "jp": "とある当麻の禁書目録",
-   "en": "",
+   "en": "A Certain Toma's Index",
    "box": "deck.91"
   },
   {
    "id": "bin:deck:92:4",
    "jp": "怪盗帝国",
-   "en": "",
+   "en": "Phantom Thief Empire",
    "box": "deck.92"
   },
   {
    "id": "bin:deck:93:4",
    "jp": "機動六課と戦う者たち",
-   "en": "",
+   "en": "Riot Force 6 & Its Foes",
    "box": "deck.93"
   },
   {
    "id": "bin:deck:94:4",
    "jp": "響け！９６１プロの歌",
-   "en": "",
+   "en": "Sing Out, 961 Pro!",
    "box": "deck.94"
   },
   {
    "id": "bin:deck:95:4",
    "jp": "ハートキャッチみくる",
-   "en": "",
+   "en": "HeartCatch Mikuru",
    "box": "deck.95"
   },
   {
    "id": "bin:deck:96:4",
    "jp": "闇の書関係者がここに",
-   "en": "",
+   "en": "Book of Darkness Crew",
    "box": "deck.96"
   },
   {
    "id": "bin:deck:97:4",
    "jp": "歌う２人の歌姫",
-   "en": "",
+   "en": "Two Singing Divas",
    "box": "deck.97"
   },
   {
    "id": "bin:deck:98:4",
    "jp": "巨人少女注意報",
-   "en": "",
+   "en": "Giant Girl Warning",
    "box": "deck.98"
   },
   {
    "id": "bin:deck:99:4",
    "jp": "なのはA's　TD改",
-   "en": "",
+   "en": "Nanoha A's TD Custom",
    "box": "deck.99"
   },
   {
    "id": "bin:deck:100:4",
    "jp": "フェイトとアルフの絆",
-   "en": "",
+   "en": "Fate and Arf's Bond",
    "box": "deck.100"
   },
   {
    "id": "bin:deck:101:4",
    "jp": "ぶち抜け！ブレイカー",
-   "en": "",
+   "en": "Bust Through! Breaker",
    "box": "deck.101"
   },
   {
    "id": "bin:deck:102:4",
    "jp": "ハルヒ　TD改",
-   "en": "",
+   "en": "Haruhi TD Custom",
    "box": "deck.102"
   },
   {
@@ -631,847 +631,847 @@
   {
    "id": "bin:deck:104:4",
    "jp": "ミラクルＳＯＳ",
-   "en": "",
+   "en": "Miracle SOS",
    "box": "deck.104"
   },
   {
    "id": "bin:deck:105:4",
    "jp": "超電磁砲　ＴＤ改",
-   "en": "",
+   "en": "Railgun TD Custom",
    "box": "deck.105"
   },
   {
    "id": "bin:deck:106:4",
    "jp": "がんばる風紀委員",
-   "en": "",
+   "en": "Hardworking Judgment",
    "box": "deck.106"
   },
   {
    "id": "bin:deck:107:4",
    "jp": "学園都市最強と妹達",
-   "en": "",
+   "en": "No. 1 and the Sisters",
    "box": "deck.107"
   },
   {
    "id": "bin:deck:108:4",
    "jp": "AB&クド　ＴＤ改",
-   "en": "",
+   "en": "AB & Kud TD Custom",
    "box": "deck.108"
   },
   {
    "id": "bin:deck:109:4",
    "jp": "女子寮生活物語",
-   "en": "",
+   "en": "Girls' Dorm Life Story",
    "box": "deck.109"
   },
   {
    "id": "bin:deck:110:4",
    "jp": "たっぷりかなで＆ゆり",
-   "en": "",
+   "en": "Lots of Kanade & Yuri",
    "box": "deck.110"
   },
   {
    "id": "bin:deck:111:4",
    "jp": "ｉＭ＠Ｓ　ＴＤ改",
-   "en": "",
+   "en": "iM@S TD Custom",
    "box": "deck.111"
   },
   {
    "id": "bin:deck:112:4",
    "jp": "愛＆舞＆ＭＥ",
-   "en": "",
+   "en": "Ai & Mai & ME",
    "box": "deck.112"
   },
   {
    "id": "bin:deck:113:4",
    "jp": "ｉＭ＠Ｓ　最優秀歌手",
-   "en": "",
+   "en": "iM@S Best Vocalist",
    "box": "deck.113"
   },
   {
    "id": "bin:deck:114:4",
    "jp": "Ｆａｔｅ　ＴＤ改",
-   "en": "",
+   "en": "Fate TD Custom",
    "box": "deck.114"
   },
   {
    "id": "bin:deck:115:4",
    "jp": "魔眼ライダー　桜",
-   "en": "",
+   "en": "Evil Eye Rider Sakura",
    "box": "deck.115"
   },
   {
    "id": "bin:deck:116:4",
    "jp": "騎士王☆凛",
-   "en": "",
+   "en": "King of Knights☆Rin",
    "box": "deck.116"
   },
   {
    "id": "bin:deck:117:4",
    "jp": "ミルキィ　ＴＤ改",
-   "en": "",
+   "en": "Milky TD Custom",
    "box": "deck.117"
   },
   {
    "id": "bin:deck:118:4",
    "jp": "いけ小衣！Ｇ４出動！",
-   "en": "",
+   "en": "Go, Kokoro! Go, G4!",
    "box": "deck.118"
   },
   {
    "id": "bin:deck:119:4",
    "jp": "ミルキィホームズ集合",
-   "en": "",
+   "en": "Milky Holmes Assemble",
    "box": "deck.119"
   },
   {
    "id": "bin:deck:120:4",
    "jp": "マクロスＦ　ＴＤ改",
-   "en": "",
+   "en": "Macross F TD Custom",
    "box": "deck.120"
   },
   {
    "id": "bin:deck:121:4",
    "jp": "ラブリーボンバー小隊",
-   "en": "",
+   "en": "Lovely Bomber Squad",
    "box": "deck.121"
   },
   {
    "id": "bin:deck:122:4",
    "jp": "１人に２人な関係",
-   "en": "",
+   "en": "Two-to-One Relations",
    "box": "deck.122"
   },
   {
    "id": "bin:deck:123:4",
    "jp": "レトロゲーム三昧",
-   "en": "",
+   "en": "Retro Games Galore",
    "box": "deck.123"
   },
   {
    "id": "bin:deck:124:4",
    "jp": "神を喰らう者",
-   "en": "",
+   "en": "God Eater",
    "box": "deck.124"
   },
   {
    "id": "bin:deck:125:4",
    "jp": "生まれた意味を知る",
-   "en": "",
+   "en": "Know Why I Was Born",
    "box": "deck.125"
   },
   {
    "id": "bin:deck:126:4",
    "jp": "母さんとアルフと私",
-   "en": "",
+   "en": "Mother, Arf and Me",
    "box": "deck.126"
   },
   {
    "id": "bin:deck:127:4",
    "jp": "対有機生命体用言語",
-   "en": "",
+   "en": "Words for Organic Life",
    "box": "deck.127"
   },
   {
    "id": "bin:deck:128:4",
    "jp": "一〇万三〇〇〇冊の書",
-   "en": "",
+   "en": "103,000 Grimoires",
    "box": "deck.128"
   },
   {
    "id": "bin:deck:129:4",
    "jp": "えきぞちっくなでっき",
-   "en": "",
+   "en": "An Exotic Deck",
    "box": "deck.129"
   },
   {
    "id": "bin:deck:130:4",
    "jp": "蒼い鳥を探して",
-   "en": "",
+   "en": "Seeking the Blue Bird",
    "box": "deck.130"
   },
   {
    "id": "bin:deck:131:4",
    "jp": "宝石魔術と錬鉄の英霊",
-   "en": "",
+   "en": "Gem Magic & Iron Hero",
    "box": "deck.131"
   },
   {
    "id": "bin:deck:132:4",
    "jp": "五感強化のトイズ",
-   "en": "",
+   "en": "Toys Boost All Senses",
    "box": "deck.132"
   },
   {
    "id": "bin:deck:133:4",
    "jp": "大切な想いを込めた歌",
-   "en": "",
+   "en": "A Heartfelt Song",
    "box": "deck.133"
   },
   {
    "id": "bin:deck:134:4",
    "jp": "これが私の全力全開！",
-   "en": "",
+   "en": "This Is My Full Power!",
    "box": "deck.134"
   },
   {
    "id": "bin:deck:135:4",
    "jp": "先手必勝！超デッキ！",
-   "en": "",
+   "en": "First Wins! Super Deck",
    "box": "deck.135"
   },
   {
    "id": "bin:deck:136:4",
    "jp": "ゲコ太ラブ",
-   "en": "",
+   "en": "Gekota Love",
    "box": "deck.136"
   },
   {
    "id": "bin:deck:137:4",
    "jp": "エンジェルプレイヤ－",
-   "en": "",
+   "en": "Angel Player",
    "box": "deck.137"
   },
   {
    "id": "bin:deck:138:4",
    "jp": "ＷＳですよ、ＷＳ!",
-   "en": "",
+   "en": "It's WS! WS!",
    "box": "deck.138"
   },
   {
    "id": "bin:deck:139:4",
    "jp": "聖杯戦争にかける決意",
-   "en": "",
+   "en": "Holy Grail War Resolve",
    "box": "deck.139"
   },
   {
    "id": "bin:deck:140:4",
    "jp": "動け！サイコキネシス",
-   "en": "",
+   "en": "Move! Psychokinesis",
    "box": "deck.140"
   },
   {
    "id": "bin:deck:141:4",
    "jp": "シェリルＯＮステージ",
-   "en": "",
+   "en": "Sheryl ON Stage",
    "box": "deck.141"
   },
   {
    "id": "bin:deck:143:10",
    "jp": "なのはトライアル",
-   "en": "",
+   "en": "Nanoha Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:11",
    "jp": "ハルヒトライアル",
-   "en": "",
+   "en": "Haruhi Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:12",
    "jp": "超電磁砲トライアル",
-   "en": "",
+   "en": "Railgun Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:13",
    "jp": "ＡＢ＆クドトライアル",
-   "en": "",
+   "en": "AB & Kud Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:14",
    "jp": "ｉＭ＠Ｓトライアル",
-   "en": "",
+   "en": "iM@S Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:15",
    "jp": "Ｆａｔｅトライアル",
-   "en": "",
+   "en": "Fate Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:16",
    "jp": "ミルキィトライアル",
-   "en": "",
+   "en": "Milky Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:17",
    "jp": "マクロスＦトライアル",
-   "en": "",
+   "en": "Macross F Trial",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:18",
    "jp": "第１講座用",
-   "en": "",
+   "en": "For Lesson 1",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:19",
    "jp": "第２講座用",
-   "en": "",
+   "en": "For Lesson 2",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:20",
    "jp": "第２講座用（体験版）",
-   "en": "",
+   "en": "For Lesson 2 (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:21",
    "jp": "第３講座自分　製品版",
-   "en": "",
+   "en": "Lesson 3 You (Full)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:22",
    "jp": "第３講座相手　製品版",
-   "en": "",
+   "en": "Lesson 3 Rival (Full)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:23",
    "jp": "第３講座自分　体験版",
-   "en": "",
+   "en": "Lesson 3 You (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:24",
    "jp": "第３講座相手　体験版",
-   "en": "",
+   "en": "Lesson 3 Rival (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:25",
    "jp": "第４講座自分　製品版",
-   "en": "",
+   "en": "Lesson 4 You (Full)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:26",
    "jp": "第４講座相手　製品版",
-   "en": "",
+   "en": "Lesson 4 Rival (Full)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:27",
    "jp": "第４講座自分　体験版",
-   "en": "",
+   "en": "Lesson 4 You (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:28",
    "jp": "第４講座相手　体験版",
-   "en": "",
+   "en": "Lesson 4 Rival (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:29",
    "jp": "第５講座自分　製品版",
-   "en": "",
+   "en": "Lesson 5 You (Full)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:30",
    "jp": "第５講座相手　製品版",
-   "en": "",
+   "en": "Lesson 5 Rival (Full)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:31",
    "jp": "第５講座自分　体験版",
-   "en": "",
+   "en": "Lesson 5 You (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:32",
    "jp": "第５講座相手　体験版",
-   "en": "",
+   "en": "Lesson 5 Rival (Demo)",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:33",
    "jp": "武器持つ英雄の超能力",
-   "en": "",
+   "en": "Armed Psychic Heroes",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:34",
    "jp": "科学が生みしメカの王",
-   "en": "",
+   "en": "Mech King of Science",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:35",
    "jp": "体験版Wサイドデッキ",
-   "en": "",
+   "en": "Demo W Side Deck",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:36",
    "jp": "体験版Sサイドデッキ",
-   "en": "",
+   "en": "Demo S Side Deck",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:37",
    "jp": "お姉さん尽くし",
-   "en": "",
+   "en": "All About Big Sisters",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:38",
    "jp": "眼鏡っ娘は人類の宝",
-   "en": "",
+   "en": "Glasses Girls Are Gems",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:39",
    "jp": "素敵なメイドいます",
-   "en": "",
+   "en": "We Have Lovely Maids",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:40",
    "jp": "スーパー水着ビート",
-   "en": "",
+   "en": "Super Swimsuit Beat",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:41",
    "jp": "獣人襲来",
-   "en": "",
+   "en": "Beastfolk Invasion",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:42",
    "jp": "男をなめるなよ！",
-   "en": "",
+   "en": "Don't Mess with Men!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:43",
    "jp": "主役は強いんだ！",
-   "en": "",
+   "en": "The Leads Are Strong!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:44",
    "jp": "ツインテールに萌えろ",
-   "en": "",
+   "en": "Fall for the Twintails",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:45",
    "jp": "ＴＤスペシャル",
-   "en": "",
+   "en": "TD Special",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:46",
    "jp": "美しい金髪に魅かれて",
-   "en": "",
+   "en": "Lure of Lovely Blondes",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:47",
    "jp": "赤単スペシャル",
-   "en": "",
+   "en": "Mono-Red Special",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:48",
    "jp": "青単スペシャル",
-   "en": "",
+   "en": "Mono-Blue Special",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:49",
    "jp": "黄単スペシャル",
-   "en": "",
+   "en": "Mono-Yellow Special",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:50",
    "jp": "緑単スペシャル",
-   "en": "",
+   "en": "Mono-Green Special",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:51",
    "jp": "効果なんて飾りだから",
-   "en": "",
+   "en": "Effects Are for Show",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:52",
    "jp": "レベル３から本気出す",
-   "en": "",
+   "en": "Serious from Level 3",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:53",
    "jp": "３０人いれば敵無し！",
-   "en": "",
+   "en": "Unbeatable with 30!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:54",
    "jp": "暑い季節に涼を呼ぶ",
-   "en": "",
+   "en": "Cooling Off in Summer",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:55",
    "jp": "健康スポーツ少女系",
-   "en": "",
+   "en": "Healthy Sporty Girls",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:56",
    "jp": "毎ターンがイベント！",
-   "en": "",
+   "en": "Every Turn's an Event!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:57",
    "jp": "白黒動物学園",
-   "en": "",
+   "en": "B&W Animal Academy",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:58",
    "jp": "メカ！メカ！メカ！",
-   "en": "",
+   "en": "Mecha! Mecha! Mecha!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:59",
    "jp": "こいつら武器持ってる",
-   "en": "",
+   "en": "These Guys Are Armed",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:60",
    "jp": "本から始まるバトル術",
-   "en": "",
+   "en": "Battle Arts from Books",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:61",
    "jp": "集中していくよ！",
-   "en": "",
+   "en": "Let's Brainstorm!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:62",
    "jp": "チェンジ速攻！",
-   "en": "",
+   "en": "Change Rush!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:63",
    "jp": "決め手はＳＯＳ団！",
-   "en": "",
+   "en": "SOS Brigade Seals It!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:64",
    "jp": "このパワー強暴につき",
-   "en": "",
+   "en": "This Power Is Violent",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:65",
    "jp": "超時空生徒会長　長門",
-   "en": "",
+   "en": "Star President Nagato",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:66",
    "jp": "シンクロ双子パワー",
-   "en": "",
+   "en": "Synchro Twin Power",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:67",
    "jp": "ＴＤヴァイス",
-   "en": "",
+   "en": "TD Weiss",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:68",
    "jp": "名前のデッキ　Ｗ",
-   "en": "",
+   "en": "Name Deck W",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:69",
    "jp": "少女乱舞",
-   "en": "",
+   "en": "Girls' Wild Dance",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:70",
    "jp": "とある制服のビーツ",
-   "en": "",
+   "en": "Certain Uniform Beats",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:71",
    "jp": "科学と魔法が交差する",
-   "en": "",
+   "en": "Science & Magic Cross",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:72",
    "jp": "リリカル禁書目録",
-   "en": "",
+   "en": "Lyrical Index",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:73",
    "jp": "赤単ヴァイス",
-   "en": "",
+   "en": "Mono-Red Weiss",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:74",
    "jp": "青単ヴァイス",
-   "en": "",
+   "en": "Mono-Blue Weiss",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:75",
    "jp": "黄単ヴァイス",
-   "en": "",
+   "en": "Mono-Yellow Weiss",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:76",
    "jp": "緑単ヴァイス",
-   "en": "",
+   "en": "Mono-Green Weiss",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:77",
    "jp": "ヴァイスの実力",
-   "en": "",
+   "en": "Weiss's True Power",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:78",
    "jp": "ハルヒエクストリーム",
-   "en": "",
+   "en": "Haruhi Extreme",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:79",
    "jp": "なのはブレイカー",
-   "en": "",
+   "en": "Nanoha Breaker",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:80",
    "jp": "《科学》実験の時間",
-   "en": "",
+   "en": "《Science》 Lab Time",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:81",
    "jp": "双子じゃないクローン",
-   "en": "",
+   "en": "Clones, Not Twins",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:82",
    "jp": "ＴＤシュヴァルツ",
-   "en": "",
+   "en": "TD Schwarz",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:83",
    "jp": "名前のデッキ　Ｓ",
-   "en": "",
+   "en": "Name Deck S",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:84",
    "jp": "男装　Ｘ　女装",
-   "en": "",
+   "en": "Drag Kings X Queens",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:85",
    "jp": "「愛」入ってます",
-   "en": "",
+   "en": "Contains \"Ai\"",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:86",
    "jp": "マネージャー付デッキ",
-   "en": "",
+   "en": "Deck with a Manager",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:87",
    "jp": "アイドルの座をかけて",
-   "en": "",
+   "en": "For the Idol's Throne",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:88",
    "jp": "赤単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Red Schwarz",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:89",
    "jp": "青単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Blue Schwarz",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:90",
    "jp": "黄単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Yellow Schwarz",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:91",
    "jp": "緑単シュヴァルツ",
-   "en": "",
+   "en": "Mono-Green Schwarz",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:92",
    "jp": "シュヴァルツの実力",
-   "en": "",
+   "en": "Schwarz's True Power",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:93",
    "jp": "ネコミミアイドル士郎",
-   "en": "",
+   "en": "Cat-Eared Idol Shirou",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:94",
    "jp": "武器王になる！",
-   "en": "",
+   "en": "I'll Be Weapon King!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:95",
    "jp": "タイトル混ざる音楽会",
-   "en": "",
+   "en": "Mixed-Title Concert",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:96",
    "jp": "何事も経験！",
-   "en": "",
+   "en": "Experience Everything!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:97",
    "jp": "バジュラの逆襲",
-   "en": "",
+   "en": "The Vajra Strike Back",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:98",
    "jp": "ｉＭ＠Ｓオールスター",
-   "en": "",
+   "en": "iM@S All-Stars",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:99",
    "jp": "ＳＳＳオペレーション",
-   "en": "",
+   "en": "SSS Operation",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:100",
    "jp": "キョンと仲間たち",
-   "en": "",
+   "en": "Kyon and Friends",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:101",
    "jp": "とある当麻の禁書目録",
-   "en": "",
+   "en": "A Certain Toma's Index",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:102",
    "jp": "怪盗帝国",
-   "en": "",
+   "en": "Phantom Thief Empire",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:103",
    "jp": "機動六課と戦う者たち",
-   "en": "",
+   "en": "Riot Force 6 & Its Foes",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:104",
    "jp": "響け！９６１プロの歌",
-   "en": "",
+   "en": "Sing Out, 961 Pro!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:105",
    "jp": "ハートキャッチみくる",
-   "en": "",
+   "en": "HeartCatch Mikuru",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:106",
    "jp": "闇の書関係者がここに",
-   "en": "",
+   "en": "Book of Darkness Crew",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:107",
    "jp": "歌う２人の歌姫",
-   "en": "",
+   "en": "Two Singing Divas",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:108",
    "jp": "巨人少女注意報",
-   "en": "",
+   "en": "Giant Girl Warning",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:109",
    "jp": "なのはA's　TD改",
-   "en": "",
+   "en": "Nanoha A's TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:110",
    "jp": "フェイトとアルフの絆",
-   "en": "",
+   "en": "Fate and Arf's Bond",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:111",
    "jp": "ぶち抜け！ブレイカー",
-   "en": "",
+   "en": "Bust Through! Breaker",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:112",
    "jp": "ハルヒ　TD改",
-   "en": "",
+   "en": "Haruhi TD Custom",
    "box": "deck.143"
   },
   {
@@ -1484,229 +1484,229 @@
   {
    "id": "bin:deck:143:114",
    "jp": "ミラクルＳＯＳ",
-   "en": "",
+   "en": "Miracle SOS",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:115",
    "jp": "超電磁砲　ＴＤ改",
-   "en": "",
+   "en": "Railgun TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:116",
    "jp": "がんばる風紀委員",
-   "en": "",
+   "en": "Hardworking Judgment",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:117",
    "jp": "学園都市最強と妹達",
-   "en": "",
+   "en": "No. 1 and the Sisters",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:118",
    "jp": "AB&クド　ＴＤ改",
-   "en": "",
+   "en": "AB & Kud TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:119",
    "jp": "女子寮生活物語",
-   "en": "",
+   "en": "Girls' Dorm Life Story",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:120",
    "jp": "たっぷりかなで＆ゆり",
-   "en": "",
+   "en": "Lots of Kanade & Yuri",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:121",
    "jp": "ｉＭ＠Ｓ　ＴＤ改",
-   "en": "",
+   "en": "iM@S TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:122",
    "jp": "愛＆舞＆ＭＥ",
-   "en": "",
+   "en": "Ai & Mai & ME",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:123",
    "jp": "ｉＭ＠Ｓ　最優秀歌手",
-   "en": "",
+   "en": "iM@S Best Vocalist",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:124",
    "jp": "Ｆａｔｅ　ＴＤ改",
-   "en": "",
+   "en": "Fate TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:125",
    "jp": "魔眼ライダー　桜",
-   "en": "",
+   "en": "Evil Eye Rider Sakura",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:126",
    "jp": "騎士王☆凛",
-   "en": "",
+   "en": "King of Knights☆Rin",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:127",
    "jp": "ミルキィ　ＴＤ改",
-   "en": "",
+   "en": "Milky TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:128",
    "jp": "いけ小衣！Ｇ４出動！",
-   "en": "",
+   "en": "Go, Kokoro! Go, G4!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:129",
    "jp": "ミルキィホームズ集合",
-   "en": "",
+   "en": "Milky Holmes Assemble",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:130",
    "jp": "マクロスＦ　ＴＤ改",
-   "en": "",
+   "en": "Macross F TD Custom",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:131",
    "jp": "ラブリーボンバー小隊",
-   "en": "",
+   "en": "Lovely Bomber Squad",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:132",
    "jp": "１人に２人な関係",
-   "en": "",
+   "en": "Two-to-One Relations",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:133",
    "jp": "レトロゲーム三昧",
-   "en": "",
+   "en": "Retro Games Galore",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:134",
    "jp": "神を喰らう者",
-   "en": "",
+   "en": "God Eater",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:135",
    "jp": "生まれた意味を知る",
-   "en": "",
+   "en": "Know Why I Was Born",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:136",
    "jp": "母さんとアルフと私",
-   "en": "",
+   "en": "Mother, Arf and Me",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:137",
    "jp": "対有機生命体用言語",
-   "en": "",
+   "en": "Words for Organic Life",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:138",
    "jp": "一〇万三〇〇〇冊の書",
-   "en": "",
+   "en": "103,000 Grimoires",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:139",
    "jp": "えきぞちっくなでっき",
-   "en": "",
+   "en": "An Exotic Deck",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:140",
    "jp": "蒼い鳥を探して",
-   "en": "",
+   "en": "Seeking the Blue Bird",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:141",
    "jp": "宝石魔術と錬鉄の英霊",
-   "en": "",
+   "en": "Gem Magic & Iron Hero",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:142",
    "jp": "五感強化のトイズ",
-   "en": "",
+   "en": "Toys Boost All Senses",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:143",
    "jp": "大切な想いを込めた歌",
-   "en": "",
+   "en": "A Heartfelt Song",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:144",
    "jp": "これが私の全力全開！",
-   "en": "",
+   "en": "This Is My Full Power!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:145",
    "jp": "先手必勝！超デッキ！",
-   "en": "",
+   "en": "First Wins! Super Deck",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:146",
    "jp": "ゲコ太ラブ",
-   "en": "",
+   "en": "Gekota Love",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:147",
    "jp": "エンジェルプレイヤ－",
-   "en": "",
+   "en": "Angel Player",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:148",
    "jp": "ＷＳですよ、ＷＳ!",
-   "en": "",
+   "en": "It's WS! WS!",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:149",
    "jp": "聖杯戦争にかける決意",
-   "en": "",
+   "en": "Holy Grail War Resolve",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:150",
    "jp": "動け！サイコキネシス",
-   "en": "",
+   "en": "Move! Psychokinesis",
    "box": "deck.143"
   },
   {
    "id": "bin:deck:143:151",
    "jp": "シェリルＯＮステージ",
-   "en": "",
+   "en": "Sheryl ON Stage",
    "box": "deck.143"
   }
  ]

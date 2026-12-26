@@ -23,11 +23,18 @@ def load(folder=SCRIPT):
 
 
 def english(docs):
-    """{id: str} of every translated entry; names as the card effects need them (cardlint.guard)."""
+    """{id: str} of every translated entry; names as the card effects need them (cardlint.guard), and every copy of a
+    trait too wide for its plate in the condensed letters."""
     entries = [e for doc in docs.values() for e in doc["entries"]]
     cards = cardlint.Cards(entries)
-    return {e["id"]: cards.guard(e["jp"], e["en"]) if e["jp"] in cards.any and e["jp"] not in cards.traits else e["en"]
-            for e in entries if e.get("en")}
+
+    def stored(jp, en):
+        if jp in cards.traits:
+            return bfont.condense(en) if en in cardlint.CONDENSED else en
+        if jp.endswith("：") and en.endswith(":"):
+            return en + " "         # the full-width colon carries its own gap before the value the game adds
+        return cards.guard(jp, en) if jp in cards.any else en
+    return {e["id"]: stored(e["jp"], e["en"]) for e in entries if e.get("en")}
 
 
 def bins(d, docs, texts):
@@ -43,27 +50,6 @@ def bins(d, docs, texts):
                 tables[int(t)][0][int(i)] = codec.encode(text)
             out[path] = bintbl.dump(tables)
     return out
-
-
-SKIN = "BATTLESKIN/BATTLESKIN1/INTEGRATE.BXI"
-NARROW = (b"SUBFEATURE1", b"SUBFEATURE2")      # the trait plates of the battle side panel
-
-
-def narrow_traits(d):
-    """The battle layout with the traits of the side panel in the narrower font: its plates are 88 px wide."""
-    tables, done = bintbl.load(d.read(SKIN)), 0
-    for t, (strings, records) in enumerate(tables):
-        for kind, _, name, values, at in bintbl.fields(strings, records):
-            if kind == bintbl.FIELD and name == b"INFONAME" and values[0] in NARROW:
-                strings = [*strings, b"GLYPHNAME", b"FONTSTORY2"]
-                first = len(bintbl.BUILTIN) + len(strings) - 2
-                field = struct.pack("<5I", bintbl.FIELD, first, 1, 1, first + 1)
-                tables[t] = strings, records[:at[0] + 4] + field + records[at[0] + 4:]
-                done += 1
-                break
-    if done != len(NARROW):
-        raise ValueError(f"{SKIN}: {done} trait plates found")
-    return {SKIN: bintbl.dump(tables)}
 
 
 def add_listings(d, files):
@@ -170,7 +156,7 @@ def edits(d, docs, texts):
     """The build's changes for texts {entry id: str}: (loose files {path in the image: bytes}, FINAL entries
     {hash: bytes}, EBOOT writer). An entry without a text keeps its Japanese."""
     loose, final = {}, {}
-    files = {**add_listings(d, {**bins(d, docs, texts), **fonts(d), **narrow_traits(d)}), **scripts(d, docs, texts)}
+    files = {**add_listings(d, {**bins(d, docs, texts), **fonts(d)}), **scripts(d, docs, texts)}
     for path, data in files.items():
         if disc.FILES + path in d.files:
             packed = d.file(disc.FILES + path)[:2] == b"\x1f\x8b"      # the game hangs on a plain copy of a packed file

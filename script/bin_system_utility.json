@@ -8,91 +8,91 @@
   {
    "id": "bin:system_utility:0:3",
    "jp": "ヴァイスシュヴァルツ ポータブル",
-   "en": "",
+   "en": "Weiss Schwarz Portable",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:4",
    "jp": "セーブデータ",
-   "en": "",
+   "en": "Save data",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:5",
    "jp": "名前：○○○○○○　○○○○○○　○○月○週前半§所持金：＄○○○○○○　所持ＣＶＰ：○○○○○○§パートナー：天珀　翠子　信頼度Ｌｖ：○§総プレイ時間：○○:○○:○○",
-   "en": "",
+   "en": "Name: XXXXXX XXXXXX  Month XX, week X, first half§Money: $XXXXXX  CVP: XXXXXX§Partner: Suiko Ameku  Trust Lv: X§Total play time: XX:XX:XX",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:6",
    "jp": "中断データ：",
-   "en": "",
+   "en": "Suspend data:",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:7",
    "jp": "クリアデータ",
-   "en": "",
+   "en": "Clear data",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:8",
    "jp": "体験版セーブデータの説明",
-   "en": "",
+   "en": "About the demo save data",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:9",
    "jp": "セーブデータを削除して、空き容量を確保しますか？",
-   "en": "",
+   "en": "Delete save data to free up space?",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:10",
    "jp": "セーブを続けますか？",
-   "en": "",
+   "en": "Continue saving?",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:11",
    "jp": "セーブを中止しますか？",
-   "en": "",
+   "en": "Cancel saving?",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:12",
    "jp": "ロードを中止しますか？",
-   "en": "",
+   "en": "Cancel loading?",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:13",
    "jp": "削除を中止しますか？",
-   "en": "",
+   "en": "Cancel deleting?",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:15",
    "jp": "体験版セーブデータ",
-   "en": "",
+   "en": "Demo save data",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:16",
    "jp": "名前：",
-   "en": "",
+   "en": "Name:",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:17",
    "jp": "月",
-   "en": "",
+   "en": "/Wk.",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:18",
    "jp": "週",
-   "en": "",
+   "en": ",",
    "box": "system_utility.0"
   },
   {
@@ -104,103 +104,103 @@
   {
    "id": "bin:system_utility:0:21",
    "jp": "ターン",
-   "en": "",
+   "en": "Turn",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:22",
    "jp": "信頼度[ea5e]：",
-   "en": "",
+   "en": "Trust [ea5e]:",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:23",
    "jp": "総プレイ時間",
-   "en": "",
+   "en": "Total play time",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:25",
    "jp": "雪乃 涼花",
-   "en": "",
+   "en": "Suzuka Yukino",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:26",
    "jp": "天珀 翠子",
-   "en": "",
+   "en": "Suiko Ameku",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:27",
    "jp": "柴 美波",
-   "en": "",
+   "en": "Minami Shiba",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:28",
    "jp": "江賀 瀬利奈",
-   "en": "",
+   "en": "Serina Ega",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:29",
    "jp": "夜月 アリア",
-   "en": "",
+   "en": "Aria Yozuki",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:30",
    "jp": "呉尾 菜々",
-   "en": "",
+   "en": "Nana Kureo",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:31",
    "jp": "襟沢 英",
-   "en": "",
+   "en": "Ei Erisawa",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:32",
    "jp": "河遠 史緒",
-   "en": "",
+   "en": "Shio Kawato",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:33",
    "jp": "前半",
-   "en": "",
+   "en": " first half",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:34",
    "jp": "後半",
-   "en": "",
+   "en": " second half",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:35",
    "jp": "クリア回数：",
-   "en": "",
+   "en": "Times cleared:",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:36",
    "jp": "追加データの読込みに失敗しました。§追加データを確認して下さい。",
-   "en": "",
+   "en": "Failed to load the additional data.§Please check the additional data.",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:37",
    "jp": "追加データの認証に失敗しました。§もう一度ダウンロードしてください。",
-   "en": "",
+   "en": "Failed to authenticate the additional data.§Please download it again.",
    "box": "system_utility.0"
   },
   {
    "id": "bin:system_utility:0:38",
    "jp": "追加データの読込みに失敗しました。§読込み中に記憶メディアが抜かれました。",
-   "en": "",
+   "en": "Failed to load the additional data.§The storage media was removed during loading.",
    "box": "system_utility.0"
   }
  ]

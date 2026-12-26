@@ -526,7 +526,7 @@
   {
    "id": "bin:battlefield:245:75",
    "jp": "報われた気持ち",
-   "en": "Rewarded Feelings",
+   "en": "Feeling Rewarded",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:報われた気持ち"
@@ -774,7 +774,7 @@
   {
    "id": "bin:battlefield:245:107",
    "jp": "アルカトラズ慰問ライブ",
-   "en": "Alcatraz Charity Concert",
+   "en": "Concert for Alcatraz Inmates",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:アルカトラズ慰問ライブ"
@@ -878,7 +878,7 @@
   {
    "id": "bin:battlefield:245:121",
    "jp": "スタ→トスタ→",
-   "en": "Start→Star→",
+   "en": "Star→t Star→",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:スタ→トスタ→"
@@ -926,7 +926,7 @@
   {
    "id": "bin:battlefield:245:127",
    "jp": "暴発事故",
-   "en": "Accidental Misfire",
+   "en": "Accidental Firing",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:暴発事故"
@@ -1510,427 +1510,427 @@
   {
    "id": "bin:battlefield:274:3",
    "jp": "これで決定してよろしいですか？",
-   "en": "",
+   "en": "Are you sure about this choice?",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:4",
    "jp": "はい　決定します",
-   "en": "",
+   "en": "Yes, confirm it",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:5",
    "jp": "いいえ　選び直します",
-   "en": "",
+   "en": "No, choose again",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:6",
    "jp": "すでに配置されているカードが§控え室に置かれますがよろしいですか？",
-   "en": "",
+   "en": "The card already placed there will be put into§the waiting room. Is that all right?",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:7",
    "jp": "はい　カードを配置します",
-   "en": "",
+   "en": "Yes, place the card",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:8",
    "jp": "いいえ　舞台を選び直します",
-   "en": "",
+   "en": "No, choose a stage position again",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:9",
    "jp": "フェイズを終了してよろしいですか？",
-   "en": "",
+   "en": "End this phase?",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:10",
    "jp": "はい　フェイズを終了します",
-   "en": "",
+   "en": "Yes, end the phase",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:11",
    "jp": "いいえ　フェイズを続けます",
-   "en": "",
+   "en": "No, continue the phase",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:12",
    "jp": "ギブアップしますか？",
-   "en": "",
+   "en": "Give up?",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:13",
    "jp": "はい　ギブアップします",
-   "en": "",
+   "en": "Yes, give up",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:274:14",
    "jp": "いいえ　ギブアップしません",
-   "en": "",
+   "en": "No, don't give up",
    "box": "battlefield.274"
   },
   {
    "id": "bin:battlefield:275:3",
    "jp": "先攻・後攻を決めます",
-   "en": "",
+   "en": "Deciding who goes first and who goes second.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:4",
    "jp": "山札からカードをドローします",
-   "en": "",
+   "en": "Drawing cards from the deck.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:5",
    "jp": "手札から控え室に置くカードを選んでください",
-   "en": "",
+   "en": "Choose a hand card to put into your waiting room.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:6",
    "jp": "相手が控え室に送るカードを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a card to put into the waiting room.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:7",
    "jp": "舞台のキャラを[ea45]します",
-   "en": "",
+   "en": "The characters on the stage [ea45].",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:8",
    "jp": "手札からクロックに置くカードを選んでください",
-   "en": "",
+   "en": "Choose a card in your hand to put into your clock.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:9",
    "jp": "相手がクロックに置くカードを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a card to put into the clock.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:10",
    "jp": "手札からプレイするカードを選んでください",
-   "en": "",
+   "en": "Choose a card to play from your hand.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:11",
    "jp": "相手がプレイするカードを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a card to play.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:12",
    "jp": "キャラを配置する枠を選んでください",
-   "en": "",
+   "en": "Choose a position to place the character in.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:13",
    "jp": "相手がキャラを配置する枠を選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a position to place a character in.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:14",
    "jp": "手札からクライマックスを選んでください",
-   "en": "",
+   "en": "Choose a climax from your hand.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:15",
    "jp": "相手がクライマックスを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a climax.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:16",
    "jp": "アタック宣言をするキャラを選んでください",
-   "en": "",
+   "en": "Choose a character to declare an attack with.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:17",
    "jp": "相手がアタック宣言をするキャラを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a character to declare an attack with.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:18",
    "jp": "山札の一番上のカードをトリガーチェックします",
-   "en": "",
+   "en": "Perform a trigger check on the top card of the deck.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:19",
    "jp": "相手が手札からプレイするカードを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a card to play from hand.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:20",
    "jp": "ダメージをチェックします",
-   "en": "",
+   "en": "Checking damage.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:21",
    "jp": "キャラ同士のバトルが発生しました",
-   "en": "",
+   "en": "A battle between characters has begun.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:22",
    "jp": "アンコールを行うか選んでください",
-   "en": "",
+   "en": "Choose whether to encore.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:23",
    "jp": "相手がアンコールを行うか選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing whether to encore.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:24",
    "jp": "ターンを終了します",
-   "en": "",
+   "en": "Ending the turn.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:25",
    "jp": "レベル置場に置くカードを選んでください",
-   "en": "",
+   "en": "Choose a card to put into your level area.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:26",
    "jp": "相手がレベルアップしました",
-   "en": "",
+   "en": "Your opponent leveled up.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:27",
    "jp": "リフレッシュが発生しました",
-   "en": "",
+   "en": "A deck refresh has occurred.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:28",
    "jp": "メッセージ",
-   "en": "",
+   "en": "Message",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:29",
    "jp": "[ea54]決定",
-   "en": "",
+   "en": "[ea54]OK",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:30",
    "jp": "[ea55]やめる",
-   "en": "",
+   "en": "[ea55]Cancel",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:31",
    "jp": "[ea55]戻る",
-   "en": "",
+   "en": "[ea55]Back",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:32",
    "jp": "[ea56]詳細",
-   "en": "",
+   "en": "[ea56]Details",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:33",
    "jp": "[ea57]終了",
-   "en": "",
+   "en": "[ea57]Finish",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:34",
    "jp": "[ea57]やめる",
-   "en": "",
+   "en": "[ea57]Cancel",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:35",
    "jp": "[ea57]戻る",
-   "en": "",
+   "en": "[ea57]Back",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:36",
    "jp": "[ea5c][ea5d]中断",
-   "en": "",
+   "en": "[ea5c][ea5d]Pause",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:37",
    "jp": "[ea54]選択",
-   "en": "",
+   "en": "[ea54]Choose",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:38",
    "jp": "[ea55]閉じる",
-   "en": "",
+   "en": "[ea55]Close",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:39",
    "jp": "[ea55]終了",
-   "en": "",
+   "en": "[ea55]Finish",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:40",
    "jp": "キャラの入れ替え先を選んでください",
-   "en": "",
+   "en": "Choose a position for the swap.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:41",
    "jp": "相手がカードを入れ替えています",
-   "en": "",
+   "en": "Your opponent is swapping cards.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:42",
    "jp": "実行する効果を選んでください",
-   "en": "",
+   "en": "Choose an effect to carry out.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:43",
    "jp": "相手が実行する効果を選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing an effect to carry out.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:44",
    "jp": "相手が手札から控え室に置くカードを選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a card in hand§to put into the waiting room.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:45",
    "jp": "[ea59]選択切替",
-   "en": "",
+   "en": "[ea59]Switch",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:46",
    "jp": "効果の対象を選んでください",
-   "en": "",
+   "en": "Choose a target for the effect.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:47",
    "jp": "相手が効果の対象を選んでいます",
-   "en": "",
+   "en": "Your opponent is choosing a target for the effect.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:275:48",
    "jp": "カードを確認したら終了してください",
-   "en": "",
+   "en": "Finish when you have checked the cards.",
    "box": "battlefield.275"
   },
   {
    "id": "bin:battlefield:276:4",
    "jp": "舞台",
-   "en": "",
+   "en": "Stage",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:5",
    "jp": "手札",
-   "en": "",
+   "en": "Hand",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:6",
    "jp": "控え室",
-   "en": "",
+   "en": "Waiting Room",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:7",
    "jp": "思い出置場",
-   "en": "",
+   "en": "Memory",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:8",
    "jp": "山札",
-   "en": "",
+   "en": "Deck",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:9",
    "jp": "ストック置場",
-   "en": "",
+   "en": "Stock",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:10",
    "jp": "クライマックス置場",
-   "en": "",
+   "en": "Climax Area",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:11",
    "jp": "クロック置場",
-   "en": "",
+   "en": "Clock",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:12",
    "jp": "レベル置場",
-   "en": "",
+   "en": "Level Area",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:13",
    "jp": "解決領域",
-   "en": "",
+   "en": "Resolution Area",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:14",
    "jp": "マーカー置場",
-   "en": "",
+   "en": "Marker Area",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:17",
    "jp": "あなたのターン",
-   "en": "",
+   "en": "Your turn",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:18",
    "jp": "相手のターン",
-   "en": "",
+   "en": "Opponent's turn",
    "box": "battlefield.276"
   },
   {
@@ -1942,43 +1942,43 @@
   {
    "id": "bin:battlefield:276:20",
    "jp": "スタンドフェイズ",
-   "en": "",
+   "en": "Stand Phase",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:21",
    "jp": "ドローフェイズ",
-   "en": "",
+   "en": "Draw Phase",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:22",
    "jp": "クロックフェイズ",
-   "en": "",
+   "en": "Clock Phase",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:23",
    "jp": "メインフェイズ",
-   "en": "",
+   "en": "Main Phase",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:24",
    "jp": "クライマックスフェイズ",
-   "en": "",
+   "en": "Climax Phase",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:25",
    "jp": "アタックフェイズ",
-   "en": "",
+   "en": "Attack Phase",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:276:26",
    "jp": "エンドフェイズ",
-   "en": "",
+   "en": "End Phase",
    "box": "battlefield.276"
   },
   {
@@ -1990,439 +1990,439 @@
   {
    "id": "bin:battlefield:276:28",
    "jp": "ターン",
-   "en": "",
+   "en": "Turn",
    "box": "battlefield.276"
   },
   {
    "id": "bin:battlefield:277:3",
    "jp": "カードを置く場所を選んでください",
-   "en": "",
+   "en": "Choose where to put the card.",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:4",
    "jp": "山札の上に置く",
-   "en": "",
+   "en": "Put it on top of the deck",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:5",
    "jp": "控え室に置く",
-   "en": "",
+   "en": "Put it into the waiting room",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:6",
    "jp": "山札のカードをストックに置きますか？",
-   "en": "",
+   "en": "Put a card from the deck into the stock?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:7",
    "jp": "はい　ストックに置きます",
-   "en": "",
+   "en": "Yes, put it into the stock",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:8",
    "jp": "いいえ　置きません",
-   "en": "",
+   "en": "No, don't put it there",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:9",
    "jp": "山札からカードを引きますか？",
-   "en": "",
+   "en": "Draw from the deck?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:10",
    "jp": "はい　引きます",
-   "en": "",
+   "en": "Yes, draw",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:11",
    "jp": "いいえ　引きません",
-   "en": "",
+   "en": "No, don't draw",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:12",
    "jp": "控え室のキャラを１枚手札に戻しますか？",
-   "en": "",
+   "en": "Return 1 character from the waiting room to the hand?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:13",
    "jp": "はい　戻します",
-   "en": "",
+   "en": "Yes, return it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:14",
    "jp": "いいえ　戻しません",
-   "en": "",
+   "en": "No, don't return it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:15",
    "jp": "相手のキャラを選び手札に戻しますか？",
-   "en": "",
+   "en": "Choose an opponent's character§and return it to the hand?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:16",
    "jp": "はい　相手のキャラを選びます",
-   "en": "",
+   "en": "Yes, choose an opponent's character",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:17",
    "jp": "いいえ　相手のキャラを選びません",
-   "en": "",
+   "en": "No, don't choose an opponent's character",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:18",
    "jp": "効果の対象を山札の上に置きますか？",
-   "en": "",
+   "en": "Put the target of the effect on top of the deck?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:19",
    "jp": "はい　山札の上に置きます",
-   "en": "",
+   "en": "Yes, put it on top of the deck",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:20",
    "jp": "山札のカードをクロック置き場に置きますか？",
-   "en": "",
+   "en": "Put a card from the deck into the clock?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:21",
    "jp": "はい　クロック置き場に置きます",
-   "en": "",
+   "en": "Yes, put it into the clock",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:22",
    "jp": "このカードを手札に戻しますか？",
-   "en": "",
+   "en": "Return this card to the hand?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:23",
    "jp": "相手の控え室のカードを山札の上に置きますか？",
-   "en": "",
+   "en": "Put a card from your opponent's waiting room§on top of the deck?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:24",
    "jp": "効果の対象をストックに置きますか？",
-   "en": "",
+   "en": "Put the target of the effect into the stock?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:25",
    "jp": "クロックのカードを控え室に置きますか？",
-   "en": "",
+   "en": "Put a card from the clock into the waiting room?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:26",
    "jp": "はい　控え室に置きます",
-   "en": "",
+   "en": "Yes, put it into the waiting room",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:27",
    "jp": "いいえ　控え室に置きません",
-   "en": "",
+   "en": "No, don't put it into the waiting room",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:28",
    "jp": "山札のカードをマーカーに置きますか？",
-   "en": "",
+   "en": "Put a card from the deck under this card as a marker?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:29",
    "jp": "はい　マーカーに置きます",
-   "en": "",
+   "en": "Yes, put it there as a marker",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:30",
    "jp": "このカードがいた枠に[ea46]して置きますか？",
-   "en": "",
+   "en": "Return this card to its previous position as [ea46]?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:31",
    "jp": "はい　置きます",
-   "en": "",
+   "en": "Yes, put it there",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:32",
    "jp": "いいえ　このカードを思い出にします",
-   "en": "",
+   "en": "No, put this card into memory",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:33",
    "jp": "相手の後列のキャラにフロントアタックしますか？",
-   "en": "",
+   "en": "Frontal attack an opponent's back stage character?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:34",
    "jp": "はい　後列のキャラにフロントアタックします",
-   "en": "",
+   "en": "Yes, frontal attack a character on the back stage",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:35",
    "jp": "いいえ　しません",
-   "en": "",
+   "en": "No, don't",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:36",
    "jp": "このカードを思い出にしますか？",
-   "en": "",
+   "en": "Put this card into memory?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:37",
    "jp": "はい　思い出にします",
-   "en": "",
+   "en": "Yes, put it into memory",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:38",
    "jp": "いいえ　思い出にしません",
-   "en": "",
+   "en": "No, don't put it into memory",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:39",
    "jp": "クロック置場のカード名に「スバル」を含むキャラを手札に戻しますか？",
-   "en": "",
+   "en": "Return a character with \"Subaru\" in its card name§from the clock to the hand?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:40",
    "jp": "バトル相手を思い出に置きますか？",
-   "en": "",
+   "en": "Put the battle opponent into memory?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:41",
    "jp": "はい　思い出に置きます",
-   "en": "",
+   "en": "Yes, put it into memory",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:42",
    "jp": "クライマックスをストック置場に置きますか？",
-   "en": "",
+   "en": "Put the climax into the stock?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:43",
    "jp": "自分のキャラを控え室に置きますか？",
-   "en": "",
+   "en": "Put your character into the waiting room?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:44",
    "jp": "バトル相手を[ea47]しますか？",
-   "en": "",
+   "en": "[ea47] the battle opponent?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:45",
    "jp": "はい　[ea47]します",
-   "en": "",
+   "en": "Yes, [ea47] it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:46",
    "jp": "相手にダメージを与えますか？",
-   "en": "",
+   "en": "Deal damage to your opponent?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:47",
    "jp": "はい　与えます",
-   "en": "",
+   "en": "Yes, deal it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:48",
    "jp": "いいえ　与えません",
-   "en": "",
+   "en": "No, don't deal it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:49",
    "jp": "対象のキャラを山札の下に置きますか？",
-   "en": "",
+   "en": "Put the target character on the bottom of the deck?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:50",
    "jp": "対象のキャラをストック置き場に置きますか？",
-   "en": "",
+   "en": "Put the target character into the stock?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:51",
    "jp": "選択できる対象がありません",
-   "en": "",
+   "en": "There is no target to choose.",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:52",
    "jp": "手札の《音楽》のキャラを控え室に置きますか？",
-   "en": "",
+   "en": "Put a 《Music》 character from your hand into the waiting room?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:53",
    "jp": "相手のキャラすべてを思い出にしますか？",
-   "en": "",
+   "en": "Put all your opponent's characters into memory?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:54",
    "jp": "クロック置場のレベル2以下のキャラを舞台に置きますか？",
-   "en": "",
+   "en": "Put a level 2 or lower character from the clock§on the stage?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:55",
    "jp": "対象のキャラを前列の空いている枠に動かしますか？",
-   "en": "",
+   "en": "Move the target character to an empty position§on the center stage?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:56",
    "jp": "はい　動かします",
-   "en": "",
+   "en": "Yes, move it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:57",
    "jp": "いいえ　動かしません",
-   "en": "",
+   "en": "No, don't move it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:58",
    "jp": "山札の上か下、どちらに置きますか？",
-   "en": "",
+   "en": "Put it on the top or the bottom of the deck?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:59",
    "jp": "山札の下に置く",
-   "en": "",
+   "en": "Put it on the bottom of the deck",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:60",
    "jp": "どちらの舞台のキャラを選びますか？",
-   "en": "",
+   "en": "Whose stage will you choose a character from?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:61",
    "jp": "自分の舞台",
-   "en": "",
+   "en": "Your stage",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:62",
    "jp": "相手の舞台",
-   "en": "",
+   "en": "Your opponent's stage",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:63",
    "jp": "手札に加えるカードを選んで下さい",
-   "en": "",
+   "en": "Choose the cards to put into your hand.",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:64",
    "jp": "２枚のカードを手札に加える",
-   "en": "",
+   "en": "Put 2 cards into your hand",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:65",
    "jp": "３枚のカードを手札に加える",
-   "en": "",
+   "en": "Put 3 cards into your hand",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:66",
    "jp": "対象のカードをクロック置場から手札に戻しますか？",
-   "en": "",
+   "en": "Return the target card from the clock to the hand?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:67",
    "jp": "相手のストックのカードを控え室に置きますか？",
-   "en": "",
+   "en": "Put a card from your opponent's stock§into the waiting room?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:68",
    "jp": "控え室の《死》のキャラを2枚まで手札に戻しますか？",
-   "en": "",
+   "en": "Return up to 2 《Death》 characters§from the waiting room to the hand?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:69",
    "jp": "控え室の《超能力》のキャラをストック置場に置きますか？",
-   "en": "",
+   "en": "Put a 《Psychic》 character from the waiting room§into the stock?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:70",
    "jp": "効果がありませんでした",
-   "en": "",
+   "en": "There was no effect.",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:71",
    "jp": "コストを支払いますか？",
-   "en": "",
+   "en": "Pay the cost?",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:72",
    "jp": "はい　コストを支払います",
-   "en": "",
+   "en": "Yes, pay the cost",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:73",
    "jp": "いいえ　コストを支払いません",
-   "en": "",
+   "en": "No, don't pay the cost",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:74",
    "jp": "バトル中のキャラを山札の下に置きますか？",
-   "en": "",
+   "en": "Put the battling character on the bottom of the deck?",
    "box": "battlefield.277"
   }
  ]

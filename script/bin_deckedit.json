@@ -6,217 +6,217 @@
   {
    "id": "bin:deckedit:319:3",
    "jp": "[ea57]ボックス名変更[ea56]デッキ操作メニュー[ea54]デッキ編集メニュー[ea55]やめる",
-   "en": "",
+   "en": "[ea57]Rename box[ea56]Deck actions menu[ea54]Deck edit menu[ea55]Cancel",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:4",
    "jp": "[ea54]決定[ea55]やめる",
-   "en": "",
+   "en": "[ea54]OK[ea55]Cancel",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:5",
    "jp": "[ea56]詳細[ea57]表示切替[ea54]カード追加[ea55]カード除去[ea5c][ea5d]検索[ea5b][ea5a]終了",
-   "en": "",
+   "en": "[ea56]Details[ea57]Switch view[ea54]Add card[ea55]Remove[ea5c][ea5d]Search[ea5b][ea5a]Finish",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:6",
    "jp": "デッキを入れ替える§　デッキをコピーする§　デッキを消去する§　やめる",
-   "en": "",
+   "en": "Swap decks§　Copy deck§　Delete deck§　Cancel",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:7",
    "jp": "このデッキは編集できません！",
-   "en": "",
+   "en": "This deck can't be edited!",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:8",
    "jp": "デッキを編集する§　デッキ名を変更する§　デッキホルダーを変更する§　やめる",
-   "en": "",
+   "en": "Edit deck§　Rename deck§　Change deck holder§　Cancel",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:9",
    "jp": "選択したデッキを入れ替えてよろしいですか？§　はい　デッキを入れ替えます§　いいえ　デッキを入れ替えません§　デッキの入れ替えをやめる",
-   "en": "",
+   "en": "Swap the selected decks?§　Yes, swap the decks§　No, don't swap the decks§　Cancel swapping decks",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:10",
    "jp": "選択したデッキをコピーしてよろしいですか？§　はい　デッキをコピーします§　いいえ　デッキをコピーしません§　デッキのコピーをやめる",
-   "en": "",
+   "en": "Copy the selected deck?§　Yes, copy the deck§　No, don't copy the deck§　Cancel copying the deck",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:13",
    "jp": "デッキの編集を終了しますか？§　はい　デッキを保存して終了します§　いいえ　デッキ編集を続けます§　デッキを保存せずに終了します",
-   "en": "",
+   "en": "Finish editing the deck?§　Yes, save the deck and finish§　No, keep editing the deck§　Finish without saving the deck",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:14",
    "jp": "デッキを保存しました",
-   "en": "",
+   "en": "The deck was saved",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:15",
    "jp": "デッキが50枚ではありません",
-   "en": "",
+   "en": "The deck doesn't have exactly 50 cards",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:16",
    "jp": "クライマックスカードは８枚までしか§入れることはできません",
-   "en": "",
+   "en": "You can't put more than 8§climax cards in a deck",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:17",
    "jp": "ボックス",
-   "en": "",
+   "en": "Box #",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:18",
    "jp": "空デッキ",
-   "en": "",
+   "en": "Empty deck",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:19",
    "jp": "新規デッキ",
-   "en": "",
+   "en": "New deck",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:20",
    "jp": "スタンダード",
-   "en": "",
+   "en": "Standard",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:21",
    "jp": "サイド限定",
-   "en": "",
+   "en": "Side Limited",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:22",
    "jp": "ネオスタンダード",
-   "en": "",
+   "en": "Neo-Standard",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:23",
    "jp": "選択したデッキを消去してよろしいですか？§　はい　デッキを消去します§　いいえ　デッキを消去しません",
-   "en": "",
+   "en": "Delete the selected deck?§　Yes, delete the deck§　No, don't delete the deck",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:24",
    "jp": "[ea58][ea59]カテゴリ切替[ea56]カテゴリクリア[ea57]検索クリア[ea5c][ea5d]検索開始",
-   "en": "",
+   "en": "[ea58][ea59]Switch category[ea56]Clear category[ea57]Clear search[ea5c][ea5d]Search",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:25",
    "jp": "デッキが作成されていないので、設定できません",
-   "en": "",
+   "en": "No deck has been made, so this can't be set",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:26",
    "jp": "デッキ名を入力してください",
-   "en": "",
+   "en": "Enter a deck name",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:27",
    "jp": "ボックス名を入力してください",
-   "en": "",
+   "en": "Enter a box name",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:28",
    "jp": "タイトル限定",
-   "en": "",
+   "en": "Title Limited",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:29",
    "jp": "…他",
-   "en": "",
+   "en": "... and more",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:30",
    "jp": "タイトル",
-   "en": "",
+   "en": "Title",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:31",
    "jp": "カラー",
-   "en": "",
+   "en": "Color",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:32",
    "jp": "種類",
-   "en": "",
+   "en": "Type",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:33",
    "jp": "コスト",
-   "en": "",
+   "en": "Cost",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:34",
    "jp": "ソウル",
-   "en": "",
+   "en": "Soul",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:35",
    "jp": "能力",
-   "en": "",
+   "en": "Ability",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:36",
    "jp": "レア度",
-   "en": "",
+   "en": "Rarity",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:37",
    "jp": "トリガー",
-   "en": "",
+   "en": "Trigger",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:38",
    "jp": "カウンター",
-   "en": "",
+   "en": "Counter",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:39",
    "jp": "レベル",
-   "en": "",
+   "en": "Level",
    "box": "deckedit.319"
   },
   {
    "id": "bin:deckedit:319:40",
    "jp": "特徴",
-   "en": "",
+   "en": "Trait",
    "box": "deckedit.319"
   }
  ]

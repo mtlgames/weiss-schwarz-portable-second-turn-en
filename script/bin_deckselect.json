@@ -6,241 +6,241 @@
   {
    "id": "bin:deckselect:299:3",
    "jp": "[ea57]ボックス名変更[ea56]デッキ操作メニュー[ea54]デッキ編集メニュー[ea55]やめる",
-   "en": "",
+   "en": "[ea57]Rename box[ea56]Deck actions menu[ea54]Deck edit menu[ea55]Cancel",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:4",
    "jp": "[ea54]決定[ea55]やめる",
-   "en": "",
+   "en": "[ea54]OK[ea55]Cancel",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:5",
    "jp": "[ea56]詳細[ea57]表示切替[ea54]カード追加[ea55]カード除去[ea5c][ea5d]検索[ea5b][ea5a]終了",
-   "en": "",
+   "en": "[ea56]Details[ea57]Switch view[ea54]Add card[ea55]Remove[ea5c][ea5d]Search[ea5b][ea5a]Finish",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:6",
    "jp": "デッキを入れ替える§　デッキをコピーする§　デッキを消去する§　やめる",
-   "en": "",
+   "en": "Swap decks§　Copy deck§　Delete deck§　Cancel",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:7",
    "jp": "このデッキは編集できません！",
-   "en": "",
+   "en": "This deck can't be edited!",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:8",
    "jp": "デッキを編集する§　デッキ名を変更する§　デッキホルダーを変更する§　やめる",
-   "en": "",
+   "en": "Edit deck§　Rename deck§　Change deck holder§　Cancel",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:9",
    "jp": "選択したデッキを入れ替えてよろしいですか？§　はい　デッキを入れ替えます§　いいえ　デッキを入れ替えません§　デッキの入れ替えをやめる",
-   "en": "",
+   "en": "Swap the selected decks?§　Yes, swap the decks§　No, don't swap the decks§　Cancel swapping decks",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:10",
    "jp": "選択したデッキをコピーしてよろしいですか？§　はい　デッキをコピーします§　いいえ　デッキをコピーしません§　デッキのコピーをやめる",
-   "en": "",
+   "en": "Copy the selected deck?§　Yes, copy the deck§　No, don't copy the deck§　Cancel copying the deck",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:13",
    "jp": "デッキの編集を終了しますか？§　はい　デッキを保存して終了します§　いいえ　デッキ編集を続けます§　デッキを保存せずに終了します",
-   "en": "",
+   "en": "Finish editing the deck?§　Yes, save the deck and finish§　No, keep editing the deck§　Finish without saving the deck",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:14",
    "jp": "デッキを保存しました",
-   "en": "",
+   "en": "The deck was saved",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:15",
    "jp": "デッキが50枚ではありません",
-   "en": "",
+   "en": "The deck doesn't have exactly 50 cards",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:16",
    "jp": "クライマックスカードは８枚までしか§入れることはできません",
-   "en": "",
+   "en": "You can't put more than 8§climax cards in a deck",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:17",
    "jp": "ボックス",
-   "en": "",
+   "en": "Box #",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:18",
    "jp": "空デッキ",
-   "en": "",
+   "en": "Empty deck",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:19",
    "jp": "新規デッキ",
-   "en": "",
+   "en": "New deck",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:20",
    "jp": "スタンダード",
-   "en": "",
+   "en": "Standard",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:21",
    "jp": "サイド限定",
-   "en": "",
+   "en": "Side Limited",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:22",
    "jp": "ネオスタンダード",
-   "en": "",
+   "en": "Neo-Standard",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:23",
    "jp": "選択したデッキを消去してよろしいですか？§　はい　デッキを消去します§　いいえ　デッキを消去しません",
-   "en": "",
+   "en": "Delete the selected deck?§　Yes, delete the deck§　No, don't delete the deck",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:24",
    "jp": "[ea58][ea59]カテゴリ切替[ea56]カテゴリクリア[ea57]検索クリア[ea5c][ea5d]検索開始",
-   "en": "",
+   "en": "[ea58][ea59]Switch category[ea56]Clear category[ea57]Clear search[ea5c][ea5d]Search",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:25",
    "jp": "デッキが作成されていないので、設定できません",
-   "en": "",
+   "en": "No deck has been made, so this can't be set",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:26",
    "jp": "デッキ名を入力してください",
-   "en": "",
+   "en": "Enter a deck name",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:27",
    "jp": "ボックス名を入力してください",
-   "en": "",
+   "en": "Enter a box name",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:28",
    "jp": "タイトル限定",
-   "en": "",
+   "en": "Title Limited",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:29",
    "jp": "…他",
-   "en": "",
+   "en": "... and more",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:30",
    "jp": "タイトル",
-   "en": "",
+   "en": "Title",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:31",
    "jp": "カラー",
-   "en": "",
+   "en": "Color",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:32",
    "jp": "種類",
-   "en": "",
+   "en": "Type",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:33",
    "jp": "コスト",
-   "en": "",
+   "en": "Cost",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:34",
    "jp": "ソウル",
-   "en": "",
+   "en": "Soul",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:35",
    "jp": "能力",
-   "en": "",
+   "en": "Ability",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:36",
    "jp": "レア度",
-   "en": "",
+   "en": "Rarity",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:37",
    "jp": "トリガー",
-   "en": "",
+   "en": "Trigger",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:38",
    "jp": "カウンター",
-   "en": "",
+   "en": "Counter",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:39",
    "jp": "レベル",
-   "en": "",
+   "en": "Level",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:299:40",
    "jp": "特徴",
-   "en": "",
+   "en": "Trait",
    "box": "deckselect.299"
   },
   {
    "id": "bin:deckselect:300:3",
    "jp": "デッキを選択する§　デッキ内容を確認する§　やめる",
-   "en": "",
+   "en": "Choose this deck§　View the deck's contents§　Cancel",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:4",
    "jp": "このデッキは枚数が足りないか§ファイトルールに合っていないため§選択できません",
-   "en": "",
+   "en": "This deck can't be chosen: it is§short of cards or doesn't follow§the fight rules",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:5",
    "jp": "[ea54]決定",
-   "en": "",
+   "en": "[ea54]OK",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:6",
    "jp": "[ea56]詳細[ea57]表示切替[ea55]確認終了",
-   "en": "",
+   "en": "[ea56]Details[ea57]Switch view[ea55]Finish viewing",
    "box": "deckselect.300"
   },
   {
@@ -270,37 +270,37 @@
   {
    "id": "bin:deckselect:300:11",
    "jp": "ファイトで使用するデッキを選んでください",
-   "en": "",
+   "en": "Choose the deck to use in the fight",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:12",
    "jp": "[ea54]決定[ea55]戻る",
-   "en": "",
+   "en": "[ea54]OK[ea55]Back",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:13",
    "jp": "パートナーを選びます",
-   "en": "",
+   "en": "Choose your partner",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:14",
    "jp": "デッキを選びます",
-   "en": "",
+   "en": "Choose your deck",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:15",
    "jp": "この設定でよろしいですか？",
-   "en": "",
+   "en": "Are these settings all right?",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:16",
    "jp": "パートナーは選択できません",
-   "en": "",
+   "en": "You can't choose a partner",
    "box": "deckselect.300"
   },
   {
@@ -312,7 +312,7 @@
   {
    "id": "bin:deckselect:300:18",
    "jp": "ネオスタンダード",
-   "en": "",
+   "en": "Neo-Standard",
    "box": "deckselect.300"
   },
   {
@@ -384,13 +384,13 @@
   {
    "id": "bin:deckselect:300:31",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:32",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "deckselect.300"
   },
   {
@@ -468,25 +468,25 @@
   {
    "id": "bin:deckselect:300:45",
    "jp": "選択できるデッキがないので§初期デッキを用意しました",
-   "en": "",
+   "en": "There was no deck you could choose,§so a starter deck was prepared",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:46",
    "jp": "仮",
-   "en": "",
+   "en": "Temp:",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:47",
    "jp": "特別",
-   "en": "",
+   "en": "Special",
    "box": "deckselect.300"
   },
   {
    "id": "bin:deckselect:300:48",
    "jp": "初期デッキ",
-   "en": "",
+   "en": "Starter Deck",
    "box": "deckselect.300"
   },
   {
@@ -546,7 +546,7 @@
   {
    "id": "bin:deckselect:301:12",
    "jp": "[ea55]戻る",
-   "en": "",
+   "en": "[ea55]Back",
    "box": "deckselect.301"
   },
   {
@@ -822,7 +822,7 @@
   {
    "id": "bin:deckselect:301:59",
    "jp": "[ea54]決定[ea55]戻る",
-   "en": "",
+   "en": "[ea54]OK[ea55]Back",
    "box": "deckselect.301"
   },
   {
@@ -1140,49 +1140,49 @@
   {
    "id": "bin:deckselect:301:112",
    "jp": "雪乃 涼花",
-   "en": "",
+   "en": "Suzuka Yukino",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:113",
    "jp": "天珀 翠子",
-   "en": "",
+   "en": "Suiko Ameku",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:114",
    "jp": "柴 美波",
-   "en": "",
+   "en": "Minami Shiba",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:115",
    "jp": "江賀 瀬利奈",
-   "en": "",
+   "en": "Serina Ega",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:116",
    "jp": "夜月 アリア",
-   "en": "",
+   "en": "Aria Yozuki",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:117",
    "jp": "呉尾 菜々",
-   "en": "",
+   "en": "Nana Kureo",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:118",
    "jp": "襟沢 英",
-   "en": "",
+   "en": "Ei Erisawa",
    "box": "deckselect.301"
   },
   {
    "id": "bin:deckselect:301:119",
    "jp": "河遠 史緒",
-   "en": "",
+   "en": "Shio Kawato",
    "box": "deckselect.301"
   },
   {

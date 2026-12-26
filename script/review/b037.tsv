@@ -1,0 +1,4 @@
+Minor	bin:battlefield:275:5	「手札から」の “hand card” is unnatural English.	Choose a card from your hand to put into your waiting room.	Choose a hand card to put into your waiting room.
+Minor	bin:battlefield:275:18	「トリガーチェックします」の “Trigger check: checking” is redundant.	Perform a trigger check on the top card of the deck.	Trigger check: checking the top card of the deck.
+Minor	bin:battlefield:275:40	「キャラの入れ替え先」 asks for the swap destination. A character cannot swap with a position.	Choose a position for the swap.	Choose a position to swap the character with.
+Minor	bin:battlefield:277:60	「どちらの舞台のキャラを選びますか？」 has awkward English word order.	Whose stage will you choose a character from?	Choose a character on which stage?

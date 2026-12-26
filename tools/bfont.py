@@ -48,6 +48,10 @@ LATIN = range(0x20, 0x7F)
 # of them draw as vowels, so that a word can look like a name the card effects search for without matching it (cardlint).
 TWINS = {"a": "ｱ", "i": "ｲ", "u": "ｳ", "e": "ｴ", "o": "ｵ"}
 ALIASES = {0xA5: 0x5C, 0x203E: 0x7E, **{ord(kana): ord(vowel) for vowel, kana in TWINS.items()}}
+# The other halfwidth kana of FONTDEFAULT hold a condensed alphabet, for traits wider than their plate in battle.
+_FREE = [chr(c) for c in range(0xFF61, 0xFFA0) if chr(c) not in TWINS.values()]
+CONDENSED = dict(zip(" ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz", _FREE))
+CONDENSED_FACE = "RobotoCondensed-wght.ttf", 14, 480
 BASELINE = 13                  # rows above it hold the capitals, as in the original glyphs
 # Latin faces (docs/fonts.md): path under fonts/, size, weight axis or None. FONTSTORY2 is drawn 1:1. FONTDEFAULT also
 # fills the card text canvas, which the screen shows at 0.59 of its width, so it stays wider.
@@ -55,16 +59,31 @@ FACES = {"FONT/FONTSTORY2/FONTSTORY2.PGF": ("RobotoCondensed-wght.ttf", 15, 430)
          "SYSTEM/FONTDEFAULT/FONTDEFAULT.PGF": ("MPLUS1p-Medium.ttf", 14, None)}
 
 
+def condense(text):
+    """The text in the condensed letters of FONTDEFAULT."""
+    return "".join(CONDENSED[c] for c in text)
+
+
 def latin(data, face):
-    """The font with ASCII drawn from another face; everything else stays."""
+    """The font with ASCII drawn from another face; everything else stays. FONTDEFAULT gains the condensed letters."""
+    height, glyphs = load(data)
+    glyphs.update(drawn({code: chr(code) for code in LATIN}, face, height))
+    if face == FACES["SYSTEM/FONTDEFAULT/FONTDEFAULT.PGF"]:
+        glyphs.update(drawn({ord(kana): c for c, kana in CONDENSED.items()}, CONDENSED_FACE, height))
+    for code, same in ALIASES.items():
+        glyphs[code] = glyphs[same]
+    return dump(data, glyphs)
+
+
+def drawn(chars, face, height):
+    """{code: (width, pixels)} of {code: character} drawn from a face."""
     from PIL import Image, ImageDraw, ImageFont
     name, size, weight = face
     font = ImageFont.truetype(str(FONTS / name), size)
     if weight:
         font.set_variation_by_axes([weight])
-    height, glyphs = load(data)
-    for code in LATIN:
-        c = chr(code)
+    glyphs = {}
+    for code, c in chars.items():
         left, _, right, _ = font.getbbox(c, anchor="ls")
         advance = max(3, round(font.getlength(c)))
         shift = max(0, -left)                      # nothing may hang over the cell's edges: the engine cuts there
@@ -72,9 +91,7 @@ def latin(data, face):
         im = Image.new("L", (width, height))
         ImageDraw.Draw(im).text((shift, BASELINE), c, font=font, fill=255, anchor="ls")
         glyphs[code] = width, bytes(round(v / 17) for v in im.tobytes())
-    for code, same in ALIASES.items():
-        glyphs[code] = glyphs[same]
-    return dump(data, glyphs)
+    return glyphs
 
 
 def widths(data):

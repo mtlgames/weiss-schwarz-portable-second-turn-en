@@ -149,8 +149,10 @@ class Fonts(unittest.TestCase):
             self.assertEqual(bfont.load(bfont.dump(data, glyphs)), (height, glyphs))
             height2, latin = bfont.load(bfont.latin(data, face))
             self.assertEqual(height, height2)
-            ours = {*bfont.LATIN, *bfont.ALIASES}
-            self.assertFalse(set(bfont.ALIASES) & set(glyphs))
+            condensed = {ord(kana) for kana in bfont.CONDENSED.values()} if "FONTDEFAULT" in path else set()
+            ours = {*bfont.LATIN, *bfont.ALIASES, *condensed}
+            self.assertFalse({*bfont.ALIASES, *condensed} & set(glyphs))
+            self.assertFalse(condensed & set(bfont.ALIASES))
             self.assertEqual({k: v for k, v in latin.items() if k not in ours},
                              {k: v for k, v in glyphs.items() if k not in ours})
             self.assertLessEqual(ours, set(latin))

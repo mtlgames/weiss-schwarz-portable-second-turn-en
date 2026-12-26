@@ -69,7 +69,7 @@ Official English wording. The full sentence patterns are in docs/style-reference
 | 後列 | back stage / Back Stage | | | |
 | クロック | clock / Clock | | | |
 | ストック | stock / Stock | | | |
-| 思い出 | memory / Memory | | the zone; the keyword 記憶 is RECOLLECTION | |
+| 思い出 | memory / memories / remember | | the zone; the keyword 記憶 is RECOLLECTION | |
 | クライマックス | climax / Climax | | | |
 | ソウル | soul / Soul | | | |
 | 手札 | hand / Hand | | | |

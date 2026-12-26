@@ -6,79 +6,79 @@
   {
    "id": "bin:network_trade:227:3",
    "jp": "…他",
-   "en": "",
+   "en": "... and more",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:4",
    "jp": "タイトル",
-   "en": "",
+   "en": "Title",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:5",
    "jp": "カラー",
-   "en": "",
+   "en": "Color",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:6",
    "jp": "種類",
-   "en": "",
+   "en": "Type",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:7",
    "jp": "コスト",
-   "en": "",
+   "en": "Cost",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:8",
    "jp": "ソウル",
-   "en": "",
+   "en": "Soul",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:9",
    "jp": "能力",
-   "en": "",
+   "en": "Ability",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:10",
    "jp": "レア度",
-   "en": "",
+   "en": "Rarity",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:11",
    "jp": "トリガー",
-   "en": "",
+   "en": "Trigger",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:12",
    "jp": "カウンター",
-   "en": "",
+   "en": "Counter",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:13",
    "jp": "レベル",
-   "en": "",
+   "en": "Level",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:14",
    "jp": "特徴",
-   "en": "",
+   "en": "Trait",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:15",
    "jp": "[ea58][ea59]カテゴリ切替[ea56]カテゴリクリア[ea57]検索クリア[ea5c][ea5d]検索開始",
-   "en": "",
+   "en": "[ea58][ea59]Switch category[ea56]Clear category[ea57]Clear search[ea5c][ea5d]Search",
    "box": "network_trade.227"
   },
   {
@@ -96,13 +96,13 @@
   {
    "id": "bin:network_trade:227:18",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "network_trade.227"
   },
   {
    "id": "bin:network_trade:227:19",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "network_trade.227"
   },
   {
@@ -144,7 +144,7 @@
   {
    "id": "bin:network_trade:227:26",
    "jp": "[ea54]決定[ea55]戻る",
-   "en": "",
+   "en": "[ea54]OK[ea55]Back",
    "box": "network_trade.227"
   },
   {

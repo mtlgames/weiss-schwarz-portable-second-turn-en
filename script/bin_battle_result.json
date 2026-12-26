@@ -6,25 +6,25 @@
   {
    "id": "bin:battle_result:17:3",
    "jp": "[ea54]決定",
-   "en": "",
+   "en": "[ea54]OK",
    "box": "battle_result.17"
   },
   {
    "id": "bin:battle_result:17:4",
    "jp": "８連勝達成！！",
-   "en": "",
+   "en": "8 wins in a row!!",
    "box": "battle_result.17"
   },
   {
    "id": "bin:battle_result:17:5",
    "jp": "賞金",
-   "en": "",
+   "en": "Prize money",
    "box": "battle_result.17"
   },
   {
    "id": "bin:battle_result:17:7",
    "jp": "を獲得した！！",
-   "en": "",
+   "en": "earned!!",
    "box": "battle_result.17"
   }
  ]

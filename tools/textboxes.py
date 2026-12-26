@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bfont  # noqa: E402
 import bintbl  # noqa: E402
 import boxinfo  # noqa: E402
+import cardlint  # noqa: E402
 import codec  # noqa: E402
 import disc  # noqa: E402
 import eboot  # noqa: E402
@@ -45,7 +46,6 @@ class Box(NamedTuple):
     layouts: tuple             # (file, INFONAME) of each place the text is drawn
     width: int = 0             # less than the layout's width: another text shares the line, or the art is narrower
     cut: int = 0               # up to this many pixels are drawn, but one of the places cuts them at `width`: a warning
-    font: str = ""             # the font of the narrowest place, when the build changes it
 
 
 BOXES = {
@@ -72,7 +72,7 @@ BOXES = {
                       (SKIN, "CARDABILITYCARDNAME1"), (BATTLE, "CARDINFONAME")),
                      213, 255),    # the battle side panel runs off the screen (20 Japanese names do); the others do not
     "card.trait": Box(((SELECT, "EDITSELECTCARDFEATURE1"), (SKIN, "SUBFEATURE1"), (BATTLE, "CARDINFOFEATURE1")),
-                      88, font=STORY),       # the plate in the battle side panel (insert.narrow_traits); others: 127
+                      88),         # the plate in the battle side panel
     "card.flavor": Box(((BATTLE, "CARDINFOFLAVOR"),), 484),          # the panel's edges fade out
     "card.flavor_cx": Box(((BATTLE, "CARDINFOFLAVORCX"),), 404),
     "card.rules": Box(((BATTLE, "CARDINFOTEXT"),)),
@@ -276,7 +276,7 @@ def shapes():
             raise ValueError(f"{group}: some of its layouts wrap and some do not")
         width = min(s.width for s in found)
         # the default font is the wider of the two
-        font = box.font or (DEFAULT if any(s.font == DEFAULT for s in found) else STORY)
+        font = DEFAULT if any(s.font == DEFAULT for s in found) else STORY
         # a glyph that ends on the box's last pixel is already refused
         out[group] = Shape(min(width - 1, box.width or width), min(s.lines for s in found), found[0].wrap, font)
     d.close()
@@ -327,6 +327,8 @@ def layout(text, shape):
 def misfits(id_, group, text):
     """What is wrong with an English text in its box."""
     s = shapes()[group]
+    if group == "card.trait" and text in cardlint.CONDENSED:
+        text = bfont.condense(text)
     lines = layout(text, s)
     most = max(s.width, BOXES[group].cut)
     out = [f"{id_} {group}: {pixels(x, s.font)} px, box {most}: {x}" for x in lines if pixels(x, s.font) > most]
