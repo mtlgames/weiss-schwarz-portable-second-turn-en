@@ -1,6 +1,9 @@
 pattern	verdict	why
  1いうえおか	placeholder	font texture the game overwrites with letters at run time
 ^CLIMAX/RG/RG_W10_075/DEMOCLIMAX.GMO (2E344|4E89C) 	developer note	notes between sprites, never on screen
+^CLIMAX/MK/MK_S11_104/DEMOCLIMAX.GMO 2BA4 	card and signs	text of the card, and the banner in its art: cardart.SIGNS (D18)
+^CLIMAX/NA/NA_W12_050/DEMOCLIMAX.GMO 5294 	card and signs	text of the card, and the sign in its art: cardart.SIGNS (D18)
+^CLIMAX/SY/SY_W08_050/DEMOCLIMAX.GMO 39BC 	card and signs	text of the card, and the black board and the papers in its art: cardart.SIGNS; half a price tag behind a head stays, no word can be read on it (D18)
 ^CLIMAX/	drawn by cardart.py	text of the card in its climax demo
 ^MENU/ONEGAIRESULT/INTEGRATE.FRP 8800 	developer note	stand-in card back; the game puts the finishing card there
 ^SHEET/SHEETAB1PLAYER/	kept	the logo reads "Angel Beats!"; its reading below is 2 px high, not legible (D17)

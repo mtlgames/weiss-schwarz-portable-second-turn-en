@@ -47,3 +47,9 @@
 - graphics.md §Edit: English on a coin or badge should be as tall as the kanji it replaces (big size, small width factor):
   it hides the guessed art; half-height letters left smears on 11 skins.
 - graphics.md §Survey: read the survey's notes before ruling a finding out; "lettering in art" was already listed there.
+- SKILL.md §Review: a cache in front of a review hash must be keyed on everything the picture shows (the whole card with its
+  text, font contents), or a stale hash passes. Test it: change an input in memory, compare with a drawing from scratch.
+- graphics.md §Survey: a broad scope rule ("this folder is drawn by tool X") hides what the survey notes beside the text
+  (signs in the art). Let the gate fail on such a note until the row has a ruling of its own.
+- graphics.md §Edit: show the reviewer the whole original sign: a hand-lettered small line (すずか書) was wiped with the
+  large one and nobody missed it until codex saw the enlarged demo texture.

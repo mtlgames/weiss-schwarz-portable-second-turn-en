@@ -28,6 +28,7 @@ import brp
 import cardart
 import cardlogo
 import disc
+import gfx
 import gimw
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -159,6 +160,13 @@ def decode(pmf):
     return np.frombuffer(r.stdout, np.uint8).reshape(-1, H, W, 3)
 
 
+def frame_count(pmf):
+    """How many frames decode, without holding them: six whole movies at a time took 2 GB."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "mpeg", "-i", "-", "-an", "-pix_fmt", "rgb24", "-f", "framecrc", "-"],
+                       input=pmf[HDR:], capture_output=True, check=True)
+    return sum(not line.startswith(b"#") for line in r.stdout.splitlines())
+
+
 def drop_version(unit):
     """An access unit without x264's version string (SEI type 5)."""
     at = [m.start() - (m.start() > 0 and unit[m.start() - 1] == 0) for m in re.finditer(b"\0\0\1", unit)]
@@ -249,8 +257,7 @@ def convert(pmf, painter):
                 raise ValueError("a GOP does not fit its packs")
             out[HDR + a * PACK:HDR + b * PACK] = data
         at += n
-    CACHE.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(out)
+    gfx.keep(path, bytes(out))
     return bytes(out)
 
 
@@ -261,7 +268,7 @@ def problems(old, new):
         bad.append("size, header or GOPs differ")
     if any(x[:14] != y[:14] or (any(s == 0xBD for s, *_ in i) and x != y) for (x, i), (y, _) in zip(a, b)):
         bad.append("a clock or an audio pack changed")
-    if len(access_units(video(b))) != sum(n for *_, n in gops(b)) or len(decode(new)) != len(decode(old)):
+    if len(access_units(video(b))) != sum(n for *_, n in gops(b)) or frame_count(new) != frame_count(old):
         bad.append("frames are missing")
     return bad
 

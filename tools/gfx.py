@@ -35,6 +35,7 @@ Text too wide for its box is squeezed to 0.7 of its width at most, then the chec
 import csv
 import hashlib
 import io
+import os
 import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -484,6 +485,23 @@ def edits(d, names=None, problems=None):
 TEXT_PALETTE = {"SYSTEM/FONTDATA/FONTPICT.GIM"}
 
 
+def keep(path, data):
+    """Write a cache file in one step: checks that run side by side share the caches."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    part = path.with_name(f"{path.name}.{os.getpid()}")
+    part.write_bytes(data)
+    try:
+        part.replace(path)
+    except PermissionError:         # Windows, while another process reads the same finished file
+        part.unlink()
+
+
+@lru_cache(None)
+def fonts():
+    """A hash of every font file."""
+    return hashlib.sha1(b"".join(f.name.encode() + f.read_bytes() for f in sorted(FONTS.glob("*.ttf")))).digest()
+
+
 def encoded(job):
     """(the GIM with its rows drawn, problems), from work/gfxcache/ when neither the table, the tools nor the fonts
     changed."""
@@ -491,14 +509,14 @@ def encoded(job):
     key = hashlib.sha1(b"".join(Path(p).read_bytes() for p in (__file__, gimw.__file__)))
     if any(w.startswith("logo=") for r in rows for w in r["words"]):
         key.update((GFX / "logos.tsv").read_bytes())
-    key.update(gim + repr(rows).encode() + repr(sorted((f.name, f.stat().st_size) for f in FONTS.glob("*.ttf"))).encode())
+    key.update(gim + repr(rows).encode() + fonts())
     path = CACHE / f"{key.hexdigest()}.bin"
     if path.is_file():
         return path.read_bytes(), []
     problems = []
     data = gimw.write(gim, redraw(gimw.read(gim)[1], rows, problems), own_palette=rows[0]["source"] not in TEXT_PALETTE)
     if not problems:
-        path.write_bytes(data)
+        keep(path, data)
     return data, problems
 
 
@@ -703,6 +721,8 @@ def check():
                     problems.append(f"not drawn: {' '.join(copy)}, a copy of {' '.join(key)} {r['japanese'][:30]}")
                     break
         count[verdict] = count.get(verdict, 0) + 1
+        if verdict == "drawn by cardart.py" and re.search(r"(lettering|sign|writing) in art", r["note"]):
+            problems.append(f"writing in the art without a row of its own in scope.tsv: {key[0]} {r['note']}")
         if verdict is None:
             problems.append(f"not drawn: {key[0]} {key[1]} {r['japanese'][:40]}")
     print("graphics: " + ", ".join(f"{n} {v or 'missing'}" for v, n in sorted(count.items(), key=str)))

@@ -51,7 +51,24 @@ class Review(unittest.TestCase):
         found = review.pictures()
         drawn = {f"{s} {o}" for g in review.gfx.groups() for s, o, _ in review.gfx.group(g)}
         self.assertEqual(set(found), drawn | {f"LOGO {n}" for n in review.logo_rows()}
-                         | {"SIGN MK_S11_104", "SIGN NA_W12_050"})
+                         | {"SIGN MK_S11_104", "SIGN NA_W12_050", "SIGN SY_W08_050"})
+
+    def test_new_text_on_an_example_card_needs_a_review(self):
+        """The rules box of a card grows with its text and may cover the sign or the logo beside it."""
+        import cardart
+        load = cardart.load
+        before = review.pictures()
+
+        def other(d):
+            cards = load(d)
+            cards["NA_W12_050"]["name"] = "Get Well Soon!"
+            return cards
+        with mock.patch.object(cardart, "load", other):
+            after = review.pictures()
+            with mock.patch.object(cardart, "cached", lambda kind, job: getattr(cardart, f"make_{kind}")(job)):
+                fresh = review.draw_hashes(["SIGN NA_W12_050"])
+        self.assertEqual(after["SIGN NA_W12_050"][0], fresh["SIGN NA_W12_050"])
+        self.assertEqual({k for k in after if after[k] != before[k]}, {"SIGN NA_W12_050"})
 
     def test_a_picture_drawn_differently_needs_a_review(self):
         id_, redraw = "{} {}".format(*review.gfx.group("titles")[0][:2]), review.gfx.redraw

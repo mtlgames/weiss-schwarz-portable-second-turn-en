@@ -422,39 +422,79 @@ def paint(c, card, plates, icons, place=None, only=None):
 
 # ---- writing inside the art
 
-# Hand-written signs on plain white: [(rectangle the Japanese ink is taken from)], [(box, English)], ink. The black board
-# of SY_W08_050 stays: scenery half hidden behind the characters (docs/decisions.md D18).
+# Hand-written signs (docs/decisions.md D18), {card: [(what the Japanese is taken from, [(box, English)], ink, chalk)]}.
+# That is a rectangle on white paper, or a polygon where characters stand close: ink is what is darker than the paper,
+# chalk what is lighter than the board.
 SIGNS = {
-    "MK_S11_104": ([(22, 198, 98, 231.5), (98, 198, 235, 230.4)], [((25, 203, 56, 226), "Yay!"), ((69, 202, 234, 226), "Milky Holmes Assembles!")],
-                   (40, 56, 56)),
-    "NA_W12_050": ([(57, 191, 200.5, 229)], [((97, 196, 213, 221), "Get Well Soon")], (24, 24, 24)),
+    "MK_S11_104": [([(22, 198, 98, 231.5), (98, 198, 235, 230.4)],
+                    [((25, 203, 56, 226), "Yay!"), ((69, 202, 234, 226), "Milky Holmes Assembles!")], (40, 56, 56), False)],
+    # the polygon takes what the last stroke leaves beside the heart; the small line is すずか書
+    "NA_W12_050": [([(57, 191, 200.5, 229), [(194, 214), (200.8, 214), (200.8, 219), (200.2, 223), (194, 223)]],
+                    [((97, 196, 213, 221), "Get Well Soon"), ((155, 219, 198, 227.5), "Written by Suzuka")],
+                    (24, 24, 24), False)],
+    "SY_W08_050": [
+        # どんぐり, the name of the café, beside a drawn acorn
+        ([[(101.5, 117), (117, 114.5), (174, 118), (174, 143), (168, 147), (162, 148), (148, 157), (115.5, 157),
+           (112.5, 154), (111.5, 147), (107, 145), (106.2, 143), (103.8, 130.7)]],
+         [((109, 119, 175, 146), "Acorn")], (150, 186, 186), True),
+        # 焼きソバ on the menu, cut off by a sleeve
+        ([[(28, 148.8), (42.3, 148.2), (41.5, 150.5), (37.5, 153.4), (32.8, 154.8), (28.4, 155.2)]],
+         [((28.8, 148.8, 39.5, 154.4), "Yaki")], (150, 186, 186), True),
+        # and on the wall; キ of the same word on a paper that leaves the picture
+        ([(230.3, 122, 251, 147.5)], [((230.8, 130, 251, 138.5), "Yaki-"), ((230.8, 138, 251, 146.5), "soba")],
+         (70, 70, 74), False),
+        ([[(251, 179), (254.3, 177.5), (254.3, 191.5),(249.2, 188.5), (249.2, 182.5)]],
+         [((249.5, 180, 255, 189.5), "K")], (70, 70, 74), False)],
 }
 MARKER = "Fredoka-wght.ttf"
 
 
+def wipe_paper(c, x0, y0, x1, y1):
+    rows, cols = c.box(x0 - 4, y0 - 4, x1 + 4, y1)          # the name plate below must not bleed in
+    y, x = c.box(x0, y0, x1, y1)
+    near = c.a[rows, cols]
+    dark = np.zeros(near.shape[:2], np.uint8)
+    inside = slice(y.start - rows.start, y.stop - rows.start), slice(x.start - cols.start, x.stop - cols.start)
+    dark[inside] = near[inside][..., :3].max(2) < 175
+    k = 2 * round(1.5 * c.s) + 1
+    dark = cv2.dilate(dark, np.ones((k, k), np.uint8))
+    near[..., :3] = np.where(dark[..., None] > 0, cv2.inpaint(near[..., :3].copy(), dark, 4, cv2.INPAINT_TELEA),
+                             near[..., :3])
+
+
+def wipe_polygon(c, points, chalk):
+    """The writing gives way to the colour around it; nothing outside the polygon changes."""
+    inside = np.zeros(c.a.shape[:2], np.uint8)
+    cv2.fillPoly(inside, [np.int32([(round(c.s * x + c.dx), round(c.s * y + c.dy)) for x, y in points])], 1)
+    red = c.a[..., 0].astype(np.float32)                    # the board is green: chalk of every colour shows in red
+    written = red > np.median(red[inside > 0]) + 7 if chalk else red < np.percentile(red[inside > 0], 70) - 12
+    k = 2 * round(c.s) + 1
+    written = cv2.dilate((written & (inside > 0)).astype(np.uint8), np.ones((k, k), np.uint8)) & inside
+    bare = (inside & (1 - written)).astype(np.float32)
+    part = c.a[..., :3].astype(np.float32) * bare[..., None]
+    size = (0, 0), 5 * c.s
+    ground = cv2.GaussianBlur(part, *size) / np.maximum(cv2.GaussianBlur(bare, *size), 1e-4)[..., None]
+    c.a[..., :3] = np.where(written[..., None] > 0, np.clip(np.rint(ground), 0, 255), c.a[..., :3]).astype(np.uint8)
+
+
 def sign(c, card):
-    """The English of a sign in the art, in letters that dance a little like the original's."""
-    if not card.get("sign"):
-        return
-    gone, texts, ink = card["sign"]
-    for x0, y0, x1, y1 in gone:
-        rows, cols = c.box(x0 - 4, y0 - 4, x1 + 4, y1)          # the name plate below must not bleed in
-        y, x = c.box(x0, y0, x1, y1)
-        near = c.a[rows, cols]
-        dark = np.zeros(near.shape[:2], np.uint8)
-        inside = slice(y.start - rows.start, y.stop - rows.start), slice(x.start - cols.start, x.stop - cols.start)
-        dark[inside] = near[inside][..., :3].max(2) < 175
-        k = 2 * round(1.5 * c.s) + 1
-        dark = cv2.dilate(dark, np.ones((k, k), np.uint8))
-        near[..., :3] = np.where(dark[..., None] > 0, cv2.inpaint(near[..., :3].copy(), dark, 4, cv2.INPAINT_TELEA),
-                                 near[..., :3])
+    """The English of the signs in the art."""
+    for gone, texts, ink, chalk in card.get("sign", ()):
+        for place in gone:
+            wipe_polygon(c, place, chalk) if isinstance(place, list) else wipe_paper(c, *place)
+        write_sign(c, texts, ink, chalk)
+
+
+def write_sign(c, texts, ink, chalk):
+    """Letters that dance a little like the original's; large ones in chalk are outlines, shaded inside."""
     k, m = c.s * FINE, c.mask()
+    weight = 600 if chalk else 420
     for (x0, y0, x1, y1), text in texts:
         font = ImageFont.truetype(str(ROOT / "fonts" / MARKER), 200)
-        font.set_variation_by_axes([420, 100])
+        font.set_variation_by_axes([weight, 100])
         size = min((x1 - x0) / font.getlength(text) * 200, (y1 - y0) / 0.95)
         font = ImageFont.truetype(str(ROOT / "fonts" / MARKER), round(size * k))
-        font.set_variation_by_axes([420, 100])
+        font.set_variation_by_axes([weight, 100])
         at = (x0 + x1) / 2 * k - font.getlength(text) / 2
         for i, letter in enumerate(text):
             tile = Image.new("L", (round(size * k * 1.6),) * 2)
@@ -467,6 +507,10 @@ def sign(c, card):
                 m.paste(255, (round(middle + c.dx * FINE - tile.width / 2), round(line * k + c.dy * FINE - tile.height / 2)),
                         tile)
             at += font.getlength(letter)
+        if chalk and size > 12:
+            solid, r = np.asarray(m), 2 * round(0.55 * k) + 1
+            core = cv2.erode(solid, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (r, r)))
+            m = Image.fromarray(np.where(core > 0, solid * 0.5, solid * 0.85).astype(np.uint8))
     c.lay(m, ink, 1.1)
 
 
@@ -596,17 +640,19 @@ def make_demo(job):
 
 @lru_cache(None)
 def tools():
-    """What a finished picture depends on besides its card."""
-    return b"".join(Path(p).read_bytes() for p in (__file__, cardlogo.__file__, gfx.__file__, gfx.GFX / "logos.tsv"))
+    """A hash of what a finished picture depends on besides its card."""
+    return hashlib.sha1(b"".join(Path(p).read_bytes() for p in (
+        __file__, cardlogo.__file__, gfx.__file__, gimw.__file__, gfx.GFX / "logos.tsv")) + gfx.fonts()).digest()
 
 
 def cached(kind, job):
+    """The finished pictures of a job, drawn again when anything it is drawn from is different."""
     key = hashlib.sha1(tools() + pickle.dumps((kind, job))).hexdigest()
     path = CACHE / f"{key}.bin"
     if path.is_file():          # only ever written below, on this machine
         return pickle.loads(path.read_bytes())
     out = {"card": make_card, "demo": make_demo}[kind](job)
-    path.write_bytes(pickle.dumps(out))
+    gfx.keep(path, pickle.dumps(out))
     return out
 
 
@@ -630,7 +676,6 @@ def jobs(d, only=None):
 
 def edits(d):
     """{path under FILES/: new file} for every card picture and climax demo."""
-    CACHE.mkdir(parents=True, exist_ok=True)
     work = list(jobs(d))
     with ProcessPoolExecutor(JOBS) as pool:
         return {path: data for out in pool.map(cached, *zip(*work), chunksize=8) for path, data in out}

@@ -67,40 +67,35 @@ def pictures():
     for name in gfx.groups():
         for source, offset, drawn in gfx.group(name):
             id_ = f"{source} {offset}"
-            used = [logos[w[5:]] for r in drawn for w in r["style"].split() if w.startswith("logo=")]
+            used = [logos[w[5:]] for r in drawn for w in r["words"] if w.startswith("logo=")]
             english = " / ".join(dict.fromkeys(r["text"] for r in drawn if r["text"] != "-"))
             named[id_] = japanese.get((source, offset), ""), english or "(only removed)"
             wanted[id_] = [drawn, used]
     for name, design in logos.items():
         named[f"LOGO {name}"] = "series logo", " ".join(r["text"] for r in design)
-        wanted[f"LOGO {name}"] = design
-    for name, (_, texts_, _) in cardart.SIGNS.items():
-        named[f"SIGN {name}"] = "hand-written sign in the art of the card", " ".join(t for _, t in texts_)
-        wanted[f"SIGN {name}"] = cardart.SIGNS[name]
-    hashes = pixel_hashes(wanted)
+    for name, signs in cardart.SIGNS.items():
+        named[f"SIGN {name}"] = ("hand-written signs in the art of the card, on its picture and in its climax demo",
+                                 " / ".join(t for _, texts_, *_ in signs for _, t in texts_))
+    # Cards: always from the finished pictures, which cardart keeps by all they are drawn from, the card's text included.
+    hashes = {**pixel_hashes(wanted), **draw_hashes([i for i in named if i not in wanted])}
     return {id_: (hashes[id_], hashes[id_], *names) for id_, names in named.items()}
 
 
 def pixel_hashes(wanted):
-    """{id: hash of the English picture}; wanted: {id: what it is drawn from}. Drawn again only when that or the code
-    changed (work/review/pixels.json)."""
+    """{id: hash of the English picture} of menu pictures; wanted: {id: what it is drawn from}. Drawn again only when
+    that, the code or a font changed (work/review/pixels.json)."""
     import cardart
     from concurrent.futures import ProcessPoolExecutor
     path = WORK / "pixels.json"
     known = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
-    fonts = [(p.name, p.stat().st_size) for p in sorted((ROOT / "fonts").glob("*.ttf"))]
-    code = hashlib.sha1(cardart.tools() + (ROOT / "tools/gimw.py").read_bytes() + repr(fonts).encode()).hexdigest()
+    code = cardart.tools().hex()
     keys = {id_: digest(code, id_, json.dumps(v, ensure_ascii=False, sort_keys=True)) for id_, v in wanted.items()}
     todo = [id_ for id_, key in keys.items() if key not in known]
     if todo:
-        cards = [i for i in todo if i.startswith(("LOGO ", "SIGN "))]
-        plain = [i for i in todo if i not in cards]
-        parts = [p for p in ([cards] + [plain[n::12] for n in range(12)]) if p]
-        with ProcessPoolExecutor(4) as pool:
-            for found in pool.map(draw_hashes, parts):
+        with ProcessPoolExecutor(8) as pool:
+            for found in pool.map(draw_hashes, [p for p in (todo[n::16] for n in range(16)) if p]):
                 known.update((keys[i], h) for i, h in found.items())
-        WORK.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps({k: known[k] for k in keys.values()}), encoding="utf-8")
+        gfx.keep(path, json.dumps({k: known[k] for k in keys.values()}).encode())
     return {id_: known[key] for id_, key in keys.items()}
 
 
@@ -117,14 +112,18 @@ def drawn_pictures(ids):
     d, out = disc.Disc(), {}
     images = {f"{s} {o}": rows_ for g in gfx.groups() for s, o, rows_ in gfx.group(g)}
     on = {i: example_cards(d, i) for i in ids if i.startswith(("LOGO ", "SIGN "))}
-    cards = {}
+    cards, demos = {}, {}
     if on:
         for kind, job in cardart.jobs(d, {n for names in on.values() for n in names}):
             if kind == "card":
-                cards[job[0]] = [cardart.upright(gimw.read(x)[1], job[1]) for x in (job[2], cardart.make_card(job)[0][1])]
+                new = cardart.cached(kind, job)[0][1]
+                cards[job[0]] = [(*(cardart.upright(gimw.read(x)[1], job[1]) for x in (job[2], new)), "card")]
+            elif job[0] in cardart.SIGNS:
+                new = cardart.cached(kind, job)[0][1]
+                demos[job[0]] = [(*(gimw.read(x, at)[1] for x in (job[4], new)), "demo") for at, _ in job[3]]
     for id_ in ids:
         if id_ in on:
-            out[id_] = [(*cards[n], n) for n in on[id_]]
+            out[id_] = [p for n in on[id_] for p in cards[n] + (demos.get(n, []) if id_.startswith("SIGN ") else [])]
         else:
             source, offset = id_.rsplit(" ", 1)
             old = gimw.read(d.read(gfx.path_of(source)), int(offset, 16))[1]
@@ -205,16 +204,18 @@ def pair(before, after, turn):
     return out
 
 
-def whole_card(before, after):
-    """A whole card, original and English side by side. A climax card lies: its art is wider than high."""
+def whole_card(before, after, demo):
+    """A whole card, original and English side by side. A climax card lies: its art is wider than high. In a climax demo
+    it stands at twice the size at the top of the texture."""
     import numpy as np
     from PIL import Image
     climax = bool(before[128:, 200:, 3].any())
-    ims = [Image.fromarray(np.ascontiguousarray(x[..., :3])).crop((0, 73, 256, 256) if climax else (0, 0, 183, 256))
-           for x in (before, after)]
-    out = Image.new("RGB", (ims[0].width * 4 + 6, ims[0].height * 2), (255, 0, 255))
+    part = (0, 0, 512, 366) if demo else (0, 73, 256, 256) if climax else (0, 0, 183, 256)
+    ims = [Image.fromarray(np.ascontiguousarray(x[..., :3])).crop(part) for x in (before, after)]
+    zoom = 1 if demo else 2
+    out = Image.new("RGB", (ims[0].width * 2 * zoom + 6, ims[0].height * zoom), (255, 0, 255))
     for k, i in enumerate(ims):
-        out.paste(i.resize((i.width * 2, i.height * 2), Image.LANCZOS), (k * (i.width * 2 + 6), 0))
+        out.paste(i.resize((i.width * zoom, i.height * zoom), Image.LANCZOS), (k * (i.width * zoom + 6), 0))
     return out
 
 
@@ -224,7 +225,7 @@ def sheet(name, ids):
     drawn, out = drawn_pictures(ids), []
     for n, id_ in enumerate(ids, 1):
         cards = id_.startswith(("LOGO ", "SIGN "))
-        parts = [whole_card(a, b) if cards else pair(a, b, how) for a, b, how in drawn[id_]]
+        parts = [whole_card(a, b, how == "demo") if cards else pair(a, b, how) for a, b, how in drawn[id_]]
         im = Image.new("RGB", (max(p.width for p in parts) + 4, sum(p.height + 4 for p in parts) + 18))
         ImageDraw.Draw(im).text((2, 2), f"#{n}  original | English", fill=(255, 255, 0))
         y = 18

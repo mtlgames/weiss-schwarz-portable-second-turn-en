@@ -46,7 +46,8 @@ transcriptions as hints, rows noted `unclear` or `key-matched` need a zoom, and 
 - **Review:** `tools/review.py` shows codex every redrawn picture beside its original (docs/graphics-reviewer-brief.md) and
   keeps the result per picture in `script/review/`. The hash is of the drawn pixels, so a change in a table, a font or the
   drawing code makes a picture due again (another OpenCV or Pillow version may too).
-- **Signs in the art of cards** (D18): `cardart.SIGNS`.
+- **Signs in the art of cards** (D18): `cardart.SIGNS`, on the card picture, its climax demo and its movie. A survey row whose
+  note says "in art" needs a row of its own in `gfx/scope.tsv`: `gfx.py check` fails when only the general one covers it.
 - **XMB pictures:** `PIC0`, `PIC1`, `ICON0` are drawn from the redrawn menu logo (`gfx.pngs`).
 - **Movies:** `tools/pmf.py`. The card stands at (64, 9), 1.376 times its L picture; the English fades in with the original.
   Only the GOPs of the last two seconds are encoded again, in the original's packs; `build.py` writes them in place.
