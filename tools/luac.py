@@ -31,8 +31,8 @@ class Proto:
 
 
 class Reader:
-    def __init__(self, data, pos=0):
-        self.d, self.p = data, pos
+    def __init__(self, data, pos=0, size_t=4):
+        self.d, self.p, self.size_t = data, pos, size_t
 
     def take(self, n):
         b = self.d[self.p:self.p + n]
@@ -45,7 +45,7 @@ class Reader:
         return struct.unpack("<I", self.take(4))[0]
 
     def string(self):
-        n = self.int()
+        n = int.from_bytes(self.take(self.size_t), "little")
         if not n:
             return None
         b = self.take(n)
@@ -119,6 +119,25 @@ def _proto(p):
 
 def dump(p):
     return HEADER + _proto(p)
+
+
+def compile_source(source):
+    """Proto for Lua 5.1 source (bytes), compiled with lupa (host size_t, rewritten to 4 by dump)."""
+    import lupa.lua51
+    rt = lupa.lua51.LuaRuntime(encoding=None)
+    data = rt.eval(b"function(s) return string.dump(assert(loadstring(s))) end")(source)
+    r = Reader(data, 12, size_t=data[8])
+    return r.proto()
+
+
+def prepend_call(p, chunk):
+    """Make p run the proto `chunk` (no arguments, no upvalues) before its own code. Jumps are relative."""
+    p.protos.append(chunk)
+    closure = OPS.index("CLOSURE") | ((len(p.protos) - 1) << 14)
+    call = OPS.index("CALL") | (1 << 23) | (1 << 14)
+    p.code[:0] = [closure, call]
+    if p.lines:
+        p.lines[:0] = [0, 0]
 
 
 def walk(p, path="0"):
