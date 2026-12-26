@@ -1,0 +1,238 @@
+"""ebootw.py: write English into the plain EBOOT ELF, patch its code, re-sign it (docs/re/text.md §EBOOT).
+
+Strings: every text string is reached only through its start address, from pointer words (R_MIPS_32) or lui/addiu pairs
+(tests/test_insert.py). A replaced string gives its slot to a pool; new strings take the pool first, then a blob behind
+.bss (the data segment gets file bytes for .bss and the blob; sections and relocations move back in the file).
+
+Card rules text: the game joined up to 11 numbered pieces per ability (function 0x1BDE8). The patched function returns
+one whole string per ability record from TABLE, so a sentence is written as one. The keyword pieces stay as they are:
+card searches compare them (0x660D8), nothing draws them any more.
+
+Line breaks: the text renderer keeps a run of digits on one line (0x134D4-0x134F4). The run is widened to every
+character from "!" to "~", so English breaks at spaces."""
+import struct
+import tempfile
+from pathlib import Path
+
+import eboot
+
+BLOB_MAX = 0x60000
+RECORDS, RECORD_COUNT, RECORD_SIZE = eboot.RECORDS, eboot.RECORD_COUNT, eboot.RECORD_SIZE
+TABLE = eboot.EFFECTS[0] + 0xCC          # 0x160CB4: the piece pointers behind the keywords, 1256 relocated words
+
+R_WORD, R_HI16, R_LO16 = 2, 5, 6
+
+WRAP = [      # address, old instruction, new instruction
+    (0x134D4, 0x28A60030, 0x28A60021),   # slti a2, char, '0' -> '!'
+    (0x134DC, 0x28A5003A, 0x28A5007F),   # slti a1, char, '9' + 1 -> '~' + 1
+    (0x134EC, 0x28A60030, 0x28A60021),   # the same two for the character before
+    (0x134F4, 0x28A5003A, 0x28A5007F),
+]
+
+
+class Writer:
+    def __init__(self, data):
+        self.elf = eboot.Elf(data)
+        self.orig = data
+        self.data = bytearray(data)
+        self.log = []                    # (file offset, original bytes, new bytes, what)
+        self.blob = bytearray()
+        self.free = []                   # [start, end) link addresses of the pool
+        self.known = {}                  # bytes -> address
+        self.pointers = {}               # target -> pointer word addresses
+        for at, target in self.elf.words.items():
+            self.pointers.setdefault(target, []).append(at)
+        self.code = code_references(self.elf)
+        start, size = self.elf.segments[1][1], self.elf.memory[1]
+        self.blob_at = (start + size + 15) // 16 * 16
+
+    def put(self, address, new, what, old=None):
+        off = self.elf.offset(address)
+        before = self.orig[off:off + len(new)]
+        if old is not None and before != old:
+            raise ValueError(f"{what}: {address:#x} holds {before.hex()}, expected {old.hex()}")
+        self.log.append((off, before, bytes(new), what))
+        self.data[off:off + len(new)] = new
+
+    def word(self, address, value, what):
+        self.put(address, struct.pack("<I", value & 0xFFFFFFFF), what)
+
+    # ---- strings ----
+    def release(self, address):
+        """Give a string's slot to the pool."""
+        self.free.append((address, address + self.elf.slot(address) + 1))
+
+    def merge_pool(self):
+        merged = []
+        for start, end in sorted(self.free):
+            if merged and start <= merged[-1][1]:
+                merged[-1][1] = max(end, merged[-1][1])
+            else:
+                merged.append([start, end])
+        self.free = merged
+        for start, end in merged:        # nothing Japanese stays behind in the slots
+            self.put(start, bytes(end - start), "pool")
+
+    def place(self, raw):
+        """The address of the string raw, stored once."""
+        if raw in self.known:
+            return self.known[raw]
+        need = (len(raw) + 4) // 4 * 4
+        best = min((r for r in self.free if r[1] - r[0] >= need), key=lambda r: r[1] - r[0], default=None)
+        if best:
+            at = best[0]
+            best[0] += need
+            self.put(at, raw + b"\0", "string")
+        else:
+            at = self.blob_at + len(self.blob)
+            self.blob += raw.ljust(need, b"\0")
+        self.known[raw] = at
+        return at
+
+    def point(self, old, new):
+        """Every reference to the string at old now reads the string at new."""
+        for at in self.pointers.get(old, ()):
+            base = self.elf.bases[at]
+            self.word(at, new - base, "pointer")
+        for lui, lo, base in self.code.get(old, ()):
+            value = new - base
+            for at, half in ((lui, (value + 0x8000) >> 16), (lo, value & 0xFFFF)):
+                off = self.elf.offset(at)
+                w = struct.unpack_from("<I", self.orig, off)[0]
+                self.word(at, w & 0xFFFF0000 | half & 0xFFFF, "code reference")
+
+    def replace(self, strings):
+        """{address: bytes}: replace the strings, moving each."""
+        for at in strings:
+            if at not in self.pointers and at not in self.code:
+                raise ValueError(f"string {at:#x}: no reference found")
+        fixed = {at for at in strings if any(ref is None for ref in self.code.get(at, ()))}
+        for at in fixed:                 # a lui shared with another string: stays in its slot
+            if len(strings[at]) > self.elf.slot(at):
+                raise ValueError(f"string {at:#x} cannot move and is longer than {self.elf.slot(at)} bytes")
+        for at in strings:
+            if at not in fixed:
+                self.release(at)
+        self.merge_pool()
+        for at in fixed:
+            self.put(at, strings[at].ljust(self.elf.slot(at) + 1, b"\0"), "string in place")
+        for at in sorted(set(strings) - fixed, key=lambda a: -len(strings[a])):
+            self.point(at, self.place(strings[at]))
+
+    # ---- card rules text ----
+    def abilities(self, texts):
+        """texts[k] = bytes of ability record k + 1. Call after replace(): the piece slots join the pool there."""
+        if len(texts) != RECORD_COUNT:
+            raise ValueError(f"{len(texts)} ability texts, expected {RECORD_COUNT}")
+        for k, raw in enumerate(texts):
+            at = TABLE + 4 * k
+            self.word(at, self.place(raw) - self.elf.bases[at], "ability pointer")
+        for at in range(TABLE + 4 * RECORD_COUNT, eboot.EFFECTS[1], 4):     # unused pointers into cleared slots
+            self.word(at, self.place(b"") - self.elf.bases[at], "unused pointer")
+        self.ability_code()
+
+    def ability_code(self):
+        """0x1BDE8(object): object[4] = record -> TABLE[(record - RECORDS) / 20]. The new code sits between the words
+        the loader relocates: two lui/addiu pairs are reused, no jal word is touched or run."""
+        a0, a1, a2, v0, zero, ra = 4, 5, 6, 2, 0, 31
+
+        def imm(op, rs, rt, value):
+            return op << 26 | rs << 21 | rt << 16 | value & 0xFFFF
+
+        def branch(at, to):
+            return imm(4, zero, zero, (to - at - 4) >> 2)
+
+        def pair(at, value):
+            return [(at, imm(0x0F, 0, a1, (value + 0x8000) >> 16)), (at + 4, imm(0x09, a1, a1, value))]
+
+        new = [
+            (0x1BDE8, branch(0x1BDE8, 0x1BE24)),
+            (0x1BDEC, imm(0x23, a0, a2, 4)),                 # lw a2, 4(a0)
+            *pair(0x1BE24, RECORDS),
+            (0x1BE2C, branch(0x1BE2C, 0x1BE50)),
+            (0x1BE30, a2 << 21 | a1 << 16 | a2 << 11 | 0x23),   # subu a2, a2, a1
+            (0x1BE50, imm(0x0D, zero, a1, RECORD_SIZE // 4)),   # ori a1, zero, 5
+            (0x1BE54, a2 << 21 | a1 << 16 | 0x1B),              # divu a2, a1
+            (0x1BE58, a2 << 11 | 0x12),                         # mflo a2
+            (0x1BE5C, 0), (0x1BE60, 0),
+            *pair(0x1BE64, TABLE),
+            (0x1BE6C, branch(0x1BE6C, 0x1BE90)),
+            (0x1BE70, a1 << 21 | a2 << 16 | a2 << 11 | 0x21),   # addu a2, a1, a2
+            (0x1BE90, ra << 21 | 0x08),                         # jr ra
+            (0x1BE94, imm(0x23, a2, v0, 0)),                    # lw v0, 0(a2)
+        ]
+        for at, w in new:
+            if at in self.elf.fixups and at not in (0x1BE24, 0x1BE28, 0x1BE64, 0x1BE68):
+                raise ValueError(f"{at:#x} is relocated")
+            self.word(at, w, "ability code")
+
+    def wrap_code(self):
+        for at, old, new in WRAP:
+            self.put(at, struct.pack("<I", new), "word wrap", struct.pack("<I", old))
+
+    # ---- output ----
+    def finish(self):
+        if len(self.blob) > BLOB_MAX:
+            raise ValueError(f"{len(self.blob)} bytes of new strings, limit {BLOB_MAX}")
+        return grow(bytes(self.data), self.blob_at, bytes(self.blob)) if self.blob else bytes(self.data)
+
+
+def code_references(elf):
+    """{target: [(lui address, addiu address, base) or None]}: strings the code loads with a lui/addiu pair. None: the
+    lui also serves another address, so the reference cannot move."""
+    pairs = {}
+    los = sorted(a for a, (kind, _) in elf.fixups.items() if kind == R_LO16)
+    for at in los:
+        w = elf.word(at)
+        rs = w >> 21 & 31
+        for p in range(at - 4, max(at - 4000, 0), -4):
+            x = elf.word(p)
+            if x >> 26 == 0x0F and x >> 16 & 31 == rs and elf.fixups.get(p, (0,))[0] == R_HI16:
+                low = w & 0xFFFF
+                base = elf.fixups[at][1]
+                pairs[at] = p, ((x & 0xFFFF) << 16) + low - (0x10000 if low & 0x8000 else 0) + base, base
+                break
+    targets = {}
+    for p, target, _ in pairs.values():
+        targets.setdefault(p, set()).add(target)
+    out = {}
+    for at, (p, target, base) in pairs.items():
+        is_addiu = elf.word(at) >> 26 == 0x09
+        out.setdefault(target, []).append((p, at, base) if len(targets[p]) == 1 and is_addiu else None)
+    return out
+
+
+def grow(data, blob_at, blob):
+    """The ELF with the data segment filled out in the file up to blob_at and the blob behind it."""
+    out = bytearray(data)
+    phoff, shoff = struct.unpack_from("<II", data, 28)
+    phsize, phnum, shsize, shnum = struct.unpack_from("<4H", data, 42)
+    heads = [struct.unpack_from("<8I", data, phoff + i * phsize) for i in range(phnum)]
+    at = [i for i, h in enumerate(heads) if h[0] == 1][-1]
+    _, offset, address, _, filesz, _, _, _ = heads[at]
+    cut = offset + filesz
+    size = blob_at - address + len(blob)
+    move = (size - filesz + 63) // 64 * 64
+    for i, h in enumerate(heads):
+        if h[1] >= cut:
+            struct.pack_into("<I", out, phoff + i * phsize + 4, h[1] + move)
+    struct.pack_into("<2I", out, phoff + at * phsize + 16, size, size)
+    for i in range(shnum):
+        pos = shoff + i * shsize
+        kind, off = struct.unpack_from("<I", out, pos + 4)[0], struct.unpack_from("<I", out, pos + 16)[0]
+        if kind != 8 and off >= cut:     # .bss keeps its header: nothing reads its file offset
+            struct.pack_into("<I", out, pos + 16, off + move)
+    struct.pack_into("<I", out, 32, shoff + move)
+    middle = bytes(blob_at - address - filesz) + blob
+    return bytes(out[:cut]) + middle.ljust(move, b"\0") + bytes(out[cut:])
+
+
+def sign(elf):
+    """The ~PSP EBOOT.BIN of a plain ELF; it decrypts back to the same bytes."""
+    import pyeboot
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dst = Path(tmp) / "eboot.elf", Path(tmp) / "EBOOT.BIN"
+        src.write_bytes(elf)
+        pyeboot.sign(str(src), str(dst), "1")
+        return dst.read_bytes()
+

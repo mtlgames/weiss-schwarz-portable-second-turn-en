@@ -1,17 +1,32 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it).
 
-Runs every test under tests/. Text lint (`batches.py lint`) joins once script/ exists. Exit non-zero on any failure."""
+Runs every test file under tests/, each in its own process and side by side (they only read the ROM and the repo).
+Text lint (`batches.py lint`) joins in phase 6. Exit non-zero on any failure."""
+import concurrent.futures
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+JOBS = 6
+
+
+def run(path):
+    r = subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(path)], cwd=ROOT,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return path, r.returncode, r.stdout + r.stderr
 
 
 def main():
-    rc = subprocess.call([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"], cwd=ROOT)
-    print("check:", "FAIL" if rc else "ok")
-    return 1 if rc else 0
+    files = sorted((ROOT / "tests").glob("test_*.py"))
+    bad = 0
+    with concurrent.futures.ThreadPoolExecutor(JOBS) as pool:
+        for path, code, out in pool.map(run, files):
+            lines = [x for x in out.splitlines() if x.strip() and "ecryption successful" not in x]
+            print(f"{'FAIL' if code else 'ok  '} {path.name}: " + ("\n" + "\n".join(lines) if code else lines[-1]))
+            bad += bool(code)
+    print("check:", "FAIL" if bad or not files else "ok")
+    return 1 if bad or not files else 0
 
 
 if __name__ == "__main__":

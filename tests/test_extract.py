@@ -1,6 +1,7 @@
 """Phase 4: script/ holds the reachable text of the original image, its encoding round-trips, nothing is missed."""
 import json
 import re
+import struct
 import sys
 import unittest
 from pathlib import Path
@@ -153,6 +154,20 @@ class Extract(unittest.TestCase):
         self.assertEqual([p for p in seen if not extract.LUA_EXCLUDED.fullmatch(p)], [], "neither side of the scope")
         return seen
 
+    def test_abilities(self):
+        """Every ability record is in exactly one entry, holding every piece the record points at."""
+        entries = [e for e in self.entries if e["id"].startswith("ab:")]
+        self.assertEqual(sorted(n for e in entries for n in e["records"]), list(range(1, eboot.RECORD_COUNT + 1)))
+        self.assertLessEqual(max(eboot.ability_cards(self.elf)), eboot.RECORD_COUNT)
+        for e in entries:
+            for n in e["records"]:
+                at = self.elf.offset(eboot.RECORDS + eboot.RECORD_SIZE * (n - 1))
+                for off, kind, table in eboot.RECORD_FIELDS:
+                    index = struct.unpack_from(kind, self.elf_data, at + off)[0]
+                    if index:
+                        piece = codec.decode(self.elf.raw(self.elf.words[table + 4 * (index - 1)]))
+                        self.assertIn(piece.strip(), e["jp"], n)
+
     def test_eboot_covered(self):
         """Every run of kana in the EBOOT lies inside a string in script/, or in a listed table."""
         spans = []
@@ -160,6 +175,8 @@ class Extract(unittest.TestCase):
             if e["id"].startswith("eb:"):
                 start = self.elf.offset(int(e["id"][3:], 16))
                 spans.append((start, start + len(codec.encode(e["jp"]))))
+        # pieces of rules text: shown only as part of an ability (test_abilities)
+        spans += [(self.elf.offset(a), self.elf.offset(a) + len(self.elf.raw(a))) for a in eboot.effects(self.elf)]
         spans += [(self.elf.offset(a), self.elf.offset(b)) for a, b, _ in EBOOT_NOT_TEXT]
         spans.sort()
         missed = []

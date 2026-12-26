@@ -1,12 +1,11 @@
-"""build.py: rom/wsp2.iso -> build/wsp2_en.iso.
+"""build.py: rom/wsp2.iso + script/ -> build/wsp2_en.iso.
 
-Checks the dump against rom.sha1, collects the edited files, rebuilds the archives that hold any (tools/brp.py) and
-swaps the results into a copy of the image (tools/iso9660.py patch: a file that outgrows its sectors moves to the end
-of the image).
+Checks the dump against rom.sha1, writes the English into the game's files (tools/insert.py), rebuilds the archives that
+hold any edit (tools/brp.py) and swaps the results into a copy of the image (tools/iso9660.py patch: a file that
+outgrows its sectors moves to the end of the image).
 
     python -X utf8 build.py [--out ISO]
-
-No edits exist yet (phase 3), so the output is the dump itself."""
+    python -X utf8 build.py --marker        build/wsp2_marker.iso: every string shows its tag (work/marker.tsv)"""
 import argparse
 import io
 import sys
@@ -16,21 +15,14 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import brp  # noqa: E402
 import check_rom  # noqa: E402
+import disc  # noqa: E402
+import insert  # noqa: E402
 import iso9660  # noqa: E402
 
 ORIG = ROOT / "rom" / "wsp2.iso"
 OUT = ROOT / "build" / "wsp2_en.iso"
+MARKER = ROOT / "build" / "wsp2_marker.iso"
 FILES = "PSP_GAME/USRDIR/FILES"
-
-
-def loose_edits():
-    """{path in the image: new bytes}"""
-    return {}
-
-
-def archive_edits():
-    """{"FINAL" or "VOICE": {entry hash: new unpacked bytes}}"""
-    return {}
 
 
 def archive(f, name):
@@ -53,15 +45,37 @@ def disc_edits(loose, archives):
     return repl
 
 
+def marker_list(docs):
+    texts, tags = insert.text_of(docs, True), insert.tags(docs)
+    rows = [f"{tags[e['id']]}\t{e['id']}\t{e['box']}\t" + "\t".join(
+        s.replace("\n", "\\n") for s in (e["jp"], texts[e["id"]])) for doc in docs.values() for e in doc["entries"]]
+    out = ROOT / "work" / "marker.tsv"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text("tag\tid\tbox\tjp\tmarker\n" + "\n".join(rows) + "\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--out", type=Path)
+    ap.add_argument("--marker", nargs="*", metavar="FILE", help="mark all of script/, or only the named files")
     a = ap.parse_args()
+    if a.marker is not None:
+        a.marker = set(a.marker) or True
+    out = a.out or (MARKER if a.marker else OUT)
     check_rom.check()
-    a.out.parent.mkdir(parents=True, exist_ok=True)
-    repl = disc_edits(loose_edits(), archive_edits())
-    iso9660.patch(str(ORIG), str(a.out), repl)
-    print(f"{a.out}: {len(repl)} files replaced")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    docs = insert.load()
+    d = disc.Disc(ORIG)
+    try:
+        loose, final, writer = insert.edits(d, docs, a.marker)
+    finally:
+        d.close()
+    if a.marker:
+        marker_list(docs)
+    repl = disc_edits(loose, {"FINAL": final} if final else {})
+    iso9660.patch(str(ORIG), str(out), repl)
+    print(f"{out}: {len(loose)} loose files, {len(final)} archive entries, {len(writer.blob)} bytes of strings added "
+          f"to the EBOOT")
 
 
 if __name__ == "__main__":

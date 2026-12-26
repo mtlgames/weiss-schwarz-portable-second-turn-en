@@ -10,6 +10,14 @@ import codec
 
 TEXT = (0x109940, 0x13EF40)       # every string of text sits in this range of .rodata
 EFFECTS = (0x160BE8, 0x162054)    # pointer table of the pieces card effect text is composed from
+KEYWORDS = (0x160BF8, 0x160CB4)   # the part of it that card searches compare (0x660D8): アンコール, 応援, 絆／「...」 ...
+CARDS, CARD_COUNT, CARD_SIZE = 0x149588, 1203, 60
+RECORDS, RECORD_COUNT, RECORD_SIZE = 0x15B648, 1096, 20     # ability records; a card has four numbers (1 up) at 0x2C
+# Record field (offset, signed size), its part of the pointer table, in the order 0x1BDE8 joins them. The two parts
+# at 8 and 9 are the cost, put in brackets.
+RECORD_FIELDS = [(5, "b", 0x160BE8), (6, "b", 0x160BF4), (7, "b", 0x160BF8), (8, "b", 0x160CB4), (9, "b", 0x160CCC),
+                 (10, "b", 0x160DC4), (11, "b", 0x160DD0), (12, "b", 0x160F78), (13, "b", 0x16105C),
+                 (14, "<h", 0x161060), (16, "<h", 0x161358)]
 CARD_ID = re.compile(rb"[A-Z]{2}_[0-9A-Z]+_[0-9A-Z]+")
 CARD_NO = re.compile(rb"[A-Z]{2}/")
 # Pointer words of one card record: id, number, name, rarity, type, color, trait, trait, flavor (then 6 data words)
@@ -35,17 +43,25 @@ class Elf:
         phsize, phnum, shsize, shnum = struct.unpack_from("<4H", data, 42)
         heads = [struct.unpack_from("<8I", data, phoff + i * phsize) for i in range(phnum)]
         self.segments = [(h[1], h[2], h[4]) for h in heads if h[0] == 1]     # offset, address, file size
+        self.memory = [h[5] for h in heads if h[0] == 1]                     # size in memory, .bss included
         self.words = {}                                                      # pointer word address -> target address
+        self.fixups = {}                                                     # address -> (relocation type, base)
+        self.bases = {}                                                      # pointer word address -> base
         for i in range(shnum):
             sh = struct.unpack_from("<10I", data, shoff + i * shsize)
             if sh[1] != 0x700000A0:
                 continue
             for k in range(sh[5] // 8):
                 off, info = struct.unpack_from("<II", data, sh[4] + 8 * k)
+                at = self.segments[(info >> 8) & 0xFF][1] + off
+                base = self.segments[(info >> 16) & 0xFF][1]
+                self.fixups[at] = info & 0xFF, base
                 if info & 0xFF == 2:                                         # R_MIPS_32
-                    at = self.segments[(info >> 8) & 0xFF][1] + off
-                    base = self.segments[(info >> 16) & 0xFF][1]
-                    self.words[at] = struct.unpack_from("<I", data, self.offset(at))[0] + base
+                    self.words[at] = self.word(at) + base
+                    self.bases[at] = base
+
+    def word(self, address):
+        return struct.unpack_from("<I", self.data, self.offset(address))[0]
 
     def offset(self, address):
         for off, start, size in self.segments:
@@ -113,3 +129,32 @@ def cards(elf):
 def effects(elf):
     """Addresses of the strings the effect table points at."""
     return {t for at, t in elf.words.items() if EFFECTS[0] <= at < EFFECTS[1]}
+
+
+def keywords(elf):
+    return {elf.words[at] for at in range(*KEYWORDS, 4)}
+
+
+def ability(elf, number):
+    """The rules text the game composes for ability record `number` (from 1), blanks trimmed. The game's ASCII [ ] around
+    the cost are written full-width, as inside the pieces, so they cannot read as an icon token."""
+    at = RECORDS + RECORD_SIZE * (number - 1)
+    parts, cost = [], []
+    for off, kind, table in RECORD_FIELDS:
+        index = struct.unpack_from(kind, elf.data, elf.offset(at) + off)[0]
+        if index:
+            (cost if off in (8, 9) else parts).append(read(elf, elf.words[table + 4 * (index - 1)]))
+        if off == 9 and cost:
+            parts.append("［" + " ".join(cost) + "］")
+    return " ".join(parts)
+
+
+def ability_cards(elf):
+    """{ability number: [card ids]}"""
+    out = {}
+    for k in range(CARD_COUNT):
+        at = CARDS + CARD_SIZE * k
+        for n in struct.unpack_from("<4h", elf.data, elf.offset(at) + 0x2C):
+            if n > 0:
+                out.setdefault(n, []).append(elf.raw(elf.words[at]).decode("ascii"))
+    return out

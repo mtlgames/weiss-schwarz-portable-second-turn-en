@@ -4,7 +4,8 @@
     python -X utf8 tools/extract.py --summary  counts only
 
 Ids name the location:
-  eb:ADDR          EBOOT string at link address ADDR (card database, effect text, engine messages)
+  eb:ADDR          EBOOT string at link address ADDR (card database, engine messages)
+  ab:N             rules text of ability record N as the game composes it (eboot.ability); "records" lists its copies
   bin:KEY:T:I      string I of table T of the BIN files listed under KEY in the file's "bins"
   lua:HASH         a Japanese constant of the Lua scripts, one entry per distinct string, places in "at"
   sfo:TITLE        the title the console menu shows
@@ -119,6 +120,26 @@ def sfo_title(data):
     raise ValueError("PARAM.SFO has no TITLE")
 
 
+def words_outside(elf, address):
+    """Pointers to a string from outside the effect table."""
+    return [at for at, t in elf.words.items() if t == address and not eboot.EFFECTS[0] <= at < eboot.EFFECTS[1]]
+
+
+def extract_abilities(elf):
+    """One entry per distinct ability text, named after its first record."""
+    users = eboot.ability_cards(elf)
+    seen = {}
+    for n in range(1, eboot.RECORD_COUNT + 1):
+        jp = eboot.ability(elf, n)
+        e = seen.setdefault(jp, {"id": f"ab:{n:04d}", "jp": jp, "en": "", "box": "card.ability", "records": [],
+                                 "cards": []})
+        e["records"].append(n)
+        e["cards"] += users.get(n, [])
+    for e in seen.values():
+        e["cards"] = " ".join(dict.fromkeys(e["cards"]))
+    return list(seen.values())
+
+
 def extract_eboot(elf):
     """{script file: entries} from the EBOOT, and the set of terms (strings the game matches)."""
     found = eboot.strings(elf)
@@ -134,14 +155,16 @@ def extract_eboot(elf):
     matched = {t for a, t in found.items() if a not in words and a not in cards and len(t) <= 16
                and any(t in c for c in card_text)}
     terms = matched | {found[a] for a, box in fields.items() if box == "card.trait" and a in found}
-    files = {"eboot_cards": [], "eboot_effects": [], "eboot_ui": []}
+    files = {"eboot_cards": [], "eboot_abilities": extract_abilities(elf), "eboot_ui": []}
     for at, jp in sorted(found.items()):
+        if at in effects:                   # pieces of rules text: whole abilities are extracted instead
+            if at in cards or words_outside(elf, at):
+                raise ValueError(f"effect piece {at:#x} is used on its own")
+            continue
         entry = {"id": f"eb:{at:06x}", "jp": jp, "en": ""}
         if at in cards:
             name, entry["box"] = "eboot_cards", fields[at]
             entry["cards"] = " ".join(dict.fromkeys(cards[at]))
-        elif at in effects:
-            name, entry["box"] = "eboot_effects", "card.effect"
         else:
             name, entry["box"] = "eboot_ui", "eboot.ui"
         if jp in terms:
@@ -212,7 +235,7 @@ def extract(iso=disc.ISO):
         d.close()
 
 
-KEPT = ("id", "jp", "box", "cards", "dup", "note", "slot", "at")          # fields the extractor owns
+KEPT = ("id", "jp", "box", "records", "cards", "dup", "note", "slot", "at")         # fields the extractor owns
 
 
 def merge(new, old, name):

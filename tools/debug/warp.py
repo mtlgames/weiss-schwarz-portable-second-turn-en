@@ -17,6 +17,7 @@ import hashlib
 import json
 import subprocess
 import sys
+import threading
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -114,25 +115,54 @@ def scenes():
     return rows
 
 
-def run_scene(base, name, cfg, steps, extra):
-    """Debug image for one scene, played; the image is deleted after (1.2 GB each)."""
-    out = WORK / name
-    out.mkdir(parents=True, exist_ok=True)
-    iso = out / "debug.iso"
-    build(base, cfg, iso)
-    try:
-        return emu(iso, out, steps, extra)
-    finally:
-        iso.unlink(missing_ok=True)
+class Images:
+    """Debug images (1.2 GB each), one per cfg: scenes with the same cfg share it. Deleted at the end."""
+
+    def __init__(self, base):
+        self.base, self.made, self.lock = base, {}, threading.Lock()
+
+    def __enter__(self):
+        return self
+
+    def get(self, cfg):
+        key = hashlib.sha1(json.dumps(cfg, sort_keys=True).encode()).hexdigest()[:10]
+        with self.lock:
+            if key not in self.made:
+                WORK.mkdir(parents=True, exist_ok=True)
+                iso = WORK / f"debug-{key}.iso"
+                build(self.base, cfg, iso)
+                self.made[key] = iso
+            return self.made[key]
+
+    def __exit__(self, *_):
+        for iso in self.made.values():
+            iso.unlink(missing_ok=True)
+
+
+def run_scene(images, name, cfg, steps, extra):
+    return emu(images.get(cfg), WORK / name, steps, ["--stall", "30", "--timeout", "150", *extra])
 
 
 def cmd_run(a):
-    row = next((r for r in scenes() if r[0] == a.scene), None) if SCENES.is_file() else None
-    cfg = json.loads(a.cfg) if a.cfg else row[1] if row else {}
-    steps = a.steps if a.steps is not None else row[2]
-    if a.more:
-        steps += ";" + a.more
-    print(run_scene(a.base, a.scene, cfg, steps, ["--shot-every", str(a.every), "--sheet"]))
+    rows = {r[0]: r for r in scenes()}
+
+    def one(name):
+        row = rows.get(name)
+        cfg = json.loads(a.cfg) if a.cfg else row[1] if row else {}
+        steps = a.steps if a.steps is not None else row[2]
+        if a.more:
+            steps += ";" + a.more
+        return run_scene(images, name, cfg, steps, ["--shot-every", str(a.every), "--sheet"])
+
+    bad = 0
+    with Images(a.base) as images, concurrent.futures.ThreadPoolExecutor(a.jobs) as pool:
+        for job in concurrent.futures.as_completed({pool.submit(one, name): name for name in a.scene}):
+            try:
+                print(job.result(), flush=True)
+            except RuntimeError as e:        # the other scenes still run
+                bad += 1
+                print("FAIL", e, flush=True)
+    return bool(bad)
 
 
 def cmd_regen(a):
@@ -146,7 +176,7 @@ def cmd_regen(a):
         try:
             state = states / f"{name}.ppst"
             state.unlink(missing_ok=True)
-            run_scene(a.base, name, cfg, steps, ["--state-out", str(state)])
+            run_scene(images, name, cfg, steps, ["--state-out", str(state)])
             got = thumb(WORK / name / "final.png")
             if a.update:
                 row[3] = got.hex()
@@ -166,7 +196,7 @@ def cmd_regen(a):
         return one(row) if result[1] and not a.update else result
 
     bad = 0
-    with concurrent.futures.ThreadPoolExecutor(a.jobs) as pool:
+    with Images(a.base) as images, concurrent.futures.ThreadPoolExecutor(a.jobs) as pool:
         for name, error in pool.map(twice, want):
             print(f"{'FAIL' if error else 'ok  '} {name}" + (f": {error}" if error else ""), flush=True)
             bad += bool(error)
@@ -187,15 +217,19 @@ def cmd_view(a):
         else:
             pages.append([{"s": line} for line in s.replace("\\n", "\n").split("\n")[:3]])
     steps = "10 start;400 -;" + ";".join(["60 -;10 circle"] * len(pages)) + ";60 -"
-    print(run_scene(a.base, "view", {"view": pages}, steps, ["--shot-every", "20", "--sheet"]))
+    with Images(a.base) as images:
+        print(run_scene(images, "view", {"view": pages}, steps, ["--shot-every", "20", "--sheet"]))
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    global WORK
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--base", type=Path, default=ROOT / "build/wsp2_en.iso")
+    ap.add_argument("--work", type=Path, default=WORK, help="output folder: another one per build, to run side by side")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    r = sub.add_parser("run")
-    r.add_argument("scene")
+    r = sub.add_parser("run", help="one or more scenes of scenes.tsv, or a new one with --cfg and --steps")
+    r.add_argument("scene", nargs="+")
+    r.add_argument("--jobs", type=int, default=4)
     r.add_argument("--cfg")
     r.add_argument("--steps")
     r.add_argument("--more", help="steps appended to the scene's own")
@@ -207,6 +241,7 @@ def main():
     v = sub.add_parser("view")
     v.add_argument("text", nargs="+")
     a = ap.parse_args()
+    WORK = a.work.resolve()
     return {"run": cmd_run, "regen": cmd_regen, "view": cmd_view}[a.cmd](a) or 0
 
 
