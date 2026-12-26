@@ -16,4 +16,5 @@ D1-D9 are the owner's standing answers, given with the run's prompt on 2026-12-2
 | D6 | 2026-12-27 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking. |
 | D7 | 2026-12-27 | Existing saves | provide, none | None; build the debug tool as usual. |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py`. |
+| D10 | 2026-12-27 | Scope: the disc also holds the whole main game, which normal play never reaches (docs/re/disc.md) | reachable content only (agent default); everything on the disc; everything plus unlocking the main game | **Default taken by the agent, owner may overrule**: translate what a player of this disc can reach. The story (~630k characters) is not translated and the patch does not change which game boots. Widening later reuses all tools. |
 | D9 | 2026-12-27 | Publishing | - | The run ends at a built, verified release zip: never `gh release create`, never change the repo's visibility. Commits go to main. |

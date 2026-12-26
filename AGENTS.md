@@ -10,6 +10,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Warp:     not built yet (phase 2; PPSSPP has no Lua: use `psp.py` memory writes; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9, not written yet; never publish without the user)
 - Archives: `python -X utf8 tools/brp.py x work/iso/PSP_GAME/USRDIR/FILES work/final` (after `tools/skill.py iso9660.py x rom/wsp2.iso work/iso`)
+- Formats:  `tools/unpack.py` (-> `work/unpacked/`), `luac.py`, `bintbl.py`, `bfont.py`, `gfxsheet.py`
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

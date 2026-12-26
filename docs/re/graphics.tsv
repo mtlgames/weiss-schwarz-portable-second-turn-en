@@ -1,0 +1,719 @@
+source	offset	copies	size	kind	japanese	note
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	1BE0	1	32x256	banner	カード効果発動!>>>	rotated sprite
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	8AC0	1	128x256	help-text	◎ハイタッチ! ×キャンセル	
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	75CD4	7	512x256	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	D77F0	4	512x64	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	E9930	1	64x128	effect	おねがい!! / 成功! / 失敗…	rotated sprite
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	EBE7C	11	512x16	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	F47C0	52	64x16	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	113FFC	11	128x16	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	138540	2	256x512	menu-label	ポーズ / コンフィグ / ファイトに戻る / パートナー確認 / ギブアップ / ファイトスピード / 普通 早い 最速 / クライマックス設定 / 演出ON 演出OFF / 配置コンボ設定 / ダメージ時ボタン入力 / トドメのみ / ファイトボイス設定 / データインストール / 対戦情報 / ゲーム情報 / ターン / フェイズ / おねがい / トクベツなおねがい / おねがい情報	pause menu atlas; ~200 chars
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	15C7C4	1	64x64	menu-label	枚まで / 枚	tiny; unclear
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	E1BC	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	21154	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite; also English victory/defeat
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	316A8	1	128x256	banner	ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	513A4	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	76FE8	1	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	9BD5C	84	512x128	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	13B300	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	1660EC	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	172CB4	4	256x256	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLESKIN/BATTLESKIN1/INTEGRATE.FRP	18E2F0	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	E1D4	3	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	28F58	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	51BC8	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	764A0	1	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	140940	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	1518D0	10	512x16	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	16B730	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	1782F8	5	256x256	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLESKIN/BATTLESKINAB1/INTEGRATE.FRP	193934	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	25A98	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	44DD8	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite; pixel font
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	69DA8	1	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite; pixel font
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	140D80	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	16BA70	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP	193DB4	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	21458	1	128x256	banner	ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	299B0	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	39F04	2	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite; ステップ drawn once as shared suffix
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	703D8	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite; フェイズ drawn once as shared suffix
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	166080	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	190E70	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	1B9074	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	2824	2	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	22A04	3	256x512	banner	スタンドフェイズ / ドロー / クロック / メイン / クライマックス / アタック / エンド	rotated sprite; shared フェイズ suffix
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	42F58	1	128x256	banner	戦闘開始! / ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	4B4B0	1	128x512	effect	勝利! / 敗北・ / リフレッシュ! / レベルアップ!	rotated sprite
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	BE050	1	256x512	banner	アタック宣言ステップ / トリガー / カウンター / ダメージ / バトル / アンコール	rotated sprite; shared ステップ suffix
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	17E280	1	128x512	effect	ダメージ / キャンセル	rotated sprite
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	1A9070	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP	1D046C	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	26E10	1	128x256	banner	ゲームスタート	rotated sprite; with GAMEST ART logo
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	2F368	1	128x512	effect	リフレッシュ!! / レベルアップ!!	rotated sprite; also English WIN/LOSE
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	4A198	1	256x512	banner	スタンドフェイズ / ドロー / クロック / メイン / クライマックス / アタック / エンド	rotated sprite; shared フェイズ suffix
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	7458C	1	256x512	banner	アタック宣言ステップ / トリガー / カウンター / ダメージ / バトル / アンコール	rotated sprite; shared ステップ suffix
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	13E400	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	14F390	6	512x16	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	1691F0	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	174E84	3	256x256	other	1いうえおかさくけこさしすせそ...	font test/placeholder atlas, not real UI text; up to ~500 chars
+BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP	190F18	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	2834	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	24750	1	128x256	banner	ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	2CCA8	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	43380	1	256x512	banner	スタンド / ドロー / クロック / メイン / クライマックス / アタック / エンド / フェイズ	rotated sprite
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	674D0	1	256x512	banner	アタック宣言 / トリガー / カウンター / ダメージ / バトル / アンコール / ステップ	rotated sprite
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	128DC0	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	153BB0	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP	17CFD0	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP	422A4	1	512x256	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	paired with English phase names
+BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP	6B010	1	512x256	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	paired with English step names
+BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP	152F74	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	2F47C	1	128x256	banner	ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	379D4	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	4FBFC	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	73B9C	1	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	134880	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	15F670	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	1882C8	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	2824	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	1D408	1	128x256	banner	ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	25960	1	128x512	effect	勝利!! / 敗北… / リフレッシュ!! / レベルアップ!!	rotated sprite
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	45F40	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	71388	1	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	137D00	1	128x512	effect	ダメージ / キャンセル!!	rotated sprite
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	162A70	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINNA1/INTEGRATE.FRP	18AD80	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	E1D4	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	20CB0	1	128x256	banner	戦闘開始! / ゲームスタート!	rotated sprite
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	29208	1	128x512	effect	勝利! / 敗北・ / リフレッシュ! / レベルアップ!	rotated sprite
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	47B88	1	256x512	banner	スタンドフェイズ / ドローフェイズ / クロックフェイズ / メインフェイズ / クライマックスフェイズ / アタックフェイズ / エンドフェイズ	rotated sprite
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	7564C	1	256x512	banner	アタック宣言ステップ / トリガーステップ / カウンターステップ / ダメージステップ / バトルステップ / アンコールステップ	rotated sprite
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	13BB00	1	128x512	effect	ダメージ / キャンセル	rotated sprite
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	1668F0	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP	18E7EC	1	64x512	banner	ターン	rotated sprite
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	2524	1	128x256	banner	先攻 / 後攻	
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	DEBC	1	128x256	menu-label	ダイレクトアタック / フロントアタック / サイドアタック / 山札を見る / 控え室を見る / 思い出を見る / 手札を見る / クロックに置く / カードを移動する / 起動能力を選ぶ / カード入れ替え	
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	1E928	3	256x512	banner	スタンドフェイズ / ドロー / クロック / メイン / クライマックス / アタック / エンド	rotated sprite; shared フェイズ suffix
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	3EE7C	1	256x128	banner	ゲームスタート!	
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	473D4	1	512x128	effect	勝利!! / 敗北・ / リフレッシュ! / レベルアップ!	
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	BDFAC	1	256x512	banner	アタック宣言ステップ / トリガー / カウンター / ダメージ / バトル / アンコール	rotated sprite; shared ステップ suffix
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	18C100	1	512x128	effect	ダメージ / キャンセル!!	
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	1B6C50	1	128x256	menu-label	レベル / クロック / 山札 / ストック / 手札	includes mirrored copy for opponent side
+BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP	1DDB68	1	512x64	banner	ターン	
+CLIMAX/AB/AB_W11_023/DEMOCLIMAX.GMO	4E78	1	512x512	card	守るための力 / …助けなきゃ / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~92 chars
+CLIMAX/AB/AB_W11_024/DEMOCLIMAX.GMO	72E20	1	128x512	card	舞い降りる天使 / …そう……わかった / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~111 chars; rotated small text; flavor unclear
+CLIMAX/AB/AB_W11_025/DEMOCLIMAX.GMO	2BB0	1	512x512	card	女の最高の幸せ / …よかった / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~107 chars
+CLIMAX/AB/AB_W11_073/DEMOCLIMAX.GMO	8BBD8	1	128x512	card	死んだ世界戦線 / 「無事…この世界から去っていけたはず…」 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~122 chars; rotated small text; flavor unclear
+CLIMAX/AB/AB_W11_074/DEMOCLIMAX.GMO	3354	1	512x512	card	生前の記憶 / ゆり「私は…神様を…許せない」 / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~115 chars
+CLIMAX/AB/AB_W11_075/DEMOCLIMAX.GMO	965D8	1	128x512	card	報われた気持ち / 俺はちゃんと、生きがいを持って生きていけたんだ。生きる意味は、すぐそばにあったんだ…」 / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~130 chars; rotated small text; flavor unclear
+CLIMAX/AB/AB_W11_T07/DEMOCLIMAX.GMO	A0FE4	1	128x512	card	女の最高の幸せ / じゃ、先輩、あたしと結婚してくれますか? / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~122 chars; rotated small text; flavor unclear
+CLIMAX/BN/BN_WSP_011/DEMOCLIMAX.GMO	4AEC	1	512x512	card	テイルズ オブ ジ アビス / 生まれた意味を知るRPG / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~105 chars; random soul +1~+3 effect
+CLIMAX/BN/BN_WSP_012/DEMOCLIMAX.GMO	4AEC	1	512x512	card	六神将 / ローレライ教団 神託の盾騎士団 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~113 chars
+CLIMAX/BN/BN_WSP_025/DEMOCLIMAX.GMO	5850	1	512x512	card	ゴッドイーター / そう!人間は…いや!我々こそが「神を喰らう者」なのだ!! / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~130 chars; flavor unclear
+CLIMAX/BN/BN_WSP_026/DEMOCLIMAX.GMO	35F4	1	512x512	card	極東地域 / 世界は"神"によって喰い荒らされていた / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~118 chars
+CLIMAX/BN/BN_WSP_039/DEMOCLIMAX.GMO	4D98	1	512x512	card	ミスタードリラー / "愛と勇気があれば壊せないものないよ" ドリラーの最高位…それが「ミスタードリラー」だ! / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~147 chars; flavor partly unclear
+CLIMAX/BN/BN_WSP_040/DEMOCLIMAX.GMO	6A90	1	512x512	card	ワンダータイフーン / やったあ! / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~94 chars
+CLIMAX/BN/BN_WSP_053/DEMOCLIMAX.GMO	4620	1	512x512	card	ブルークリスタルロッド / ロッドのかがやきは、悪しき者をおさえ、世界に平和をもたらす力を、持っていました / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~145 chars
+CLIMAX/BN/BN_WSP_054/DEMOCLIMAX.GMO	53F8	1	512x512	card	エクスカリバー / あなたのキャラすべてに、ソウルを+2。	~27 chars
+CLIMAX/FH/FH_SE03_009V1/DEMOCLIMAX.GMO	9F17C	1	128x512	card	決戦!デッドブリッジ / アーチャー「先に行くぞセイバー。せいぜい、このオレに騙されていろ」 / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~123 chars; rotated small text; flavor unclear
+CLIMAX/FH/FH_SE03_010/DEMOCLIMAX.GMO	6430	1	512x512	card	天地乖離す開闢の星 / ――よい開幕だ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~111 chars
+CLIMAX/FH/FH_SE03_023/DEMOCLIMAX.GMO	2BB4	1	512x512	card	エスコート / 桜「その、先輩が白馬の王子様みたいだなって」 / あなたのキャラすべてに、ソウルを+2。	~47 chars
+CLIMAX/FH/FH_SE03_024V1/DEMOCLIMAX.GMO	4BC4	1	512x512	card	大切な場所 / 桜「わたしは信頼されて、ここを任されたんだから――!」 / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~112 chars
+CLIMAX/FH/FH_SE03_025V1/DEMOCLIMAX.GMO	12EAC	1	512x512	card	斬り抉る戦神の剣 / "後より出でて先に断つもの" / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~117 chars; has furigana
+CLIMAX/FH/FH_SE03_026V1/DEMOCLIMAX.GMO	3E50	1	512x512	card	お気に入りの空間 / ね。お兄ちゃん、釣れてる? / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~116 chars
+CLIMAX/FH/FH_SE03_034/DEMOCLIMAX.GMO	2688	1	512x512	card	ミミック遠坂 / てへへ、びっくりした? / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~112 chars
+CLIMAX/FH/FH_SE03_043V1/DEMOCLIMAX.GMO	2BE0	1	512x512	card	おやすみの夜 / イリヤ「……えへへ」 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~111 chars
+CLIMAX/FH/FH_SE03_044V1/DEMOCLIMAX.GMO	4FAC	1	512x512	card	スパイラル・ラダー / さようならアンリマユ。貴方を祓うのは、特別に見逃してさしあげます / あなたのキャラすべてに、ソウルを+2。	~61 chars
+CLIMAX/FH/FH_SE03_045V1/DEMOCLIMAX.GMO	CE5C	1	512x512	card	魔女の鉄槌 / できるならもっと続けたかった、私の八つ当たりと知りなさい――! / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~116 chars
+CLIMAX/FS/FS_S03_023SP/DEMOCLIMAX.GMO	94BDC	1	128x512	card	黄金の別離 / シロウ――貴方を、愛している / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~114 chars; rotated small text; flavor unclear
+CLIMAX/FS/FS_S03_024/DEMOCLIMAX.GMO	3D94	1	512x512	card	約束された勝利の剣 / ――触れる物を例外なく切断する光の刃―― / あなたのキャラすべてに、ソウルを+2。	~49 chars; has furigana
+CLIMAX/FS/FS_S03_025/DEMOCLIMAX.GMO	4948	1	512x512	card	無限の剣製 / いくぞ英雄王――武器の貯蔵は十分か / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~117 chars; has furigana
+CLIMAX/FS/FS_S03_048SP/DEMOCLIMAX.GMO	59594	1	128x512	card	桜、幸せ? / ――はい / あなたのキャラすべてに、ソウルを+2。	~29 chars; rotated small text; flavor unclear
+CLIMAX/FS/FS_S03_049/DEMOCLIMAX.GMO	C028	1	512x512	card	騎英の手綱 / 彼女の前面に、赤い血で結ばれた巨大な眼が現れる / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~123 chars; has furigana
+CLIMAX/FS/FS_S03_050/DEMOCLIMAX.GMO	39CC	1	512x512	card	Heaven's Feel / さあ。それじゃあ今年も、約束の花を見に行こう―― / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~132 chars; English title
+CLIMAX/FS/FS_S03_073/DEMOCLIMAX.GMO	5874	1	512x512	card	Unlimited Blade Works / ――体は剣で出来ている / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~127 chars; English title
+CLIMAX/FS/FS_S03_074/DEMOCLIMAX.GMO	B5EE4	1	128x512	card	別れの言葉 / ――まいったな。この世に未練はないしが / あなたのキャラすべてに、ソウルを+2。	~44 chars; rotated small text; flavor unclear
+CLIMAX/FS/FS_S03_075SP/DEMOCLIMAX.GMO	45C24	1	128x512	card	いたずらな微笑み / あら、突然だんまり? わたし、答えを聞いてないんだけどな / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~131 chars; rotated small text; flavor unclear
+CLIMAX/FS/FS_S03_098SP/DEMOCLIMAX.GMO	5BC4	1	512x512	card	キャスターの望み / だって、私の望みは――さっきまで、叶っていたんですから / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~130 chars
+CLIMAX/FS/FS_S03_099/DEMOCLIMAX.GMO	BCB10	1	128x512	card	冬の森 / ――バーサーカーは強いね / あなたのキャラすべてに、ソウルを+2。	~35 chars; rotated small text; flavor unclear
+CLIMAX/FS/FS_S03_100/DEMOCLIMAX.GMO	2D90	1	512x512	card	冬の聖女ユスティーツァ / ――そう、ユメみたモノはただ一つ。この世の、全ての悪の廃絶の為 / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~137 chars
+CLIMAX/ID/ID_W10_023/DEMOCLIMAX.GMO	4668	1	512x512	card	ミサカネットワーク / ミサカ単体が死亡しても、ミサカネットワークそのものが消滅することはありえない / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~142 chars
+CLIMAX/ID/ID_W10_024/DEMOCLIMAX.GMO	A7320	1	128x512	card	すべてを打ち消す力 / お前の住んでる世界にはまだまだ救いがあるってことを…見せてやるってな! / あなたのキャラすべてに、ソウルを+2。	~64 chars; rotated small text; flavor unclear
+CLIMAX/ID/ID_W10_025/DEMOCLIMAX.GMO	9A474	1	128x512	card	学園都市最強の敵 / 圧縮圧縮、空気を圧縮! / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~114 chars; rotated small text; flavor unclear
+CLIMAX/ID/ID_W10_098/DEMOCLIMAX.GMO	3C7C	1	512x512	card	インデックスの得意技 / 当麻「うぎゃ~不幸だーっ!!」 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~120 chars
+CLIMAX/ID/ID_W10_099/DEMOCLIMAX.GMO	A56C	1	512x512	card	聖ジョージの聖域 / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~88 chars; frame embedded in art atlas
+CLIMAX/ID/ID_W10_100/DEMOCLIMAX.GMO	4008	1	512x512	card	必要悪の教会の魔術師 / 神裂「私達の所属する組織の名前は…ネセサリウス」 / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~129 chars; has furigana
+CLIMAX/IM/IM_S07_023/DEMOCLIMAX.GMO	13A2CC	1	128x512	card	スタ→トスタ→ / 目と目 手と手 繋いで ひとりじゃない星にウインク 双子な星座がトゥインクル / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~140 chars; rotated small text; flavor unclear; song lyrics
+CLIMAX/IM/IM_S07_023SP/DEMOCLIMAX.GMO	13C338	1	128x512	card	スタ→トスタ→ / 目と目 手と手 繋いで ひとりじゃない星にウインク 双子な星座がトゥインクル / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~140 chars; rotated small text; flavor unclear; song lyrics
+CLIMAX/IM/IM_S07_024/DEMOCLIMAX.GMO	556C	1	512x512	card	Kosmos,Cosmos / Kosmos, Cosmos もう止まれない イメージを塗り替えて / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~126 chars; song lyrics
+CLIMAX/IM/IM_S07_025/DEMOCLIMAX.GMO	6920	1	512x512	card	フタリの記憶 / 何も言わずにサヨナラするよ キミと出会えてすごく嬉しかったな / あなたのキャラすべてに、ソウルを+2。	~56 chars; song lyrics
+CLIMAX/IM/IM_S07_048/DEMOCLIMAX.GMO	10BBB0	1	128x512	card	ふるふるフューチャー☆ / 大好きハニー いちごみたいに 純情なの ずっと見てて 絶対よ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~136 chars; rotated small text; flavor unclear; song lyrics
+CLIMAX/IM/IM_S07_048SP/DEMOCLIMAX.GMO	10BBC0	1	128x512	card	ふるふるフューチャー☆ / 大好きハニー オレンジみたい 気まぐれなの ずっと見てて 絶対よ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~138 chars; rotated small text; flavor unclear; song lyrics
+CLIMAX/IM/IM_S07_049/DEMOCLIMAX.GMO	4534	1	512x512	card	Next Life / 愛する人がいれば もう一人の自分を見つければ 運命の時計の針 動き出してゆく / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~142 chars; song lyrics
+CLIMAX/IM/IM_S07_050/DEMOCLIMAX.GMO	503C	1	512x512	card	フラワーガール / そっと.. 話しかけたい ☆…どう叫んでも…★ あなたが好き!――☆ / あなたのキャラすべてに、ソウルを+2。	~61 chars; song lyrics
+CLIMAX/IM/IM_S07_073/DEMOCLIMAX.GMO	6AA4	1	512x512	card	キラメキラリ / キラメキラリ もっとMOREっと 私を私と呼びたい / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~126 chars; song lyrics
+CLIMAX/IM/IM_S07_074/DEMOCLIMAX.GMO	9E28	1	512x512	card	I Want / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~101 chars; frame embedded in art atlas; English title
+CLIMAX/IM/IM_S07_074SP/DEMOCLIMAX.GMO	329F8	1	512x512	card	I Want / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~101 chars; frame embedded in art atlas; English title
+CLIMAX/IM/IM_S07_075/DEMOCLIMAX.GMO	39F4	1	512x512	card	迷走Mind / あとどれくらい進めばいいの? / あなたのキャラすべてに、ソウルを+2。	~40 chars; song lyrics
+CLIMAX/IM/IM_S07_098/DEMOCLIMAX.GMO	4CB0	1	512x512	card	いっぱいいっぱい / ねぇ いっぱい…あなたの声を そう いっぱい…聞かせてほしい / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~133 chars; song lyrics
+CLIMAX/IM/IM_S07_099/DEMOCLIMAX.GMO	D32C0	1	128x512	card	目が逢う瞬間 / 最後だけ少しでも見つめたい 少しだけこのまま瞳 そらさないで / あなたのキャラすべてに、ソウルを+2。	~56 chars; rotated small text; flavor unclear; song lyrics
+CLIMAX/IM/IM_S07_099SP/DEMOCLIMAX.GMO	D3208	1	128x512	card	目が逢う瞬間 / 目と目が逢う 瞬間好きだと気付いた / あなたのキャラすべてに、ソウルを+2。	~43 chars; rotated small text; flavor unclear; song lyrics
+CLIMAX/IM/IM_S07_100/DEMOCLIMAX.GMO	590C	1	512x512	card	隣に… / 遠いかなたへ旅立った 私を一人置き去りにして / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~120 chars; song lyrics
+CLIMAX/IM/IM_SE04_14SP/DEMOCLIMAX.GMO	48F0	1	512x512	card	Dazzling World / 時が流れて 光りだす 思い出一杯 作るのよ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~130 chars; song lyrics
+CLIMAX/IM/IM_SE04_25SP/DEMOCLIMAX.GMO	BDB0	1	512x512	card	ALIVE / Keep your dreams どんな夢も 願っていればいつかは叶うよ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~136 chars; song lyrics
+CLIMAX/IM/IM_SE04_36SP/DEMOCLIMAX.GMO	14361C	1	128x512	card	プリコグ / 陽光を浴びてとろけるみたい 予知夢へと その向こう側へと / あなたのキャラすべてに、ソウルを+2。	~52 chars; rotated small text; flavor unclear; furigana; song lyrics
+CLIMAX/KW/KW_W11_048/DEMOCLIMAX.GMO	CDC2C	1	256x256	card	天体観測 / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~99 chars; split frame pieces
+CLIMAX/KW/KW_W11_049/DEMOCLIMAX.GMO	3380	1	512x512	card	ロード・トゥ・マイルハイ / クド「わ、わふーっ!」 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~118 chars
+CLIMAX/KW/KW_W11_050/DEMOCLIMAX.GMO	91280	1	128x512	card	暴発事故 / ……すと…れるか? / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~108 chars; rotated small text; flavor unclear
+CLIMAX/KW/KW_W11_098/DEMOCLIMAX.GMO	8D388	1	128x512	card	飛べないアルビナの願い / 氷室「あなたには、私の代わりに飛んで欲しかったのに…っ!」 / あなたのキャラすべてに、ソウルを+2。	~60 chars; rotated small text; flavor unclear
+CLIMAX/KW/KW_W11_099/DEMOCLIMAX.GMO	2330	1	512x512	card	えきぞちっくな誓い / これはそのひとつ…恋のおまじないです / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~122 chars
+CLIMAX/KW/KW_W11_100/DEMOCLIMAX.GMO	4584	1	512x512	card	プールサイドの遭遇 / …カオール。巣の議会に慎んでご自愛のご挨拶を / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~111 chars
+CLIMAX/KW/KW_W11_T13/DEMOCLIMAX.GMO	9DCFC	1	128x512	card	プールサイドの遭遇 / ふう―、やっぱり外の空気はおいしいわ / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~107 chars; rotated small text; flavor unclear
+CLIMAX/KW/KW_W11_T14/DEMOCLIMAX.GMO	4B720	1	128x512	card	えきぞちっくな誓い / おまじないをしましょうか、リキ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~119 chars; rotated small text; flavor unclear
+CLIMAX/MF/MF_S13_023/DEMOCLIMAX.GMO	4558	1	512x512	card	ユニバーサル・バニー / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~105 chars
+CLIMAX/MF/MF_S13_024/DEMOCLIMAX.GMO	4B20	1	512x512	card	ノーザンクロス / たとえ私が死んでも…歌は死なない! / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~119 chars
+CLIMAX/MF/MF_S13_025/DEMOCLIMAX.GMO	5D64	1	512x512	card	オベリスク / 私だって…私の歌だって、少しはバジュラに! / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~106 chars
+CLIMAX/MF/MF_S13_048/DEMOCLIMAX.GMO	5878	1	512x512	card	放課後オーバーフロウ / 私の…とっても大切な人への想いを込めて書いた詞なんだ / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~131 chars
+CLIMAX/MF/MF_S13_050/DEMOCLIMAX.GMO	7130	1	512x512	card	虹いろ♥クマクマ / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~103 chars
+CLIMAX/MF/MF_S13_073/DEMOCLIMAX.GMO	5108	1	512x512	card	サヨナラノツバサ / ランカ「翼に風を!」 シェリル「銀河に歌を!」 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~126 chars
+CLIMAX/MF/MF_S13_074/DEMOCLIMAX.GMO	4938	1	512x512	card	マクロス・アタック / ジェフリー「ぶちかませ!」 / このカードが手札からクライマックス置場に置かれた時、あなたは1枚引き...	~102 chars
+CLIMAX/MF/MF_S13_075/DEMOCLIMAX.GMO	3898	1	512x512	card	ライオン / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~99 chars
+CLIMAX/MF/MF_S13_098/DEMOCLIMAX.GMO	58F8	1	512x512	card	ギター狙撃 / このカードが手札からクライマックス置場に置かれた時、あなたは自分の山札の上から1枚を...	~100 chars
+CLIMAX/MF/MF_S13_099/DEMOCLIMAX.GMO	38A8	1	512x512	card	奇跡の生還 / よっ! 遅いぞクラン / あなたのキャラすべてに、ソウルを+2。	~35 chars
+CLIMAX/MF/MF_S13_100/DEMOCLIMAX.GMO	5908	1	512x512	card	アルカトラズ慰問ライブ / おらっ! やれっ! ゼントランの血を沸き立たせろ! / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~131 chars
+CLIMAX/MF/MF_S13_T14/DEMOCLIMAX.GMO	3F8C	1	512x512	card	アイモ / だから聞いてくれる? あたしの歌! / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~115 chars
+CLIMAX/MK/MK_S11_023/DEMOCLIMAX.GMO	2C48	1	512x512	card	こっそりとトイズ / ストップ!ストップ! ダメダメ、死にたいの? / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~125 chars
+CLIMAX/MK/MK_S11_024/DEMOCLIMAX.GMO	95300	1	128x512	card	ふたりっきりのデート / 小林「どういうこと?みんなが来ないって?」 ネロ「どうでもいいでしょ、そんなこと」 / あなたのキャラすべてに、パワーを+1000し、ソウルを+1。(このカードがトリガーした時...	~146 chars; rotated small text; flavor unclear
+CLIMAX/MK/MK_S11_025/DEMOCLIMAX.GMO	39C0	1	512x512	card	オペラとの出会い / きゃああああああああっ!!! / あなたのキャラすべてに、ソウルを+2。	~42 chars
+CLIMAX/MK/MK_S11_048/DEMOCLIMAX.GMO	97C8C	1	128x512	card	トライアセンド / みーなーいーでー！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1); rotated strip
+CLIMAX/MK/MK_S11_049/DEMOCLIMAX.GMO	4158	1	512x512	card	ヌイグルミとエルキュール / 小林「すごいよエルキュール！一回で取れるなんて！」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/MK/MK_S11_050/DEMOCLIMAX.GMO	8D328	1	128x512	card	メリーゴーランド / コーデリア「うふふふふ…！きょうか～ん…！」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/MK/MK_S11_073/DEMOCLIMAX.GMO	865DC	1	128x512	card	サイコキネシス / 念じただけで物を動かせる…といっても軽いものだけ… / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/MK/MK_S11_074/DEMOCLIMAX.GMO	2BBC	1	512x512	card	シャーロックの膝枕 / シャロ「初めて会ったときのこと覚えてますか？すごくうれしかったんですよ…」 / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/MK/MK_S11_075/DEMOCLIMAX.GMO	E3278	1	128x512	card	ダイレクトハック / 僕のトイズはダイレクトハック。電子機器にふれることでハッキングできる / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1); rotated strip
+CLIMAX/MK/MK_S11_098/DEMOCLIMAX.GMO	8829C	1	128x512	card	ハイパーセンシティブ / 私についてきてください！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1); rotated strip
+CLIMAX/MK/MK_S11_099/DEMOCLIMAX.GMO	4060	1	512x512	card	コーデリアの告白 / 私…！教官の…！いえ！あ、あなたの…あなたの…ことが… / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1)
+CLIMAX/MK/MK_S11_100/DEMOCLIMAX.GMO	6B2AC	1	128x512	card	黒猫のしおり / かわいいですよね… / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/MK/MK_S11_104/DEMOCLIMAX.GMO	2BA4	1	512x512	card	ミルキィホームズ結成！ / 祝ミルキィホームズ結成！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars; hand-drawn banner lettering in art
+CLIMAX/N1/N1_WE06_10V1/DEMOCLIMAX.GMO	4BFC	1	512x512	card	ファランクスシフト / 打ち……砕けェェッッ！！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1)
+CLIMAX/N1/N1_WE06_26V1/DEMOCLIMAX.GMO	3514	1	512x512	card	ディバインバスター / レイジングハート「Divine Buster」 / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/N1/N1_WE06_27V1/DEMOCLIMAX.GMO	5DA8	1	512x512	card	スターライトブレイカー / 受けてみて…これが私の、全力全開ッッッ！！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_023/DEMOCLIMAX.GMO	54570	1	512x512	card	雷光一閃 / プラズマザンバー…………！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_023S/DEMOCLIMAX.GMO	54574	1	512x512	card	雷光一閃 / プラズマザンバー……ブレイカーーーー！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_024/DEMOCLIMAX.GMO	4C98	1	512x512	card	理想との決別 / ありがとう……ごめんね、アリシア…… / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/NA/NA_W12_025/DEMOCLIMAX.GMO	4C9C	1	512x512	card	シュツルムファルケン / レヴァンティン「Sturm Falke」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_048S/DEMOCLIMAX.GMO	6160	1	512x512	card	アルカンシェル / アルカンシェル、発射！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_049/DEMOCLIMAX.GMO	F030	1	512x512	card	エターナルコフィン / 凍てつけっ！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/NA/NA_W12_050/DEMOCLIMAX.GMO	5294	1	512x512	card	早く良くなってね♡ / 早く良くなってね♡ (すずか書) / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; hand-written sign in art
+CLIMAX/NA/NA_W12_073S/DEMOCLIMAX.GMO	8478	2	512x512	card	エクセリオンバスター / ブレイク・シューーーーートッ！！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_074/DEMOCLIMAX.GMO	7EFC	1	512x512	card	I can be shot / RH「I believe a master. Trust me……my master」(私はあなたを信じています。だから私を信じてください) / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1)
+CLIMAX/NA/NA_W12_075/DEMOCLIMAX.GMO	7D34	1	512x512	card	轟天爆砕 / ギガント・シュラーーーークッ！！！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/NA/NA_W12_098/DEMOCLIMAX.GMO	68D4	1	512x512	card	癒しの力 / 静かなる風よ……癒しの恵みを運んで…… / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NA/NA_W12_099S/DEMOCLIMAX.GMO	5AA0	1	512x512	card	覚醒の時 / おいで……私の騎士たち……！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/NA/NA_W12_100/DEMOCLIMAX.GMO	59E4	1	512x512	card	愛する者の為に / 祝福の風、リインフォース……私の魂は、きっとその子に宿ります / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/NA/NA_W12_105/DEMOCLIMAX.GMO	95004	1	128x512	card	スタンバイ・レディ / セーーット・アップ！！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1); rotated strip
+CLIMAX/NA/NA_W12_T08/DEMOCLIMAX.GMO	48F4	1	512x512	card	シュツルムファルケン / 翔けよ、隼！！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NS/NS_W04_023/DEMOCLIMAX.GMO	3AA0	1	512x512	card	迷いが晴れた時 / それも全部……私なんだ…… / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/NS/NS_W04_024SP/DEMOCLIMAX.GMO	3F10	1	512x512	card	龍騎招来 / わたしたちの居場所を……壊さないでェッッ！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NS/NS_W04_025/DEMOCLIMAX.GMO	5C94	1	512x512	card	火龍・一閃！！ / シグナム「やれるか、アギト……」アギト「おう！シグナム！」 / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~85 chars (draw, soul+3)
+CLIMAX/NS/NS_W04_048/DEMOCLIMAX.GMO	83D8	1	512x512	card	最後の模擬戦 / レディー……ゴーッ！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/NS/NS_W04_049SP/DEMOCLIMAX.GMO	5F00	1	512x512	card	ディバインバスター / 一撃……必倒……ッッ！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~85 chars (draw, soul+3)
+CLIMAX/NS/NS_W04_050/DEMOCLIMAX.GMO	5F1C	1	512x512	card	助けに来ました！ / お待たせしました……っ！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/NS/NS_W04_073SP/DEMOCLIMAX.GMO	8EB4	1	512x512	card	スターライトブレイカー / 全力……全開……ッ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/NS/NS_W04_074/DEMOCLIMAX.GMO	9CA54	1	128x512	card	ぶち抜けー！ / ツェアシュテーレン……ハンマーーッッ！！うおおおおおォ……っ！！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/NS/NS_W04_075/DEMOCLIMAX.GMO	2BBC	1	512x512	card	ママと約束ね / ヴィヴィオ「……ぜったい……？」なのは「ぜったいにぜったい」 / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~85 chars (draw, soul+3)
+CLIMAX/NS/NS_W04_098SP/DEMOCLIMAX.GMO	D29B8	1	128x512	card	フレースヴェルグ / おし……第一波、いくよーーっ！！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/NS/NS_W04_099/DEMOCLIMAX.GMO	7668	1	512x512	card	砕けないものなんて / 謝ることなんて……なんもあらへん / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/NS/NS_W04_100/DEMOCLIMAX.GMO	70F8	1	512x512	card	限定解除(リミットリリース) / 機動六課隊長、副隊長一同……能力限定、完全解除…… / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~85 chars (draw, soul+3)
+CLIMAX/NS/NS_W04_T09/DEMOCLIMAX.GMO	5DF0	1	512x512	card	火龍・一閃！！ / やれるか、アギト……剣閃烈火ッ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~85 chars (draw, soul+3)
+CLIMAX/RG/RG_W10_048/DEMOCLIMAX.GMO	72444	1	128x512	card	風紀委員の覚悟 / 私だって…風紀委員なんだから…みんなを…佐天さんを！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars; rotated strip; furigana on name
+CLIMAX/RG/RG_W10_049/DEMOCLIMAX.GMO	83E74	1	128x512	card	最高の友達 / 初春「もし眠っちゃっても、私がすぐ起こしてあげます！」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/RG/RG_W10_050/DEMOCLIMAX.GMO	69610	1	128x512	card	せんせいの執念 / わたしはあの子達を助けるためならなんだってする！ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/RG/RG_W10_073/DEMOCLIMAX.GMO	39F4	1	512x512	card	能力とちから / だったら、もう一度がんばってみよ？ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/RG/RG_W10_074/DEMOCLIMAX.GMO	B6D0	1	512x512	card	超電磁砲(レールガン) / 悪いけど…手、出させてもらうわよ？ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/RG/RG_W10_075/DEMOCLIMAX.GMO	2E344	1	512x256	other	L2 上下反転	stray artist annotation on sprite parts
+CLIMAX/RG/RG_W10_075/DEMOCLIMAX.GMO	4E89C	1	512x512	other	髪H反転	stray artist annotation on sprite parts; also L1/L3 labels
+CLIMAX/RG/RG_W10_075/DEMOCLIMAX.GMO	8EDEC	1	128x512	card	風紀委員(ジャッジメント)のお仕事 / 覚悟してくださいな！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1); rotated strip
+CLIMAX/RG/RG_W10_104/DEMOCLIMAX.GMO	64600	1	128x512	card	二人の約束 / 黒子「これからは二人で一緒に一人前になってくださいます？」 / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars; rotated strip
+CLIMAX/RG/RG_W10_T06/DEMOCLIMAX.GMO	3574	1	512x512	card	最高の友達 / うん、わかってる。ありがとうね、初春 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/RG/RG_W10_T14/DEMOCLIMAX.GMO	D5A14	1	128x512	card	超電磁砲(レールガン) / ーーーーっ！！ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1); rotated strip; flavor unclear
+CLIMAX/SY/SY_W08_023/DEMOCLIMAX.GMO	39DC	1	512x512	card	涼宮ハルヒの朗報 / みんな聞いて！朗報よ！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/SY/SY_W08_024/DEMOCLIMAX.GMO	1D98	1	512x512	card	sleeping beauty_ / いつだったかのお前のポニーテールは反則的なまでに似合ってたぞ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/SY/SY_W08_025/DEMOCLIMAX.GMO	2860	1	512x512	card	閉鎖空間 / さて、僕も参加しなければ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/SY/SY_W08_048/DEMOCLIMAX.GMO	65CC	1	512x512	card	涼宮ハルヒの日常 / ハルヒ「行くわよ、みくるちゃん！」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/SY/SY_W08_049/DEMOCLIMAX.GMO	43CC	1	512x512	card	禁則事項です / 禁則事項です♪ / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/SY/SY_W08_050/DEMOCLIMAX.GMO	39BC	1	512x512	card	もうボロ儲けだよっ！ / 鶴屋さん「わはははっ、入れ食いさ！」 / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1); Japanese blackboard lettering in art (どんぐり, 焼きソバ)
+CLIMAX/SY/SY_W08_073/DEMOCLIMAX.GMO	6C38	1	512x512	card	Happy Valentine / ハルヒ「何よ。悪い？」 / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/SY/SY_W08_074/DEMOCLIMAX.GMO	284C	1	512x512	card	SOS団誕生！ / あたしの新クラブ作りよ / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/SY/SY_W08_075/DEMOCLIMAX.GMO	D230	1	256x512	card	サムデイ イン ザ レイン	tiny card-frame copy inside sprite sheet; rules text unclear
+CLIMAX/SY/SY_W08_075/DEMOCLIMAX.GMO	B31A0	1	128x512	card	サムデイ イン ザ レイン / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder; rotated strip
+CLIMAX/SY/SY_W08_098/DEMOCLIMAX.GMO	2BBC	1	512x512	card	私のこと、あなたに教えておく / それが、私がここにいる理由、あなたがここにいる理由 / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/SY/SY_W08_099/DEMOCLIMAX.GMO	2640	1	512x512	card	情報制御空間の死闘 / 長門「だから私に気付かれる。侵入を許す」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/SY/SY_W08_100/DEMOCLIMAX.GMO	2F54	1	512x512	card	うん、それ無理 / だって私は、本当にあなたに死んで欲しいんだもの / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/SY/SY_W08_T09/DEMOCLIMAX.GMO	284C	1	512x512	card	SOS団誕生！ / 協力しなさい / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~90 chars (draw, +2000, soul+1)
+CLIMAX/SY/SY_W08_T17/DEMOCLIMAX.GMO	2BBC	1	512x512	card	私のこと、あなたに教えておく / 対有機生命体コンタクト用ヒューマノイド・インターフェース…。それがわたし / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/SY/SY_WE09_12/DEMOCLIMAX.GMO	242C	1	512x512	card	導く役目 / みくる(大)「これからあなたを導くのはわたしの役目です」 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+CLIMAX/SY/SY_WE09_20/DEMOCLIMAX.GMO	2C48	1	512x512	card	私はここにいる / なによ、あんた / 【自】このカードが手札からクライマックス置場に置かれた時、...	rules ~95 chars (stock, soul+1)
+CLIMAX/SY/SY_WE09_21/DEMOCLIMAX.GMO	2BBC	1	512x512	card	夏の終わり / あたしも行くからね！ / 【永】あなたのキャラすべてに、ソウルを+2。	rules ~25 chars
+CLIMAX/SY/SY_WE09_27/DEMOCLIMAX.GMO	32BC	1	512x512	card	残り二週間の夜 / 【永】あなたのキャラすべてに、パワーを+1000し、ソウルを+1。...	rules ~110 chars incl. trigger reminder
+COMPONENTS/DATEMONEYWINDOW/INTEGRATE.FRP	7D38	1	128x256	menu-label	4月 5月 6月 7月 8月 9月 10月 11月 12月 1月 2月 3月 1週 2週 3週 4週 前半 後半	calendar glyph atlas
+COMPONENTS/DATEMONEYWINDOW/INTEGRATE.FRP	263CC	1	256x64	menu-label	体力 学力 幸運 魅力	stat gauges
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	600	1	64x64	other	ヴァイスシュヴァルツ	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	1B00	1	64x64	other	ヴァイスシュヴァルツ	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	3000	1	64x64	other	(kana subtitle under English logo)	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	4500	1	64x64	other	(kana subtitle under English logo)	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	AE00	1	64x64	other	(kana subtitle under English logo)	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	C300	1	64x64	other	(kana subtitle under English logo)	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	D800	1	64x64	other	(kana subtitle under English logo)	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	ED00	1	64x64	other	(kana subtitle under English logo)	unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	10200	1	64x64	other	とある魔術の禁書目録	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	11700	1	64x64	other	とある魔術の禁書目録	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	15600	1	64x64	other	ディアリースターズ	tiny logo on box icon; unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	16B00	1	64x64	other	ディアリースターズ	tiny logo on box icon; unclear
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	18000	1	64x64	other	クドわふたー	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	19500	1	64x64	other	クドわふたー	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	1AA00	1	64x64	other	劇場版マクロスF	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	1BF00	1	64x64	other	劇場版マクロスF	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	1D400	1	64x64	other	劇場版マクロスF	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	1E900	1	64x64	other	劇場版マクロスF	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	1FE00	1	64x64	other	ミルキィホームズ	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	21300	1	64x64	other	ミルキィホームズ	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	22800	1	64x64	other	ミルキィホームズ	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	23D00	1	64x64	other	ミルキィホームズ	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	25200	1	64x64	other	魔法少女リリカルなのはA's	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	26700	1	64x64	other	魔法少女リリカルなのはA's	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	27C00	1	64x64	other	魔法少女リリカルなのはA's	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	29100	1	64x64	other	魔法少女リリカルなのはA's	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	2A600	1	64x64	other	とある科学の超電磁砲	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	2BB00	1	64x64	other	とある科学の超電磁砲	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	2D000	1	64x64	other	涼宮ハルヒの憂鬱	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	2E500	1	64x64	other	涼宮ハルヒの憂鬱	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	2FA00	1	64x64	other	涼宮ハルヒの憂鬱	tiny logo on box icon
+COMPONENTS/LISTDECKHOLDER/INTEGRATE.FRP	30F00	1	64x64	other	涼宮ハルヒの憂鬱	tiny logo on box icon
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	400	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	2900	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	4E00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	7300	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	9800	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	BD00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	E200	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	10700	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	12C00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	15100	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	17600	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	19B00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	1C000	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	1E500	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	20A00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	22F00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	25400	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	27900	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	29E00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	2C300	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	2E800	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	30D00	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	33200	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSHEET/INTEGRATE.FRP	35700	1	64x128	other	(playmat zone labels / logos)	unclear; playmat thumbnail
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	200	1	64x128	menu-label	手札 ストック 山札 クロック レベル / ヴァイスシュヴァルツ	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	2700	1	64x128	menu-label	手札 ストック 山札 クロック レベル	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	4C00	1	64x128	menu-label	手札 ストック 山札 クロック レベル	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	7100	1	64x128	menu-label	手札 ストック 山札 クロック レベル	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	9600	1	64x128	menu-label	手札 ストック 山札 クロック レベル / とある魔術の禁書目録	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	BB00	1	64x128	menu-label	手札 ストック 山札 クロック レベル	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	E000	1	64x128	menu-label	手札 ストック 山札 クロック レベル / クドわふたー	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	10500	1	64x128	menu-label	手札 ストック 山札 クロック レベル / 劇場版マクロスF	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	12A00	1	64x128	menu-label	手札 ストック 山札 クロック レベル / ミルキィホームズ	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	14F00	1	64x128	menu-label	手札 ストック 山札 クロック レベル / 魔法少女リリカルなのはA's	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	17400	1	64x128	menu-label	手札 ストック 山札 クロック レベル / とある科学の超電磁砲	deck-zone labels with H S D C L
+COMPONENTS/LISTSKIN/INTEGRATE.FRP	19900	1	64x128	menu-label	手札 ストック 山札 クロック レベル / 涼宮ハルヒの憂鬱	deck-zone labels with H S D C L
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	500	1	128x128	other	ヴァイスシュヴァルツ	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	4A00	1	128x128	other	ヴァイスシュヴァルツ	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	1A300	1	128x128	other	ワンダーモモ	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	2B700	1	128x128	other	とある魔術の禁書目録	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	2FC00	1	128x128	other	とある魔術の禁書目録	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	34100	1	128x128	other	アイドルマスター	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	38600	1	128x128	other	アイドルマスター	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	3CB00	1	128x128	other	アイドルマスター	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	41000	1	128x128	other	クドわふたー	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	45500	1	128x128	other	クドわふたー	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	49A00	1	128x128	other	劇場版マクロス	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	4DF00	1	128x128	other	劇場版マクロス	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	52400	1	128x128	other	劇場版マクロス	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	56900	1	128x128	other	ミルキィホームズ	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	5AE00	1	128x128	other	ミルキィホームズ	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	5F300	1	128x128	other	ミルキィホームズ	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	70700	1	128x128	other	とある科学の超電磁砲	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	74C00	1	128x128	other	とある科学の超電磁砲	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	79100	1	128x128	other	涼宮ハルヒの憂鬱	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	7D600	1	128x128	other	涼宮ハルヒの憂鬱	card sleeve logo; unclear
+COMPONENTS/LISTSLEEVE/INTEGRATE.FRP	81B00	1	128x128	other	涼宮ハルヒの憂鬱	card sleeve logo; unclear
+COMPONENTS/MESSAGEWINDOW/INTEGRATE.FRP	338C	2	512x512	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+COMPONENTS/NAMEWINDOW/NAMEWINDOW.GMO	480	3	512x32	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+LOGO/LOGO.GMO	22640	1	480x272	other	©鎌池和馬／アスキー・メディアワークス／PROJECT-INDEX...	copyright screen ~500 chars, mixed JP/EN
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	DF4	2	64x64	menu-label	試合数	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	821C	1	64x132	banner	敗北	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	108E4	1	256x256	banner	優勝 準優勝	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	6A938	2	256x128	title	最強騎士決定戦 / 学園長賜杯争奪	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	C6574	1	128x64	banner	勝利	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	CA554	2	128x256	banner	学内練習試合	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	D8C4C	55	512x32	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	E06D8	2	256x256	menu-label	対戦相手 / 回戦 決勝 勝戦 / 対戦相手表示 / 1 準決	rotated/mirrored pieces
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	105B60	1	256x128	banner	勝利 優勝 準優勝	
+MENU/BATTLEMODERESULT/INTEGRATE.FRP	1131E4	2	128x256	banner	学内練習試合 トーナメント ミニ	
+MENU/BATTLEMODESTART/INTEGRATE.FRP	3E34	1	128x128	menu-label	優勝 準優勝 大会形式	
+MENU/BATTLEMODESTART/INTEGRATE.FRP	12B00	1	128x256	menu-label	勝戦 対戦相手 決 対戦相手選択	
+MENU/BATTLEMODESTART/INTEGRATE.FRP	CF7F4	2	64x256	menu-label	試合形式選択 / 対戦相手選択	rotated
+MENU/BATTLEMODESTART/INTEGRATE.FRP	11A8A4	1	128x128	menu-label	優勝 準優勝 タイトル限定	
+MENU/BATTLEMODESTART/INTEGRATE.FRP	1317F4	1	32x256	menu-label	大会形式選択	rotated
+MENU/CALENDAR/INTEGRATE.FRP	5C0	1	16x128	menu-label	オープン	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	12C0	1	16x128	menu-label	Fate 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	1FC0	1	16x128	menu-label	探偵オペラ ミルキィホームズ限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	2CC0	1	16x128	menu-label	劇場版マクロスF 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	39C0	1	16x128	menu-label	バンダイナムコ 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	46C0	1	16x128	menu-label	ネオスタンダード	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	53C0	1	16x128	menu-label	ヴァイスサイド 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	60C0	1	16x128	menu-label	シュヴァルツサイド 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	6DC0	1	16x128	menu-label	魔法少女リリカルなのは 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	7AC0	1	16x128	menu-label	涼宮ハルヒの憂鬱 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	87C0	1	16x128	menu-label	禁書目録&超電磁砲 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	94C0	1	16x128	menu-label	Angel Beats!&クドわふたー限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	A1C0	1	16x128	menu-label	THE IDOLM@STER 限定	rotated small rule label
+MENU/CALENDAR/INTEGRATE.FRP	E180	1	32x128	banner	ゴールデンウィーク	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	F680	1	32x128	banner	ホワイトデー	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	10B80	1	32x128	banner	卒業式	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	12080	1	32x128	banner	学練	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	13580	1	32x128	banner	学練 トーナメント	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	14A80	1	32x128	banner	カップ戦	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	15F80	1	32x128	banner	修学旅行	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	17480	1	32x128	banner	夏休み開始日	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	18980	1	32x128	banner	猛暑の特異日	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	19E80	1	32x128	banner	体育祭	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	1B380	1	32x128	banner	文化祭	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	1C880	1	32x128	banner	クリスマス	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	1DD80	1	32x128	banner	正月	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	1F280	1	32x128	banner	バレンタインデー	calendar event plate, vertical
+MENU/CALENDAR/INTEGRATE.FRP	22934	1	128x256	menu-label	A. オープン B. ネオスタンダード / 学練 カップ戦 トーナメント ？？？？？	rotated
+MENU/CALENDAR/INTEGRATE.FRP	2BBC0	1	128x256	menu-label	4月...3月	month glyphs
+MENU/CALENDAR/INTEGRATE.FRP	36C28	1	256x256	menu-label	前半 後半 1週 2週 3週 4週	calendar grid
+MENU/CARDCOLLECTION/INTEGRATE.FRP	EFE0	38	512x64	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CARDCOLLECTION/INTEGRATE.FRP	775EC	6	16x64	menu-label	バインダー	rotated
+MENU/CARDCOLLECTION/INTEGRATE.FRP	78C9C	42	512x16	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CARDCOLLECTION/INTEGRATE.FRP	84BC4	56	512x32	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CARDCOLLECTION/INTEGRATE.FRP	E8D18	16	512x64	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CARDCOLLECTION/INTEGRATE.FRP	1290E4	1	512x16	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CARDCOLLECTION/INTEGRATE.FRP	140E10	50	64x256	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CARDCOLLECTION/INTEGRATE.FRP	1B2528	5	256x512	menu-label	タイトル / 魔法少女リリカルなのはA's... カラー 種類 レベル コスト ソウル 能力 レアリティ... 水着 生徒会...	card filter word atlas ~350 chars; incl. icons 自 永 起
+MENU/CARDCOLLECTION/INTEGRATE.FRP	1D2A70	5	256x256	menu-label	特徴 SOS団 アラガミ ウェイトレス...	card trait word atlas ~300 chars
+MENU/CARDCOLLECTION/INTEGRATE.FRP	206064	2	512x32	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CHARAMAKE/INTEGRATE.FRP	42FC0	1	256x512	title	転校手続き	rotated
+MENU/CHARAMAKE/INTEGRATE.FRP	63504	1	128x256	menu-label	デッキ 氏名 容姿	rotated
+MENU/CHARAMAKE/INTEGRATE.FRP	7911C	3	512x64	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CHARAMAKE/INTEGRATE.FRP	827F4	1	512x512	menu-label	戸惑うフェイト x4...	deck recipe card-name list, ~125 names ~1500 chars
+MENU/CHARAMAKE/INTEGRATE.FRP	C2D34	1	512x512	menu-label	活発なネロ x2...	deck recipe card-name list, ~40 names ~500 chars
+MENU/CHARAMAKE/INTEGRATE.FRP	104878	1	512x512	title	franchise logos: なのはA's/StrikerS, 涼宮ハルヒの憂鬱, とある魔術の禁書目録, 超電磁砲, クドわふたー, ミルキィホームズ, マクロスF ...	logo atlas
+MENU/CHARAMAKE/INTEGRATE.FRP	175BF4	2	512x16	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/CHARAMAKE/INTEGRATE.FRP	1A11E8	1	32x512	title	キャラクターメイク	rotated
+MENU/DATAINSTALL/INTEGRATE.FRP	AC78	1	128x128	banner	ヴァイス シュヴァルツ あともうちょっと！	
+MENU/DATAINSTALL/INTEGRATE.FRP	428F0	1	32x256	help-text	データをインストールしています。記録メディアを抜かないでください。	rotated
+MENU/DATAINSTALL/INTEGRATE.FRP	8BC70	1	32x64	menu-label	中止	rotated
+MENU/DATAINSTALL/INTEGRATE.FRP	9031C	1	256x512	help-text	データインストールを中止しました。...	data-install messages ~350 chars incl. はい いいえ; rotated
+MENU/DECKEDIT/INTEGRATE.FRP	2B250	18	128x16	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/DECKEDIT/INTEGRATE.FRP	96F6C	2	16x64	menu-label	デッキ	rotated key-matched
+MENU/DECKEDIT/INTEGRATE.FRP	11A430	2	128x256	menu-label	デッキ情報 黄 緑 赤 青	rotated
+MENU/DECKEDIT/INTEGRATE.FRP	12CAA0	2	128x256	menu-label	デッキ情報 黄 緑 赤 青	rotated
+MENU/DECKEDIT/INTEGRATE.FRP	140B34	1	32x64	menu-label	入れる	rotated button prompt key-matched
+MENU/DECKEDIT/INTEGRATE.FRP	141884	1	32x64	menu-label	取り出す	rotated button prompt key-matched
+MENU/DECKEDIT/INTEGRATE.FRP	1425D0	1	32x64	menu-label	詳細	rotated button prompt
+MENU/DECKEDIT/INTEGRATE.FRP	1E35A8	2	512x128	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/DECKEDIT/INTEGRATE.FRP	2BA98C	1	64x128	menu-label	デッキホルダー	rotated
+MENU/DECKEDIT/INTEGRATE.FRP	2BCED4	2	16x256	menu-label	アイテム名	rotated key-matched
+MENU/DECKSELECT/INTEGRATE.FRP	1938A8	1	512x32	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/DECKSELECT/INTEGRATE.FRP	2065C0	2	64x128	name-plate	雪乃涼花 天珀翠子 柴美波 江賀瀬利奈 夜月アリア 呉尾菜々 襟沢英 河遠史緒	
+MENU/ENDROLL/INTEGRATE.FRP	D099C	10	512x256	other	1いうえおかきくけこさしすせそたちつてとなにぬねのはひふへほ...	font/text-buffer placeholder; not translatable as art
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	C80	2	64x16	menu-label	初心者	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	1580	2	64x16	menu-label	中級者	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	1E80	2	64x16	menu-label	上級者	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	3480	2	16x128	menu-label	スタンダード	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	4180	2	16x128	menu-label	ネオスタンダード	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	4E80	2	16x128	menu-label	シュヴァルツサイド	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	5B80	2	16x128	menu-label	ヴァイスサイド	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	6880	2	16x128	menu-label	タイトル限定	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	7580	1	128x512	menu-label	デッキ	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	2AE30	1	64x512	title	最終確認	rotated
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	33D60	1	64x256	menu-label	ルール	
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	44E80	1	128x512	menu-label	パートナー	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	9FD84	1	64x512	menu-label	デッキ	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	B109C	2	64x256	title	フリーファイト	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	B7EBC	1	64x512	menu-label	パートナー	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	C0F60	1	32x256	menu-label	決定	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	C6DAC	1	64x512	title	自分のステータス編集	rotated; small, unclear
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	164300	1	32x128	name-plate	雪乃涼花	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	165800	1	32x128	name-plate	天珀翠子	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	166D00	1	32x128	name-plate	柴美波	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	168200	1	32x128	name-plate	江賀瀬利奈	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	169700	1	32x128	name-plate	夜月アリア	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	16AC00	1	32x128	name-plate	呉尾菜々	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	16C100	1	32x128	name-plate	襟沢英	rotated
+MENU/FREEBATTLEEDITSTATUS/INTEGRATE.FRP	16D600	1	32x128	name-plate	河遠史緒	rotated
+MENU/FREEBATTLESELECTCPU/INTEGRATE.FRP	876B8	3	64x256	help-text	限定するタイトルを選択してください。	rotated
+MENU/FREEBATTLESELECTCPU/INTEGRATE.FRP	A1948	2	512x512	title	franchise logos (なのは, 涼宮ハルヒ, 禁書目録, 超電磁砲, ミルキィホームズ, マクロスF ...)	logo atlas
+MENU/FREEBATTLESELECTCPU/INTEGRATE.FRP	E1E94	1	256x256	menu-label	魔法少女リリカルなのは...	title list ~130 chars
+MENU/FREEBATTLESELECTCPU/INTEGRATE.FRP	F23E8	2	128x256	other	ゴッドイーター バースト / ワンダーモモ (small kana subtitles)	logo atlas; unclear
+MENU/FREEBATTLESELECTCPU/INTEGRATE.FRP	106184	1	64x256	menu-label	スタンダード ネオスタンダード シュヴァルツサイド限定 ヴァイスサイド限定 タイトル限定	rotated
+MENU/FREEBATTLESELECTCPU/INTEGRATE.FRP	10F3E4	1	64x256	title	相手のデッキ選択	rotated
+MENU/GALLERY/INTEGRATE.FRP	1E5C	1	512x512	card	白黒学園 学生証 / 教員証 名前 誕生日 血液型 クラス 担当教科 性格	ID card templates
+MENU/GALLERY/INTEGRATE.FRP	423A4	1	256x256	name-plate	雪乃涼花(ゆきの すずか)... 岸麻雄... 悠木碧...	character names with furigana and voice actors ~150 chars
+MENU/GALLERY/INTEGRATE.FRP	A69A0	1	32x128	menu-label	チビキャラ 通常	rotated L/R toggle
+MENU/GALLERY/INTEGRATE.FRP	14DC38	1	512x512	title	franchise logos (なのはA's ... マクロスF)	logo atlas
+MENU/GALLERY/INTEGRATE.FRP	18E180	1	256x256	menu-label	魔法少女リリカルなのは...	title list ~130 chars
+MENU/GALLERY/INTEGRATE.FRP	1A6F40	1	64x256	menu-label	合計本数 合計枚数 枚数	rotated
+MENU/GALLERY/INTEGRATE.FRP	2D357C	1	64x64	menu-label	ページ	
+MENU/GALLERY/INTEGRATE.FRP	2D8334	1	64x512	title	キャラクター紹介	rotated
+MENU/GALLERY/INTEGRATE.FRP	2E102C	1	32x256	title	キャラクター紹介	rotated key-matched
+MENU/GALLERY/INTEGRATE.FRP	2E3C34	1	64x512	title	配置コンボリスト	rotated
+MENU/GALLERY/INTEGRATE.FRP	2EC8B4	1	64x512	title	イラストアルバム	rotated
+MENU/GALLERY/INTEGRATE.FRP	2F54F4	1	64x512	title	思い出	rotated
+MENU/GALLERY/INTEGRATE.FRP	3075D0	1	128x128	title	ギャラリー	with GALLERY
+MENU/GALLERY/INTEGRATE.FRP	30D00C	1	128x128	menu-label	キャラクター紹介	
+MENU/GALLERY/INTEGRATE.FRP	31154C	1	128x128	menu-label	イラストアルバム	
+MENU/GALLERY/INTEGRATE.FRP	31BFC0	1	128x128	menu-label	思い出	
+MENU/GALLERY/INTEGRATE.FRP	3204C0	1	128x128	menu-label	配置コンボリスト	
+MENU/NETWORKMENU/INTEGRATE.FRP	443E4	1	64x256	menu-label	相手を探す デッキ編集 ファイトの相手を募集する トレードの相手を募集する	rotated
+MENU/NETWORKMENU/INTEGRATE.FRP	5F370	4	512x64	menu-label	アドホックメニュー 相手を探す ルール設定 参加を待つ	
+MENU/NETWORKMENU/INTEGRATE.FRP	87D80	4	128x256	help-text	限定するタイトルを選択してください。 / デッキがありません	rotated
+MENU/NETWORKMENU/INTEGRATE.FRP	A56EC	2	32x256	menu-label	魔法少女リリカルなのは	rotated title label key-matched
+MENU/NETWORKMENU/INTEGRATE.FRP	A7C30	2	32x256	menu-label	涼宮ハルヒの憂鬱	rotated title label
+MENU/NETWORKMENU/INTEGRATE.FRP	AA174	2	32x256	menu-label	とある魔術の禁書目録／とある科学の超電磁砲	rotated title label
+MENU/NETWORKMENU/INTEGRATE.FRP	AC6B8	2	32x256	menu-label	Angel Beats!／クドわふたー	rotated title label
+MENU/NETWORKMENU/INTEGRATE.FRP	B3694	2	32x256	menu-label	探偵オペラ ミルキィホームズ	rotated title label
+MENU/NETWORKMENU/INTEGRATE.FRP	B5BE0	2	32x256	menu-label	劇場版マクロスF	rotated title label
+MENU/NETWORKMENU/INTEGRATE.FRP	B812C	2	32x256	menu-label	バンダイナムコ	rotated title label key-matched
+MENU/NETWORKMENU/INTEGRATE.FRP	10F9A4	1	64x256	menu-label	スタンダード ネオスタンダード シュヴァルツサイド限定 ヴァイスサイド限定 タイトル限定	rotated
+MENU/NETWORKMENU/INTEGRATE.FRP	13B500	3	128x256	menu-label	待機中・・・ ファイト トレード	rotated
+MENU/NETWORKMENU/INTEGRATE.FRP	27DAC0	1	32x256	menu-label	スタンダード	rotated
+MENU/NETWORKMENU/INTEGRATE.FRP	2893C0	1	32x256	menu-label	ネオスタンダード	rotated key-matched
+MENU/NETWORKMENU/INTEGRATE.FRP	28B8C0	1	32x256	menu-label	シュヴァルツサイド限定	rotated
+MENU/NETWORKMENU/INTEGRATE.FRP	28DDC0	1	32x256	menu-label	ヴァイスサイド限定	rotated
+MENU/NETWORKTRADE/INTEGRATE.FRP	11BBA4	2	128x256	menu-label	出品内容	rotated
+MENU/ONEGAIPARTNERRESULT/INTEGRATE.FRP	2C294	1	128x512	menu-label	おねがい達成 ごほうび	rotated
+MENU/ONEGAIPARTNERRESULT/INTEGRATE.FRP	6EDF8	1	32x256	banner	おねがい結果発表	rotated
+MENU/ONEGAIPARTNERRESULT/INTEGRATE.FRP	7D9C4	1	128x128	effect	失敗 成功	
+MENU/ONEGAIPARTNERRESULT/INTEGRATE.FRP	90D68	2	128x256	effect	勝利 敗北	with WIN LOSE; rotated
+MENU/ONEGAIRESULT/INTEGRATE.FRP	300	1	128x256	menu-label	フィニッシュカード 通算 回	rotated; with MVC
+MENU/ONEGAIRESULT/INTEGRATE.FRP	8800	2	128x128	other	base版データ	red overlay on card back; unclear
+MENU/ONEGAIRESULT/INTEGRATE.FRP	194CC	1	128x128	menu-label	褒賞CVP 賞金	
+MENU/ONEGAIRESULT/INTEGRATE.FRP	66B40	1	32x64	effect	位	rank number 1/2/3 with 位
+MENU/ONEGAIRESULT/INTEGRATE.FRP	67840	1	32x64	effect	位	rank number 1/2/3 with 位
+MENU/ONEGAIRESULT/INTEGRATE.FRP	68540	1	32x64	effect	位	rank number 1/2/3 with 位
+MENU/ONEGAIRESULT/INTEGRATE.FRP	69A3C	1	32x256	banner	結果発表	rotated key-matched
+MENU/ONEGAIRESULT/INTEGRATE.FRP	6CCFC	1	64x128	banner	ターンで勝利！ ターンで敗北…	rotated
+MENU/PROFILEMENU/INTEGRATE.FRP	AE80	6	32x32	other	1位	rank icon
+MENU/PROFILEMENU/INTEGRATE.FRP	B780	4	32x32	other	2位	rank icon
+MENU/PROFILEMENU/INTEGRATE.FRP	C080	4	32x32	other	3位	rank icon
+MENU/PROFILEMENU/INTEGRATE.FRP	19500	1	256x512	menu-label	消費した金額 ストーリーモード周回数...	statistics label atlas ~900 chars
+MENU/PROFILEMENU/INTEGRATE.FRP	3DA3C	1	512x512	menu-label	氏名 容姿 デッキ 最終更新日 プロフィール ストーリー情報 タイトル愛 カード愛...	profile screen ~80 chars
+MENU/PROFILEMENU/INTEGRATE.FRP	A2138	1	256x512	menu-label	プロフィールリスト 氏名 最終更新日 所有枚数	rotated
+MENU/PROFILEMENU/INTEGRATE.FRP	E8F30	1	64x256	menu-label	体力 学力 魅力 幸運 これまでの最大	rotated
+MENU/PROFILEMENU/INTEGRATE.FRP	101988	1	512x128	other	1いうえおかさくけこさしすせそたちつてとなにぬねのはひふへほ (lines 1-4, repeated)	font/test texture, about 240 chars
+MENU/PROFILEMENU/INTEGRATE.FRP	135A80	1	32x512	menu-label	(vertical header)	small; unclear
+MENU/TOKUBETUNAONEGAI/INTEGRATE.FRP	4445C	1	256x256	banner	涼花のおねがい / 翠子のおねがい / 美波のおねがい / 瀬利奈のおねがい / アリアのおねがい / 菜々のおねがい / 英のおねがい / 史緒のおねがい	8 request plates
+MENU/TUTORIALSELECT/INTEGRATE.FRP	209C0	1	256x512	menu-label	第1講座 ヴァイスシュヴァルツの基本編 / 第2講座 キャラのプレイ編 / 第3講座 アタック編 / 第4講座 イベントとキャラの能力編 / 第5講座 スタートとファイトの流れ編 / 第6講座 その他のルール編 / 第7講座 パートナーとおねがい編	stored rotated; tutorial lesson list
+MENU/TUTORIALSELECT/INTEGRATE.FRP	40EC0	1	256x512	menu-label	6.1 基本用語編 / 6.2 その他のファイト領域編 / 6.3 山札のリフレッシュ編 / 6.4 永続能力編 / 6.5 起動能力編 / 6.6 自動能力編 / 6.7 キャラのパワー不足編 / 6.8 トリガーアイコン編 / 6.9 キャラの特徴編 / 6.10 デッキ構築のルール編 / 6.11 デッキ構築のヒント編 / 6.12 勝利への近道編その1 / 6.13 勝利への近道編その2 / 6.14 勝利への近道編その3 / 6.15 コンフィグ編	tutorial submenu
+MENU/TUTORIALSELECT/INTEGRATE.FRP	661D0	1	64x256	title	チュートリアル	stored rotated
+NOWLOADINGDATA/NOWLOADING0/INTEGRATE.FRP	98B4	1	512x512	help-text	ご注意 ゲームソフトを権利者の許諾なく、... ダメ!!!違法コピー!!!	anti-piracy screen, about 170 chars
+NOWLOADINGDATA/NOWLOADINGDATE/INTEGRATE.FRP	53000	1	128x256	menu-label	4月-3月 / 1週 2週 3週 4週 / 前半 後半	calendar date glyphs
+NOWLOADINGDATA/NOWLOADINGDATE/INTEGRATE.FRP	5B554	1	128x512	menu-label	ゴールデンウィーク / 修学旅行 / 夏休み開始日 / 猛暑の特異日 / 体育祭 / 文化祭 / クリスマス / 正月 / 卒業式 / バレンタインデー / ホワイトデー / 学連 / トーナメント	calendar events
+SHEET/SHEET2PLAYER/INTEGRATE.FRP	575C	2	256x512	menu-label	ストック / レベル0-3 / クライマックス / 前列 / 後列 / クロック / 控え室 / 山札 / 思い出 / スタンドフェイズ ドローフェイズ クロックフェイズ メインフェイズ クライマックスフェイズ アタックフェイズ エンドフェイズ	default playmat, rotated; phase names are dim, partly unclear
+SHEET/SHEETAB1PLAYER/INTEGRATE.FRP	5758	2	256x512	other	エンジェルビーツ	playmat logo; unclear
+SHEET/SHEETAB2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	エンジェルビーツ	playmat logo; unclear
+SHEET/SHEETBN2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	ミスタードリラー / ワンダーモモ / ゴッドイーター バースト	playmat logo
+SHEET/SHEETFS1PLAYER/INTEGRATE.FRP	5758	2	256x512	other	フェイト/ステイナイト	playmat logo; unclear
+SHEET/SHEETFS2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	フェイト/ホロウアタラクシア	playmat logo; unclear
+SHEET/SHEETID1PLAYER/INTEGRATE.FRP	5758	2	256x512	other	とある魔術の禁書目録	playmat logo
+SHEET/SHEETID2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	とある魔術の禁書目録 インデックス	playmat logo
+SHEET/SHEETIM1PLAYER/INTEGRATE.FRP	5758	2	256x512	other	アイドルマスター	playmat logo; unclear
+SHEET/SHEETIM2PLAYER/INTEGRATE.FRP	575C	2	256x512	other	アイドルマスター ディアリースターズ	playmat logo
+SHEET/SHEETKW1PLAYER/INTEGRATE.FRP	575C	2	256x512	other	クドわふたー	playmat logo
+SHEET/SHEETKW2PLAYER/INTEGRATE.FRP	575C	2	256x512	other	クドわふたー	playmat logo
+SHEET/SHEETMF1PLAYER/INTEGRATE.FRP	575C	2	256x512	other	劇場版マクロスF	playmat logo
+SHEET/SHEETMF2PLAYER/INTEGRATE.FRP	575C	2	256x512	other	劇場版マクロスF	playmat logo
+SHEET/SHEETMK1PLAYER/INTEGRATE.FRP	575C	2	256x512	other	探偵オペラ ミルキィホームズ	playmat logo
+SHEET/SHEETMK2PLAYER/INTEGRATE.FRP	575C	2	256x512	other	探偵オペラ ミルキィホームズ	playmat logo
+SHEET/SHEETNA1PLAYER/INTEGRATE.FRP	3544	2	256x512	other	魔法少女リリカルなのはA's	playmat logo
+SHEET/SHEETNA2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	魔法少女リリカルなのはA's / StrikerS	playmat logo
+SHEET/SHEETRG1PLAYER/INTEGRATE.FRP	5758	2	256x512	other	とある科学の超電磁砲	playmat logo
+SHEET/SHEETRG2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	とある科学の超電磁砲 レールガン	playmat logo
+SHEET/SHEETSY1PLAYER/INTEGRATE.FRP	3544	2	256x512	other	涼宮ハルヒの憂鬱	playmat logo
+SHEET/SHEETSY2PLAYER/INTEGRATE.FRP	5758	2	256x512	other	涼宮ハルヒの憂鬱	playmat logo
+SLEEVE/SLEEVEBN3_M/SLEEVEBN3_M.GIM	0	1	128x128	other	ワンダーモモ	card sleeve art
+SLEEVE/SLEEVEFS1_M/SLEEVEFS1_M.GIM	0	1	128x128	other	フェイト (small subtitle)	card sleeve art; unclear
+SLEEVE/SLEEVEFS2_M/SLEEVEFS2_M.GIM	0	1	128x128	other	フェイト (small subtitle)	card sleeve art; unclear
+SLEEVE/SLEEVEFS3_M/SLEEVEFS3_M.GIM	0	1	128x128	other	フェイト (small subtitle)	card sleeve art; unclear
+SLEEVE/SLEEVEID1_M/SLEEVEID1_M.GIM	0	1	128x128	other	とある魔術の禁書目録	card sleeve art
+SLEEVE/SLEEVEID2_M/SLEEVEID2_M.GIM	0	1	128x128	other	とある魔術の禁書目録	card sleeve art
+SLEEVE/SLEEVEIM1_M/SLEEVEIM1_M.GIM	0	1	128x128	other	アイドルマスター (small print)	card sleeve art; unclear
+SLEEVE/SLEEVEIM2_M/SLEEVEIM2_M.GIM	0	1	128x128	other	アイドルマスター (small print)	card sleeve art; unclear
+SLEEVE/SLEEVEIM3_M/SLEEVEIM3_M.GIM	0	1	128x128	other	アイドルマスター (small print)	card sleeve art; unclear
+SLEEVE/SLEEVEKW1_M/SLEEVEKW1_M.GIM	0	1	128x128	other	クドわふたー	card sleeve art
+SLEEVE/SLEEVEKW2_M/SLEEVEKW2_M.GIM	0	1	128x128	other	クドわふたー	card sleeve art
+SLEEVE/SLEEVEMF1_M/SLEEVEMF1_M.GIM	0	1	128x128	other	劇場版マクロスF	card sleeve art
+SLEEVE/SLEEVEMF2_M/SLEEVEMF2_M.GIM	0	1	128x128	other	劇場版マクロスF	card sleeve art
+SLEEVE/SLEEVEMF3_M/SLEEVEMF3_M.GIM	0	1	128x128	other	劇場版マクロスF	card sleeve art
+SLEEVE/SLEEVEMK1_M/SLEEVEMK1_M.GIM	0	1	128x128	other	ミルキィホームズ	card sleeve art
+SLEEVE/SLEEVEMK2_M/SLEEVEMK2_M.GIM	0	1	128x128	other	ミルキィホームズ	card sleeve art
+SLEEVE/SLEEVEMK3_M/SLEEVEMK3_M.GIM	0	1	128x128	other	ミルキィホームズ	card sleeve art
+SLEEVE/SLEEVENA1_M/SLEEVENA1_M.GIM	0	1	128x128	other	魔法少女リリカルなのは (small print)	card sleeve art; unclear
+SLEEVE/SLEEVENA2_M/SLEEVENA2_M.GIM	0	1	128x128	other	魔法少女リリカルなのは (small print)	card sleeve art; unclear
+SLEEVE/SLEEVENA3_M/SLEEVENA3_M.GIM	0	1	128x128	other	魔法少女リリカルなのは (small print)	card sleeve art; unclear
+SLEEVE/SLEEVERG1_M/SLEEVERG1_M.GIM	0	1	128x128	other	とある科学の超電磁砲	card sleeve art
+SLEEVE/SLEEVERG2_M/SLEEVERG2_M.GIM	0	1	128x128	other	とある科学の超電磁砲	card sleeve art
+SLEEVE/SLEEVESY1_M/SLEEVESY1_M.GIM	0	1	128x128	other	涼宮ハルヒの憂鬱	card sleeve art
+SLEEVE/SLEEVESY2_M/SLEEVESY2_M.GIM	0	1	128x128	other	涼宮ハルヒの憂鬱	card sleeve art
+SLEEVE/SLEEVESY3_M/SLEEVESY3_M.GIM	0	1	128x128	other	涼宮ハルヒの憂鬱	card sleeve art
+STORY/EVENTBG/EVENTBG09/EVENTBG.GMO	A48	1	512x512	other	委員 (armband)	CG art; unclear
+STORY/EVENTBG/EVENTBG22/EVENTBG.GMO	A48	1	512x512	other	プレミア確実！... / 売り切れ確実！... / 入荷... / 再入荷しました！ミラクル☆エリカフィギュア / お一人様2点まで / ヒーローズ / セール開催中	CG shop signs, about 80 chars; unclear
+STORY/EVENTBG/EVENTBG42/EVENTBG.GMO	668C	1	512x512	other	お茶	CG snack packaging; other labels unclear
+STORY/SCHOOLMAP/INTEGRATE.FRP	2C5D4	2	256x512	menu-label	自室 / 購買部 / 聖櫃の間 / グラウンド / 中庭 / 体育館 / プール / 教室棟 / 図書館 / 研究棟 / 音楽堂 / 美術室 / 食堂	map place names, large
+STORY/SCHOOLMAP/INTEGRATE.FRP	1153B4	1	128x256	menu-label	自室 / 購買部 / 聖櫃の間 / グラウンド / 中庭 / 体育館 / プール / 教室棟 / 図書館 / 研究棟 / 音楽堂 / 美術室 / 食堂	map place names, small
+STORY/SPOTBG/SPOTBG03/INTEGRATE.FRP	4ACC	1	512x512	other	(wall posters)	background; unclear
+STORY/SPOTBG/SPOTBG10/INTEGRATE.FRP	199C	1	512x512	other	(posters and notices)	background; unclear
+STORY/SPOTBG/SPOTBG14/INTEGRATE.FRP	1928	1	512x512	banner	卒業証書授与式	background
+STORY/SPOTBG/SPOTBG17/INTEGRATE.FRP	2830	1	512x512	banner	勝利 ...	sports-day banners in background; rest unclear
+STORY/SPOTBG/SPOTBG18/INTEGRATE.FRP	2830	1	512x512	other	(signs and hanging banners)	background; unclear
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	141540	2	32x256	menu-label	貰えるCVP	rotated
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	143A40	2	32x256	menu-label	小計	rotated
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	222FBC	1	64x16	menu-label	聖櫃の間	
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	223F64	1	128x16	menu-label	カードを拝領する	
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	224CBC	1	128x16	menu-label	カードを寄進する	
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	225A14	1	64x16	menu-label	カード選択	
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	23FEAC	1	64x64	effect	聖	single glyph of 聖櫃の間
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	2413FC	1	64x64	effect	櫃	single glyph of 聖櫃の間
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	24294C	1	64x64	effect	の	single glyph of 聖櫃の間
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	243E9C	1	64x64	effect	間	single glyph of 聖櫃の間
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	2A4E68	1	32x256	menu-label	所持CVP	rotated key-matched
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	2E0680	1	256x256	title	魔法少女リリカルなのはA's / 魔法少女リリカルなのはStrikerS	series logos
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	2F0BD0	1	256x256	title	涼宮ハルヒの憂鬱	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	301120	1	256x256	title	とある魔術の禁書目録 / とある科学の超電磁砲	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	311670	1	256x256	title	エンジェルビーツ / クドわふたー	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	321BC0	1	256x256	title	フェイト/ステイナイト / フェイト/ホロウアタラクシア	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	332110	1	256x256	title	アイドルマスター / ディアリースターズ	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	342660	1	256x256	title	探偵オペラ ミルキィホームズ	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	352BB0	1	256x256	title	劇場版マクロスF 虚空歌姫～イツワリノウタヒメ～ / 恋離飛翼～サヨナラノツバサ～	series logo
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	363600	1	256x256	menu-label	カードを拝領する / カードを寄進する / 聖櫃の間を出る	
+STORY/SPOTCOFFINROOM/INTEGRATE.FRP	375D74	1	128x128	title	聖櫃の間	
+STORY/SPOTMYROOM/INTEGRATE.FRP	D724C	1	64x128	menu-label	スリーブ / プレイマット / スキン / ボイスセット	
+STORY/SPOTMYROOM/INTEGRATE.FRP	DD74C	1	16x256	menu-label	アイテム名	key-matched
+STORY/SPOTMYROOM/INTEGRATE.FRP	E2040	1	256x256	menu-label	デッキ編集 / ファイト設定 / 消費アイテム / パートナー確認 / プロフィール / カレンダー / チュートリアル / ギャラリー / 自分のプロフィール / プロフィールリスト / 部屋を出る / セーブ / ロード / タイトルに戻る / アドホックメニュー / フリーファイト / カードコレクション	
+STORY/SPOTMYROOM/INTEGRATE.FRP	FDC14	1	128x128	title	学生寮 / 自室	
+STORY/SPOTSHOP/INTEGRATE.FRP	1FEBB4	1	64x128	menu-label	消費アイテム / スリーブ / プレイマット / デッキホルダー	
+STORY/SPOTSHOP/INTEGRATE.FRP	2050A4	1	16x256	menu-label	カードパック名 / 単価 / 購入数	rotated column headers
+STORY/SPOTSHOP/INTEGRATE.FRP	20AEC0	2	256x256	menu-label	パックを購入 / アイテムを購入 / 掲示板を見る / 購買部を出る	
+STORY/SPOTSHOP/INTEGRATE.FRP	22E330	1	128x128	title	購買部	
+STORY/SPOTSHOP/INTEGRATE.FRP	234A34	1	256x256	menu-label	魔法少女リリカルなのは / 涼宮ハルヒの憂鬱 / とある魔術の禁書目録/とある科学の超電磁砲 / Angel Beats! / クドわふたー / 探偵オペラ ミルキィホームズ / 劇場版マクロスF / バンダイナムコ / 枚数重視 / 内容重視 (+ English titles)	
+STORY/SPOTSHOP/INTEGRATE.FRP	246350	1	64x256	menu-label	入札条件 / 交換条件① / 交換条件②	
+STORY/SPOTSHOP/INTEGRATE.FRP	252590	1	64x128	menu-label	持っている数	
+STORY/SPOTSHOP2/INTEGRATE.FRP	9DC40	1	128x256	menu-label	出品時期 月 週 / 週経過 / 出品カード / 入札条件	
+STORY/SPOTSHOP2/INTEGRATE.FRP	A6140	1	64x256	menu-label	出品カード / 出品できます	
+STORY/SPOTSHOP2/INTEGRATE.FRP	AA640	1	64x256	menu-label	入札状況 / 入札0枚	
+STORY/SPOTSHOP2/INTEGRATE.FRP	AEB40	1	128x256	menu-label	入札状況	
+STORY/SPOTSHOP2/INTEGRATE.FRP	B7040	1	32x128	menu-label	有 月 週 / 入札 枚	first glyph unclear
+STORY/SPOTSHOP2/INTEGRATE.FRP	B8540	1	32x128	menu-label	入札0枚	
+STORY/SPOTSHOP2/INTEGRATE.FRP	1C7C5C	1	64x256	menu-label	所持金 ¥ / 小計 ¥	
+STORY/STORYCHARA/STORYCHARA02_FAR_NOMAL/INTEGRATE.FRP	958	1	256x512	other	委員 (armband)	character sprite; unclear
+STORY/STORYCHARA/STORYCHARA02_FAR_POSE/INTEGRATE.FRP	958	1	256x512	other	(armband)	character sprite; unclear
+STORY/STORYCHARA/STORYCHARA02_NEAR_NOMAL/INTEGRATE.FRP	958	1	256x512	other	委員 (armband)	character sprite
+STORY/STORYCHARA/STORYCHARA02_NEAR_POSE/INTEGRATE.FRP	960	1	256x512	other	(armband)	character sprite, rotated; unclear
+STORY/STORYCHARA/STORYCHARA08_FAR_SWIM/INTEGRATE.FRP	950	1	256x512	name-plate	河遠	name tag on swimsuit, part of character sprite
+STORY/STORYCHARA/STORYCHARA08_NEAR_SWIM/INTEGRATE.FRP	958	1	256x512	name-plate	河遠	same name tag, close-up sprite
+SYSTEM/FONTDATA/FONTPICT.GIM	0	1	256x64	menu-label	自 永 起 / 白 赤 緑 青 黒 赤 緑 青	inline text icons (ability type and colour), also button glyphs
+TITLE/INTEGRATE.FRP	23C60	2	64x256	menu-label	はじめから / つづきから / ファイトを再開 / データインストール	title menu, stored rotated
+TITLE/INTEGRATE.FRP	39864	1	256x512	title	ヴァイスシュヴァルツ / ブーストヴァイス / ポータブル	title logo parts (Weiss side)
+TITLES/INTEGRATE.FRP	23C68	2	64x256	menu-label	はじめから / つづきから / ファイトを再開 / データインストール	title menu dark variant, rotated
+TITLES/INTEGRATE.FRP	39874	1	256x512	title	ヴァイスシュヴァルツ / ブーストシュヴァルツ / ポータブル	title logo parts (Schwarz side)
+TUTORIAL/TUTORIAL1/INTEGRATE.FRP	18A8	1	256x256	card	(card faces: names and ability text)	unclear
+TUTORIAL/TUTORIAL1/INTEGRATE.FRP	11DEC	1	256x256	card	(card faces: names and ability text)	unclear
+TUTORIAL/TUTORIAL1/INTEGRATE.FRP	25230	21	256x512	menu-label	ポーズ / ゲームに戻る / チュートリアルをやめる / コンフィグ / ゲームスピード / 早い 普通 遅い / クライマックス演出 / ボイス / 対戦情報 / 対 / ゲーム情報 / ターン / おねがい情報 / フェイズ	pause and config atlas, about 100 chars
+TUTORIAL/TUTORIAL1/INTEGRATE.FRP	49310	21	256x256	banner	チュートリアル開始！	ル stored on a separate line in atlas; plus blurred copy
+TUTORIAL/TUTORIAL1/INTEGRATE.FRP	5985C	21	256x256	banner	チュートリアル終了！	ル stored on a separate line in atlas; plus blurred copy
+TUTORIAL/TUTORIAL601/INTEGRATE.FRP	BC4	1	512x512	tutorial-page	スタンドフェイズ ... (play field zone labels)	numbered field diagram, about 80 chars; small text partly unclear
+TUTORIAL/TUTORIAL601/INTEGRATE.FRP	4110C	1	512x512	tutorial-page	ターンの流れ ... (Ⅰ.スタンドフェイズ to Ⅶ.エンドフェイズ)	about 65 chars
+TUTORIAL/TUTORIAL601/INTEGRATE.FRP	81654	1	512x512	tutorial-page	Ⅵ.アタックフェイズ ... (6 steps)	about 70 chars
+TUTORIAL/TUTORIAL602/INTEGRATE.FRP	958	1	512x512	tutorial-page	メインフェイズ ... (field screenshot: レベル クロック 山札 ストック 手札)	dimmed game screenshot
+TUTORIAL/TUTORIAL602/INTEGRATE.FRP	40EA0	1	512x512	tutorial-page	キャラが移動 / マーカーも同じ枠に移動	plus field zone labels
+TUTORIAL/TUTORIAL602/INTEGRATE.FRP	813E8	1	512x512	tutorial-page	思い出置場 / 控え室 / 控え室へ移動 / 手札	plus field zone labels, about 90 chars
+TUTORIAL/TUTORIAL603/INTEGRATE.FRP	6D8	1	512x512	tutorial-page	リフレッシュが発生しました ... (リフレッシュ!!)	game screenshot with message, about 50 chars
+TUTORIAL/TUTORIAL603/INTEGRATE.FRP	40C20	1	512x512	tutorial-page	上から1枚がクロック置場へ / シャッフル	plus field zone labels
+TUTORIAL/TUTORIAL604/INTEGRATE.FRP	E58	3	512x512	tutorial-page	永続能力 ... (永/起/自 ability type explanations)	about 90 chars
+TUTORIAL/TUTORIAL604/INTEGRATE.FRP	413A0	1	256x256	tutorial-page	パワー+500! / パワー+1000!! / 両方の効果を受ける / 【応援】	
+TUTORIAL/TUTORIAL604/INTEGRATE.FRP	518E8	1	512x512	tutorial-page	効果を発揮! / クロック置場の1番上にある時 / 【アラーム】	plus field zone labels
+TUTORIAL/TUTORIAL604/INTEGRATE.FRP	91E30	2	512x512	tutorial-page	条件を満たしていた場合 / 効果を発揮!! / 思い出置場を参照 / 【記憶】	
+TUTORIAL/TUTORIAL604/INTEGRATE.FRP	D2378	2	512x512	tutorial-page	レベル置場を参照 / 【経験】 / 条件を満たしていた場合 / 効果を発揮!!	
+TUTORIAL/TUTORIAL605/INTEGRATE.FRP	40EA0	1	512x512	tutorial-page	指定されたカードがあれば ... (【集中】)	about 60 chars
+TUTORIAL/TUTORIAL605/INTEGRATE.FRP	813E8	1	512x512	tutorial-page	カウンターステップ ... (【助太刀】 フロントアタック)	about 80 chars incl field labels
+TUTORIAL/TUTORIAL606/INTEGRATE.FRP	41620	1	512x512	tutorial-page	舞台から控え室へ / 【アンコール】 / レスト状態で舞台に戻る / 能力をプレイ!	
+TUTORIAL/TUTORIAL606/INTEGRATE.FRP	81B68	1	512x512	tutorial-page	能力をプレイ! / 【絆】 ... 控え室から手札へ!	about 60 chars
+TUTORIAL/TUTORIAL606/INTEGRATE.FRP	C20B0	1	512x512	tutorial-page	能力をプレイ! / 【チェンジ】 / コストとして控え室に置く / 控え室から同じ位置へ!	
+TUTORIAL/TUTORIAL607/INTEGRATE.FRP	458	1	512x512	tutorial-page	パワー1000 / パワー0!! / 効果によってパワーがマイナス! / 控え室に送られる	
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	15D8	1	256x256	tutorial-page	なし	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	11B20	1	256x256	tutorial-page	ソウル1	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	22068	1	256x256	tutorial-page	リターン	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	325B0	1	256x256	tutorial-page	プール	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	42AF8	1	256x256	tutorial-page	カムバック	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	53040	1	256x256	tutorial-page	ドロー	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	63588	1	256x256	tutorial-page	ショット	trigger icon callout
+TUTORIAL/TUTORIAL608/INTEGRATE.FRP	73AD0	1	256x256	tutorial-page	トレジャー	trigger icon callout
+TUTORIAL/TUTORIAL609/INTEGRATE.FRP	458	1	512x512	tutorial-page	アタック宣言をするカードを選んでください ... (ボーカリスト千早 音楽 ダイレクトアタック 終了 決定)	game screenshot, about 90 chars
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	1D58	1	512x512	tutorial-page	同じ名前のカード4枚まで! / 50枚ちょうど / クライマックス8枚まで!	deck rules
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	422A0	1	256x256	card	妹達 ... (ability and flavour text)	about 90 chars; small text unclear
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	527E8	1	512x512	card	(card faces, エンドレスエイト set)	unclear
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	92D30	1	512x512	card	(card collage; 祝 ミルキィホームズ結成! visible)	unclear
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	D3278	1	512x512	title	(series logos on thumbnails, Weiss side / Schwarz side)	unclear; small series logos
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	1137C0	1	512x512	title	魔法少女リリカルなのは / とある魔術の禁書目録 / とある科学の超電磁砲 / 涼宮ハルヒの憂鬱 / アイドルマスター ...	series logos atlas (Angel Beats, クドわふたー, ミルキィホームズ, マクロスF etc)
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	153D08	1	256x256	card	カードゲーム大好き！しよ子	
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	164250	1	256x256	card	応援しよ子 ... (ability text)	small text unclear
+TUTORIAL/TUTORIAL610/INTEGRATE.FRP	174798	1	256x512	card	(rotated card faces)	unclear
+TUTORIAL/TUTORIAL611/INTEGRATE.FRP	BD8	1	512x512	tutorial-page	50枚＝ / クライマックス8枚 / その他のカード42枚	
+TUTORIAL/TUTORIAL611/INTEGRATE.FRP	41120	1	512x512	tutorial-page	レベル0 16〜19枚 / レベル1 11〜13枚 / レベル2,3 10〜12枚	
+TUTORIAL/TUTORIAL611/INTEGRATE.FRP	81668	1	512x512	tutorial-page	レベル置場 / クロック置場 / 手札	plus field labels 控え室 ストック
+TUTORIAL/TUTORIAL611/INTEGRATE.FRP	C1BB0	1	512x512	tutorial-page	SOS団のキャラ全てにレベル+1、パワー+500 ...	about 50 chars incl field labels
+TUTORIAL/TUTORIAL612/INTEGRATE.FRP	958	1	512x512	tutorial-page	(upside-down field labels: 前列 クライマックス レベル 思い出)	field screenshot
+TUTORIAL/TUTORIAL612/INTEGRATE.FRP	40EA0	1	512x512	tutorial-page	山札にクライマックスは多くても1枚だけ!	field labels upside down
+TUTORIAL/TUTORIAL612/INTEGRATE.FRP	813E8	1	512x512	tutorial-page	クライマックスを含んだ状態でシャッフル	plus field labels
+TUTORIAL/TUTORIAL613/INTEGRATE.FRP	6D8	1	512x512	tutorial-page	トリガーステップ / アタック！ / ストック置場へ / トリガーチェック!	plus field labels
+TUTORIAL/TUTORIAL613/INTEGRATE.FRP	40C20	1	512x512	card	(card faces: 救出されるランカ, トラブルガール ハルヒ ...)	unclear
+TUTORIAL/TUTORIAL614/INTEGRATE.FRP	6D8	1	512x512	tutorial-page	ダメージステップ ... (5枚目でキャンセル! ソウル6!)	about 80 chars
+TUTORIAL/TUTORIAL614/INTEGRATE.FRP	40C20	1	512x512	tutorial-page	自分のターン / 相手のターン / レベルアップ! / アタック! / レベル1をプレイ! / レベル0	
+TUTORIAL/TUTORIAL615/INTEGRATE.FRP	458	1	256x256	tutorial-page	コンフィグ ... (ファイトスピード クライマックス設定 ダメージ時ボタン入力 ファイトボイス設定 データインストール)	numbered config screen, about 90 chars
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	15D8	1	256x512	tutorial-page	クロックフェイズ ... (field labels)	game screenshot, rotated
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	21B20	1	256x512	tutorial-page	涼花のおねがい ... (えーとね、トクベツなおねがいなんだけど…)	request dialogue screenshot, rotated, about 110 chars
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	42068	1	256x512	tutorial-page	ガルデモの大ファン ユイ ... (永 あなたのターン中、このカードのパワーを+1000。)	screenshot, rotated, about 80 chars
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	625B0	1	256x512	tutorial-page	おねがい!! このクロックフェイズでカードを置く	screenshot, rotated
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	82AF8	1	256x512	tutorial-page	メーターが通過したらごほうび獲得! / メーター / ごほうびアイコン ...	plus このクロックフェイズでカードを置く, rotated, about 60 chars
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	A3040	1	256x512	tutorial-page	おねがい!! 失敗… このメインフェイズ中に何かキャラを置く	screenshot, rotated
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	C3588	1	256x256	menu-label	アイテム / お金 / CVP / 信頼度プラス / スペシャルアイテム / スペシャルお金 / スペシャルCVP / 謎ボックス	reward icon legend
+TUTORIAL/TUTORIAL7/INTEGRATE.FRP	D3AD0	1	256x512	tutorial-page	おねがい!! 成功! クライマックスカードを置かない / フィーバーゾーン	screenshot, rotated
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	C32F0	1	64x128	other	戦目	match counter label, rotated
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	C5844	55	512x16	other	1いうえおかさくけこ...ほ	placeholder text texture, about 30 chars
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	CDF04	29	512x64	other	1いうえおかさくけこさしすせそたちつてとなにぬねのはひふへほ (lines 1-4)	looks like placeholder text texture, about 120 chars
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	11D33C	1	64x256	menu-label	スーパーチャレンジモード / チャレンジモード	rotated
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	2	512x512	title	魔法少女リリカルなのは ... (series logos)	series logo atlas, about 150 chars
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	86564	1	256x256	title	ヴァイスシュヴァルツ / ポータブル / 2ターン目	title logo
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	96AB0	1	32x256	other	Produced by 株式会社バンダイナムコゲームス	copyright credit, rotated
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	99480	1	64x256	menu-label	スーパーチャレンジモード / チャレンジモード / デッキ編集 / 個別対戦	mode menu, rotated
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	9D980	1	64x256	menu-label	???? / チャレンジモード / デッキ編集 / 個別対戦	mode menu (locked variant), rotated
+_disc/MENU/LIMITEDSEPARATE/INTEGRATE.FRP	C642C	1	32x128	other	勝	win counter label, rotated
+_disc/MENU/LIMITEDSEPARATE/INTEGRATE.FRP	110760	1	64x128	menu-label	個別対戦	rotated
