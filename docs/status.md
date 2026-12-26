@@ -16,9 +16,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   build, and the first turns of a battle in each of the 12 skins.
   `tools/writes.py check` holds the image to the sources: every translated slot and redrawn picture, edited files and
   archive whole, the ISO layout byte for byte, the EBOOT's disjoint writes in permitted places, and no Japanese in the
-  built text or program without a reason (`tools/leftover.py`, `docs/jp_kept.tsv`). The phase 7 review's four Important
-  findings are fixed this way.
-- **Left from the phase 7 review (minor, not fixed):** `bin:deckselect:300:46` "Temp: " is stored 2 px wider than its
+  built text or program without a reason (`tools/leftover.py`, `docs/jp_kept.tsv`). The EBOOT's length comes from
+  signing the expected ELF, and a file with pictures keeps the original's length and every byte around them; the build
+  refuses a redraw or movie of another length. Both phase 7 reviews' Important findings are fixed.
+- **Left from the phase 7 reviews (minor, not fixed):** `bin:deckselect:300:46` "Temp: " is stored 2 px wider than its
   39 px budget (the combination fits the 159 px box); the honorific lint is not configured (D1); no test covers branches
   into the overwritten ability code (`0x1BE18`, bypassed by the new jump at `0x1BDE8`).
 - **Next (phase 8):** record new proof thumbnails for the scenes from the English build (`warp.py regen --update`; the

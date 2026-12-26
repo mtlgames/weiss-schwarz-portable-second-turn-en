@@ -471,6 +471,8 @@ def edits(d, names=None, problems=None):
                 raise ValueError(bad[0])
             if bad:
                 problems += bad
+            if len(new) != len(old):
+                raise ValueError(f"{source} {offset}: the redrawn GIM has {len(new)} bytes, the original {len(old)}")
             for path, at in [(source, offset)] + copies.get((source, offset), []):
                 path, at = path_of(path), int(at, 16)
                 data = out.setdefault(path, bytearray(d.read(path)))

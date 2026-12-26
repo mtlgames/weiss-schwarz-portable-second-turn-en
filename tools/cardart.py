@@ -678,7 +678,11 @@ def edits(d):
     """{path under FILES/: new file} for every card picture and climax demo."""
     work = list(jobs(d))
     with ProcessPoolExecutor(JOBS) as pool:
-        return {path: data for out in pool.map(cached, *zip(*work), chunksize=8) for path, data in out}
+        out = {path: data for done in pool.map(cached, *zip(*work), chunksize=8) for path, data in done}
+    for path, data in out.items():
+        if len(data) != len(d.read(path)):
+            raise ValueError(f"{path}: redrawn it has {len(data)} bytes, the original {len(d.read(path))}")
+    return out
 
 
 # Pictures of cards the card database does not have. Nothing but their own folder's file list names them, so no mode can

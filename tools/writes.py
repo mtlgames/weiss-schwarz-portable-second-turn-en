@@ -6,6 +6,7 @@ What the image must hold is made here again from the original disc and the sourc
 tables), then compared with what is in the image, unpacked:
 - every translated slot (BIN string, Lua constant, EBOOT reference, ability, title) and every redrawn picture, its
   copies included; successful writes are counted per table. A picture that is still the original fails;
+- every file that holds a picture against the original disc: same length, nothing changed outside its pictures;
 - every edited file whole, so nothing else in it changed; the FINAL archive as a rebuild of the original one;
 - the image: each directory record (both byte orders) and the volume size have the planned values, moved files lie end
   to end behind the old image with zero padding, and every other byte, the sectors they left included, is the original's;
@@ -195,17 +196,32 @@ def program_slots(built, want, count):
             count("eboot_abilities", f"EBOOT ability {n} ({e['id']})", got == raw)
 
 
+def outside(path, old, new, spans):
+    """Problems of a file that holds pictures: it keeps the original's length, and every byte outside the [start, end)
+    of its original pictures. Held to the original disc, not to the redraw the build also used."""
+    if new is None or len(new) != len(old):
+        return [f"{path}: {'unreadable' if new is None else f'{len(new)} bytes'}, the original has {len(old)}"]
+    rest = bytearray(new)
+    for start, end in spans:
+        rest[start:end] = old[start:end]
+    return [] if rest == old else [f"{path}: bytes changed outside its pictures"]
+
+
 def pictures(d, built, want, count):
     """Every picture of gfx/*.tsv and its copies, the cards, the demos, the menu PNGs and the movies."""
     copies = collections.defaultdict(list)
     for r in gfx.table(gfx.GFX / "copies.tsv"):
         copies[r["source"], r["offset"]].append((r["copy"], r["copy_offset"]))
-    cache = {}
+    cache, spans = {}, collections.defaultdict(list)
 
-    def check(table, path, at, size):
+    def read(path):
         if path not in cache:
             cache[path] = d.read(path), want.files.get(path), built.read(path)
-        old, new, got = cache[path]
+        return cache[path]
+
+    def check(table, path, at, size):
+        spans[path].append((at, at + size))
+        old, new, got = read(path)
         what = f"{path} {at:X}"
         if new is None or new[at:at + size] == old[at:at + size]:
             count(table, what, False, "the sources do not redraw it")
@@ -225,8 +241,16 @@ def pictures(d, built, want, count):
             check("cards", path, 0, len(d.read(path)))
     notes = [r["pattern"] for r in gfx.table(gfx.GFX / "scope.tsv") if r["verdict"] == "developer note"]
     for name, path, offset, _ in cardart.demos(d):
-        if name in cards and not any(re.search(p, f"{path} {offset:X} ") for p in notes):
-            check("climax demos", path, offset, len(gimw.cut(d.read(path), offset)))
+        if name not in cards:
+            continue
+        size = len(gimw.cut(d.read(path), offset))
+        if any(re.search(p, f"{path} {offset:X} ") for p in notes):
+            spans[path].append((offset, offset + size))
+        else:
+            check("climax demos", path, offset, size)
+    for path, places in spans.items():
+        old, _, got = read(path)
+        count.problems += outside(path, old, got, places)
     for path, data in want.pngs.items():
         got = built.file(path) if path in built.files else None
         count("menu pictures", path, data != d.file(path) and got == data,
@@ -273,6 +297,9 @@ def files(d, built, want):
     (at, size), (to, new) = d.files[VOICE], built.files[VOICE]
     if size != new:
         return problems + [f"{VOICE}: length changed"]
+    lengths = {at + off: n for _, off, n, _ in brp.index(d.file(pmf.VOICE[1]))}
+    problems += [f"movie at {start:#x}: {len(data)} bytes, the original has {lengths.get(start)}"
+                 for start, data in want.movies if len(data) != lengths.get(start)]
     pos = 0
     for start, data in sorted(want.movies) + [(at + size, b"")]:
         if not same(d, pos + at, built, to + pos, start - at - pos):
@@ -458,6 +485,15 @@ def image(orig, out, replaced, spans=()):
     return problems
 
 
+def planned(d, built, want):
+    """{path in the image: length} of the files the build replaces."""
+    out = {path: len(data) for path, data in want.loose.items()}
+    out[disc.EBOOT] = len(ebootw.sign(want.elf))   # its bytes are held to what they decrypt to, its length to this
+    if want.final:
+        out[BRH], out[BRP] = d.files[BRH][1], built.files[BRP][1]      # files() holds the archive to its length
+    return out
+
+
 def check(out=OUT):
     """(problems, lines of counts)"""
     d, built = disc.Disc(), disc.Disc(out)
@@ -468,10 +504,7 @@ def check(out=OUT):
         problems = count.problems + files(d, built, want) + program(built, want)
         left, kept = leftover.check(d, built, want.docs, want.writer)
         problems += left
-        replaced = {p: len(data) for p, data in want.loose.items()}
-        replaced[disc.EBOOT] = built.files[disc.EBOOT][1]       # signing is checked by what it decrypts to
-        if want.final:
-            replaced[BRH], replaced[BRP] = d.files[BRH][1], built.files[BRP][1]
+        replaced = planned(d, built, want)
         spans = [(at, at + len(data)) for at, data in want.movies]
     finally:
         d.close()

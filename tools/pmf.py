@@ -288,7 +288,11 @@ def patches(d):
     """[(offset in the image, new bytes)]: the movies change in place."""
     todo = list(movies(d))
     with ThreadPoolExecutor(4) as pool:
-        return [(at, data) for (at, *_), data in zip(todo, pool.map(lambda m: convert(*m[1:]), todo))]
+        done = list(pool.map(lambda m: convert(*m[1:]), todo))
+    for (at, old, _), data in zip(todo, done):
+        if len(data) != len(old):
+            raise ValueError(f"movie at {at:#x}: {len(data)} bytes, the original has {len(old)}")
+    return [(at, data) for (at, *_), data in zip(todo, done)]
 
 
 def main(args):

@@ -5,11 +5,16 @@ import sys
 import tempfile
 import types
 import unittest
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import cardart  # noqa: E402
 import disc  # noqa: E402
+import ebootw  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 import iso9660  # noqa: E402
 import leftover  # noqa: E402
@@ -81,6 +86,12 @@ class Image(unittest.TestCase):
         self.write(self.records["A.BIN"][0] * S + 5000, b"x")
         self.assertTrue(self.problems())
 
+    def test_a_longer_record_with_bytes_in_the_padding(self):
+        lba, size, pos = self.records["B.BIN"]
+        self.write(pos + 10, iso9660.both(size + 8))
+        self.write(lba * S + size, b"x" * 8)
+        self.assertTrue(self.problems())
+
     def test_padding_of_a_file_in_place(self):
         self.write(20 * S + 60, b"x")
         self.assertTrue(self.problems())
@@ -115,6 +126,12 @@ class Eboot(unittest.TestCase):
 
     def test_the_writer_passes(self):
         self.assertEqual(self.audit(), [])
+
+    def test_the_eboot_length_is_not_taken_from_the_image(self):
+        longer = len(ebootw.sign(self.built)) + 8
+        built = types.SimpleNamespace(files={disc.EBOOT: (0, longer)})
+        want = types.SimpleNamespace(loose={}, elf=self.built, final={})
+        self.assertEqual(writes.planned(self.disc, built, want)[disc.EBOOT], longer - 8)
 
     def test_overlapping_writes_are_refused(self):
         off, old, new, _ = next(x for x in self.writer.log if x[3] == "pool")
@@ -151,6 +168,34 @@ class Eboot(unittest.TestCase):
         self.assertEqual(count.done["bin_battlefield"], 0)
         self.assertEqual(count.done["lua"], 0)
         self.assertEqual(count.done["eboot_cards"], 0)
+
+
+class Pictures(unittest.TestCase):
+    def test_a_file_keeps_its_length_and_everything_around_its_pictures(self):
+        old = bytes(range(64))
+        drawn = old[:16] + bytes(16) + old[32:]
+        self.assertEqual(writes.outside("a", old, drawn, [(16, 32)]), [])
+        for bad in (drawn + bytes(8), drawn[:32] + bytes(8) + drawn[32:], drawn[:40] + b"x" + drawn[41:], None):
+            with self.subTest(bad=bad):
+                self.assertTrue(writes.outside("a", old, bad, [(16, 32)]))
+
+    @unittest.skipUnless(disc.ISO.is_file(), "no ROM")
+    def test_an_oversized_redraw_is_not_inserted(self):
+        d = disc.Disc()
+        self.addCleanup(d.close)
+        threads = [mock.patch.object(m, "ProcessPoolExecutor", ThreadPoolExecutor) for m in (gfx, cardart)]
+        for patch in threads:                       # a mock does not reach into another process
+            patch.start()
+            self.addCleanup(patch.stop)
+        with mock.patch.object(gfx, "encoded", lambda job: (job[0] + bytes(8), [])):
+            with self.assertRaisesRegex(ValueError, "bytes"):
+                gfx.edits(d, [gfx.groups()[0]])
+        path = cardart.path_of(next(iter(cardart.load(d))), "L")
+        longer = [(path, d.read(path) + bytes(8))]
+        with mock.patch.object(cardart, "jobs", lambda d: [("card", None)]):
+            with mock.patch.object(cardart, "cached", lambda kind, job: longer):
+                with self.assertRaisesRegex(ValueError, "bytes"):
+                    cardart.edits(d)
 
 
 @unittest.skipUnless(disc.ISO.is_file(), "no ROM")
