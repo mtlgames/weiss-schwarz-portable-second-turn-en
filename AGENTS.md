@@ -8,12 +8,13 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Marker:   `python -X utf8 build.py --marker` -> build/wsp2_marker.iso, every string shows its tag (`work/marker.tsv`)
 - Width:    `python -X utf8 tools/textboxes.py check` (box and pixel gate; `list` = every box with its size; docs/re/text.md §Boxes)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
+- Writes:   `python -X utf8 tools/writes.py check` (the built image differs from the original only where the sources say)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/wsp2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen --jobs 4` (all scenes, `tools/debug/scenes.tsv`), `run SCENE`, `view ID|"text"`; needs `pip install lupa`; never ask the user to play to a scene (docs/re/scripts.md)
 - Extract:  `python -X utf8 tools/extract.py` -> `script/*.json` (keeps English; ids and `dup` in its docstring, docs/re/text.md)
 - Reach:    `python -X utf8 tools/reach.py check` (every message the limited modes can show has English; `list`)
 - Review:   `python -X utf8 tools/review.py run` (codex reads every text and picture without a current review; `list`, `rule ID "why"`, `check`; results in `script/review/`), `tools/samewords.py` (same rule, different words)
-- Graphics: `python -X utf8 tools/gfx.py view|draw|check` (`gfx/*.tsv`), `tools/cardart.py sheet OUT.png CARD...` (cards), `tools/pmf.py sheet OUT.png` (climax movies); docs/re/graphics.md
+- Graphics: `python -X utf8 tools/gfx.py view|draw|check` (`gfx/*.tsv`), `tools/cardart.py sheet OUT.png CARD...` (cards), `tools/rects.py` (strict look at the rects), `tools/pmf.py sheet OUT.png` (climax movies); docs/re/graphics.md
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9, not written yet; never publish without the user)
 - Archives: `python -X utf8 tools/brp.py x work/iso/PSP_GAME/USRDIR/FILES work/final` (after `tools/skill.py iso9660.py x rom/wsp2.iso work/iso`)
 - Formats:  `tools/unpack.py` (-> `work/unpacked/`), `luac.py`, `bintbl.py`, `bfont.py`, `gfxsheet.py`

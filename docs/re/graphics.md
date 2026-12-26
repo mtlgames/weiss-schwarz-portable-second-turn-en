@@ -43,6 +43,13 @@ transcriptions as hints, rows noted `unclear` or `key-matched` need a zoom, and 
   `cardart.py check` tries every card number and fails on any other picture without a card.
 - **Rects:** `gfx.py check` also fails when a redraw changes art outside its rects or leaves a crumb of the Japanese at the
   edge of a cleared one.
+- **Exact rects** (`tools/rects.py`, looked at 2026-12-27; a review aid, not a gate). The accepted exceptions:
+  - Changes outside the exact rects (26 places) are the English's own outline or smoothing 1-2 px past its box: attack
+    labels and "Hand/Stock/Deck" of the battle skins, the "nd" of banners, `LOGO/LOGO.GMO`, the series name on
+    `SHEET/SHEETNA2PLAYER` 5758. The boxes stay: a wider box would set the text larger.
+  - Strokes past a clear rect (26 places) are the outline of the Japanese, which the English or another rect paints over,
+    or art that touches the lettering (button shading on the result screen, the banner bar behind "View Deck" and
+    "Frontal Attack", the orange square behind 戦). No Japanese is left in any of them.
 - **Review:** `tools/review.py` shows codex every redrawn picture beside its original (docs/graphics-reviewer-brief.md) and
   keeps the result per picture in `script/review/`. The hash is of the drawn pixels, so a change in a table, a font or the
   drawing code makes a picture due again (another OpenCV or Pillow version may too).

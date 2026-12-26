@@ -1,6 +1,6 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it).
 
-Runs every test file under tests/, the text lint (`batches.py check`), the English
+Runs every test file under tests/, the text lint (`batches.py lint`), the English
 of every message the limited modes can show (`reach.py check`), the width gate (`textboxes.py check`), the review
 gate (`review.py check`: every batch reviewed, no finding open), the graphics gate (`gfx.py check`: every row of the survey
 drawn or ruled out in gfx/scope.tsv), the fit of the card pictures (`cardart.py check`) and the layout of the climax
@@ -18,7 +18,8 @@ TEXT = [ROOT / f"tools/{x}.py" for x in ("batches", "reach", "textboxes", "revie
 
 
 def run(path):
-    args = [str(path), "check"] if path in TEXT else ["-m", "pytest", "-q", str(path)]
+    command = "lint" if path.stem == "batches" else "check"
+    args = [str(path), command] if path in TEXT else ["-m", "pytest", "-q", str(path)]
     # stdin: a harness may start us with an invalid stdin handle, which Windows can't pass on (WinError 6)
     # faulthandler: a crash in a library (cv2, FreeType) leaves no Python traceback otherwise
     r = subprocess.run([sys.executable, "-X", "utf8", "-X", "faulthandler", *args], cwd=ROOT, stdin=subprocess.DEVNULL,

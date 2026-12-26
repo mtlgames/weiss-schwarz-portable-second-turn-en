@@ -2,8 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phases 0-6 done 2026-12-27; the Critical and Important findings of both phase 6
-  reviews are fixed, what is left of the Minors is in `docs/polish.md`.
+- **Phase:** 8. QA in the emulator: not started. Phases 0-7 done 2026-12-27; `docs/polish.md` is fully ticked.
 - **Done:** all text a player of this disc can reach is in English. 5166 entries were checked: 4675 have English, 4011
   different pairs, all reviewed by codex (`tools/review.py`); of the 491 without, 476 are out of scope (D10) and 15 have no
   Japanese to translate.
@@ -14,12 +13,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   by their drawn pixels, cards with all their text); after any change run `tools/review.py run`.
   `tools/check.py` = tests, text lint, reachability gate (`tools/reach.py`), width gate, review gate, graphics gates. All 43
   scenes were looked at in the English build, and the first turns of a battle in each of the 12 skins.
-- **Next (phase 7):**
-  1. Most of it exists: the build inserts everything and `tools/check.py` is green. Missing: a check that the build writes
-     only where it means to (skill `romdiff.py`, or a file-by-file comparison of the images), `batches.py lint`, and
-     every line of `docs/polish.md` (the title logo, a stricter rectangle audit, 129 width warnings).
-  2. Record new proof thumbnails for the scenes from the English build when phase 8 starts (`warp.py regen --update`; the
-     phase 2 check compares with a loose tolerance and still passes).
+  `tools/writes.py check` compares the built image with the original: only what the sources name has changed.
+- **Next (phase 8):** record new proof thumbnails for the scenes from the English build (`warp.py regen --update`; the
+  phase 2 check compares with a loose tolerance and still passes), then tour every scene and have the visual-QA verdicts
+  written by codex (`$SKILL/scripts/vqa.py` or `review_agent.py`), and set phase 8's `check` in `docs/status.json` to
+  this repo's `qa_gate.py` command.
 - **For phase 8 (not seen in the emulator yet):** a battle played to its end, with level-up, refresh, a climax demo and a
   climax movie; the data install screen; the deck editor's search panel with every tab. How to warp to a battle with any
   skin and rival: docs/re/scripts.md.

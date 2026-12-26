@@ -442,9 +442,11 @@ def main():
             if r[0] and not r[0].startswith("#")}
     bad = [f"{g}: docs/boxes.tsv says {have.get(g)} px, the layout {w}" for g, w in want.items() if have.get(g) != w]
     bad += [p for id_, group, _, en in table if en and group in BOXES for p in misfits(id_, group, en)]
-    cut = [f"warning: {id_} {group}: {pixels(en, shapes()[group].font)} px, one place shows {shapes()[group].width}: {en}"
+    def drawn(group, en):           # as the game draws it: names of cardlint.CONDENSED are in the narrow letters
+        return pixels(cardlint.fitted(en), shapes()[group].font)
+    cut = [f"warning: {id_} {group}: {drawn(group, en)} px, one place shows {shapes()[group].width}: {en}"
            for id_, group, _, en in table if en and group in BOXES and BOXES[group].cut
-           and pixels(en, shapes()[group].font) > shapes()[group].width]
+           and drawn(group, en) > shapes()[group].width]
     print("\n".join(cut + bad + [f"pixels: {len(bad)} problems, {len(cut)} warnings"]))
     return 1 if bad or code else 0
 
