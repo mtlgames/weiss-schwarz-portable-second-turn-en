@@ -1,0 +1,14 @@
+source	offset	turn	clear	how	box	text	style
+@type	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=700 size=12 fill=#fff
+@colour	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=800 size=13
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	1,1,14,14;17,1,14,14;33,1,14,14;1,33,14,14	fill	1,1,14,14	AUTO	@type x=0.6
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	17,33,14,14;33,33,14,14;49,33,14,14;65,33,14,14	fill	17,1,14,14	CONT	@type x=0.6
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	81,33,14,14;97,33,14,14;113,33,14,14	fill	33,1,14,14	ACT	@type x=0.75
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	1,33,14,14	W	@colour fill=#fff
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	17,33,14,14	R	@colour fill=#fc0000
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	33,33,14,14	G	@colour fill=#00fc00
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	49,33,14,14	B	@colour fill=#0000fc
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	65,33,14,14	K	@colour fill=#000
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	81,33,14,14	R	@colour fill=#fc0000
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	97,33,14,14	G	@colour fill=#00a848
+SYSTEM/FONTDATA/FONTPICT.GIM	0	0	-	-	113,33,14,14	B	@colour fill=#0000fc

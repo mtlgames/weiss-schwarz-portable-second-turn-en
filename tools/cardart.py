@@ -1,0 +1,611 @@
+"""cardart.py: the pictures of the cards with their text in English, typeset from script/ at build time.
+
+    python -X utf8 tools/cardart.py sheet OUT.png [ZOOM] CARD [...]      original above, English below (L pictures)
+    python -X utf8 tools/cardart.py demo OUT.png CARD [...]              the same for climax demos
+    python -X utf8 tools/cardart.py check                                every text fits its place
+
+A card has CARD/<series>/<id>_L (256x256, the card 183x256 at the top left) and _M (half of it); climax cards also stand in
+CLIMAX/<series>/<id>/DEMOCLIMAX.GMO, whole at twice the size or as a strip with only the text at 1.88. The frame is the
+same on every card of a type, so all places are fixed, in pixels of the upright L picture (climax cards lie on their side).
+What is painted: the name plate (clean plates come from comparing all cards of a colour), the trait plates, the flavour
+line and the rules box, which grows upwards when the English needs it. Everything else keeps its exact pixels.
+
+Series logos, card numbers and the copyright line stay. Pictures are cached in work/cards/ by the hash of their inputs."""
+import csv
+import hashlib
+import json
+import pickle
+import re
+import struct
+import sys
+import unicodedata
+from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import disc
+import eboot
+import gimw
+
+ROOT = Path(__file__).resolve().parents[1]
+CACHE = ROOT / "work/cards"
+JOBS = 8
+FINE = 4            # letters are drawn this much larger and averaged down
+
+# x0, x1 and the bottom of the rules box; the highest it may reach; characters of a Japanese line in it
+# plate, traits: x0, y0, x1, y1; flavour: middle, width, and its bottom (None = above the rules box)
+CH = {"rules": (9, 173, 223), "top": 150, "chars": 35.5, "plate": (60, 227, 150, 238), "name": (63, 227.6, 147, 237),
+      "traits": [(86, 239, 125, 246), (127, 239, 166, 246)], "flavour": (91, 158, None)}
+EV = {**CH, "rules": (9, 173, 229), "plate": (60, 233, 150, 244), "name": (63, 233.6, 147, 243), "traits": []}
+CX = {"rules": (7, 93, 248), "top": 196.5, "chars": 19, "plate": (152, 232, 241, 244), "name": (156, 233, 237, 243.2),
+      "traits": [], "flavour": (172, 148, 230.5)}
+LAYOUT = {"CH": CH, "EV": EV, "CX": CX}
+LINE = 5.8          # height of a Japanese rules line
+FLAVOUR = 8.4       # and of a flavour line
+FULL, STRIP = (2.0, 1, -144), (1.88, 15.6, -367.6)       # climax demos: scale, x and y shift against the L picture
+ODD = {"SY_W08_075:B31A0": (1.92, -5, -357)}
+
+BODY, SPARE = "RobotoCondensed-wght.ttf", "MPLUS1p-Medium.ttf"
+ICONS = {"ea40": "AUTO", "ea41": "CONT", "ea42": "ACT"}  # as on the English cards; the others are the game's icons
+TOKEN = re.compile(r"\[(ea[0-9a-f]{2})\]")
+
+
+@lru_cache(None)
+def face(name, size, weight):
+    f = ImageFont.truetype(str(ROOT / "fonts" / name), size)
+    if name == BODY:
+        f.set_variation_by_axes([weight])
+    return f
+
+
+@lru_cache(None)
+def has(char):
+    return face(BODY, 64, 400).getmask(char).getbbox() is not None and \
+        bytes(face(BODY, 64, 400).getmask(char)) != bytes(face(BODY, 64, 400).getmask("\uffff"))
+
+
+def runs(text):
+    """[(font file, text)]: letters the body font lacks come from the Japanese one."""
+    out = []
+    for c in text:
+        name = BODY if c == " " or has(c) else SPARE
+        if out and out[-1][0] == name:
+            out[-1][1] += c
+        else:
+            out.append([name, c])
+    return out
+
+
+@lru_cache(20000)
+def width(text, size, weight):
+    """In the unit of size (both are taken at 100 px)."""
+    return sum(face(name, 100, weight).getlength(t) for name, t in runs(text)) * size / 100
+
+
+class Canvas:
+    """An RGBA picture addressed in card pixels: X = scale * x + dx."""
+
+    def __init__(self, pixels, scale=1.0, dx=0, dy=0):
+        self.a, self.s, self.dx, self.dy = pixels, scale, dx, dy
+
+    def box(self, x0, y0, x1, y1):
+        """Slices of a card rectangle, cut to the picture."""
+        h, w = self.a.shape[:2]
+        x0, x1 = (min(max(round(self.s * x + self.dx), 0), w) for x in (x0, x1))
+        y0, y1 = (min(max(round(self.s * y + self.dy), 0), h) for y in (y0, y1))
+        return slice(y0, y1), slice(x0, x1)
+
+    def over(self, where, alpha, colour):
+        """Lay a colour over slices with an alpha map (0..1)."""
+        part = self.a[where].astype(np.float32)
+        a = np.broadcast_to(alpha, part.shape[:2])[..., None]
+        d = part[..., 3:] / 255
+        both = a + d * (1 - a)
+        c = (np.float32(colour) * a + part[..., :3] * d * (1 - a)) / np.where(both > 0, both, 1)
+        new = np.concatenate((c, both * 255), 2)
+        self.a[where] = np.where(a > 0.004, np.clip(np.rint(new), 0, 255), part).astype(np.uint8)
+
+    def mask(self):
+        h, w = self.a.shape[:2]
+        return Image.new("L", (w * FINE, h * FINE))
+
+    def text(self, image, x, y, text, size, weight, squeeze=1.0):
+        """Draw text into a fine mask, baseline at y; its width in card pixels."""
+        k = self.s * FINE
+        at = 0.0
+        for name, t in runs(text):
+            f = face(name, max(4, round(size * k)), weight)
+            real = f.getlength(t) or 1
+            if squeeze > 0.995:
+                ImageDraw.Draw(image).text(((x + at) * k + self.dx * FINE, y * k + self.dy * FINE), t, font=f, fill=255,
+                                           anchor="ls")
+            else:
+                asc, desc = f.getmetrics()
+                line = Image.new("L", (int(real) + 8, asc + desc))
+                ImageDraw.Draw(line).text((2, asc), t, font=f, fill=255, anchor="ls")
+                line = line.resize((max(1, round(line.width * squeeze)), line.height), Image.BOX)
+                place = round((x + at) * k + self.dx * FINE), round(y * k + self.dy * FINE) - asc
+                image.paste(255, (*place,), line)
+            at += real / k * squeeze
+        return at
+
+    def lay(self, image, colour, gain=1.0):
+        """Average the mask down and lay it over the picture."""
+        m = np.asarray(image, np.float32) / 255
+        h, w = self.a.shape[:2]
+        m = m.reshape(h, FINE, w, FINE).mean((1, 3))
+        self.over((slice(None), slice(None)), np.clip(m * gain, 0, 1), colour)
+        return m
+
+
+# ---- layout of the English
+
+def words(text):
+    """[[item]] per line of the text: an item is (kind, value), kinds word and icon, with True when a blank follows."""
+    out = []
+    for line in text.split("§"):
+        items = []
+        for w in line.split(" "):
+            parts = [p for p in re.split(r"(\[ea[0-9a-f]{2}\])", w) if p]
+            for i, p in enumerate(parts):
+                m = TOKEN.fullmatch(p)
+                items.append(("icon", m[1], i == len(parts) - 1) if m else ("word", p, i == len(parts) - 1))
+        out.append(items)
+    return out
+
+
+def bold(word):
+    letters = re.sub(r"[^A-Za-z]", "", word)
+    return 720 if len(letters) > 2 and letters.isupper() and letters not in ("SOS", "ART") else 430
+
+
+def item_width(item, size):
+    kind, value, _ = item
+    if kind == "icon":
+        return width(ICONS[value], size * 0.86, 800) + size * 0.4 if value in ICONS else size * 1.02
+    return width(value, size, bold(value))
+
+
+def wrap(text, size, room):
+    """Lines of items that fit the room."""
+    lines, gap = [], width(" ", size, 430)
+    for items in words(text):
+        line, used = [], 0.0
+        i = 0
+        while i < len(items):
+            j = i
+            while not items[j][2] and j + 1 < len(items):
+                j += 1
+            group = items[i:j + 1]              # no blank inside: stays together
+            w = sum(item_width(x, size) for x in group)
+            if line and used + w > room:
+                lines.append(line)
+                line, used = [], 0.0
+            line += group
+            used += w + gap
+            i = j + 1
+        lines.append(line)
+    return lines
+
+
+def fit_rules(texts, place):
+    """(size, line height, lines) of the rules, the largest letters whose box stays under the limit."""
+    x0, x1, bottom = place["rules"]
+    size = 7.0
+    while True:
+        lines = [line for t in texts for line in wrap(t, size, x1 - x0 - 5)]
+        pitch = size * 0.94
+        if len(lines) * pitch + 3 <= bottom - place["top"] or size <= 4.4:
+            return size, pitch, lines
+        size -= 0.2
+
+
+# ---- taking the Japanese out
+
+def erase(c, x0, y0, x1, y1, soft):
+    """Guess what is under dark lettering in a card rectangle; soft: inside a rules box, else a flavour line."""
+    where = c.box(x0, y0, x1, y1)
+    part = c.a[where]
+    if min(part.shape[:2]) < 3:
+        return
+    seen = part[..., 3] > 0
+    rgb = part[..., :3].copy()
+    grey = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    k = int(7 * c.s) | 1
+    kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (k, k))
+    mask = cv2.morphologyEx(grey, cv2.MORPH_BLACKHAT, kernel) > 14
+    if not soft:                # flavour lines have a white halo, which stands out over dark art
+        mask |= cv2.morphologyEx(grey, cv2.MORPH_TOPHAT, kernel) > 22
+    mask = cv2.dilate(mask.astype(np.uint8), np.ones((3, 3), np.uint8))
+    filled = cv2.inpaint(rgb, mask, 3, cv2.INPAINT_TELEA)
+    filled = cv2.GaussianBlur(filled, (0, 0), (1.6 if soft else 1.0) * c.s, borderType=cv2.BORDER_REPLICATE)
+    if not soft:                # only near the letters, with a soft edge
+        near = cv2.GaussianBlur(cv2.dilate(mask, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), 0.7 * c.s)
+        near = np.maximum(near, mask)[..., None]
+        filled = np.rint(filled * near + rgb * (1 - near)).astype(np.uint8)
+    alpha = part[..., 3]
+    if alpha.min() < 255:       # the strips: letters are opaque on a see-through box or band
+        wide = k if soft else min(int(60 * c.s), alpha.shape[1] // 2) | 1
+        alpha = cv2.morphologyEx(alpha.copy(), cv2.MORPH_OPEN, np.ones((k if soft else 1, wide), np.uint8))
+        if not soft:
+            filled = np.where(alpha[..., None] < part[..., 3:], 255, filled)
+    c.a[where] = np.dstack((np.where(seen[..., None], filled, part[..., :3]), alpha)).astype(np.uint8)
+
+
+def old_top(c, place, abilities):
+    """Upper edge of the Japanese rules box: where its light tint begins, near the height its text needs."""
+    x0, x1, bottom = place["rules"]
+    if not abilities:
+        return bottom
+    n = sum(int(np.ceil(sum(0.55 if x.isascii() else 1 for x in TOKEN.sub("自", part)) / place["chars"]))
+            for t in abilities for part in t.split("§"))
+    guess = bottom - LINE * n - 3
+    grey = cv2.cvtColor(c.a[c.box(x0 + 1, bottom - 75, x1 - 1, bottom)][..., :3].copy(), cv2.COLOR_RGB2GRAY)
+    rows = np.median(grey.astype(np.float32), axis=1)
+    best = None
+    for y in np.arange(guess - LINE - 1, min(guess + LINE + 1, bottom - LINE), 1 / c.s):
+        i = round((y - (bottom - 75)) * c.s)
+        if i < 3 or i + 3 > len(rows):
+            continue
+        step = rows[i:i + 3].mean() - rows[i - 3:i].mean() - abs(y - guess) * 0.8
+        if best is None or step > best[0]:
+            best = step, y
+    return min(best[1] if best else guess, guess)
+
+
+# ---- one picture
+
+def icon(sheet, code):
+    n = int(code, 16) - 0xEA40
+    return sheet[n // 16 * 16:n // 16 * 16 + 16, n % 16 * 16:n % 16 * 16 + 16]
+
+
+def draw_rules(c, place, texts, top, icons):
+    x0, x1, bottom = place["rules"]
+    size, pitch, lines = fit_rules(texts, place)
+    top = min(top, bottom - len(lines) * pitch - 3)
+    where = c.box(x0, top, x1, bottom)
+    c.over(where, 0.66, (255, 255, 255))
+    edge = c.box(x0, top, x1, top + 1)
+    c.over(edge, 0.5, (255, 255, 255))
+    black, tags = c.mask(), c.mask()
+    gap = width(" ", size, 430)
+    y = top + (bottom - top - len(lines) * pitch) / 2 + size * 0.8
+    for line in lines:
+        x = x0 + 2.5
+        for item in line:
+            kind, value, blank = item
+            w = item_width(item, size)
+            if kind == "word":
+                c.text(black, x, y, value, size, bold(value))
+            elif value in ICONS:
+                k = c.s * FINE
+                corner = (x * k + c.dx * FINE, (y - size * 0.76) * k + c.dy * FINE,
+                          (x + w - 0.12 * size) * k + c.dx * FINE, (y + size * 0.12) * k + c.dy * FINE)
+                ImageDraw.Draw(black).rounded_rectangle(corner, size * 0.12 * k, fill=255)
+                c.text(tags, x + size * 0.14, y - size * 0.06, ICONS[value], size * 0.86, 800)
+            else:
+                spot = c.box(x, y - size * 0.82, x + size, y + size * 0.18)
+                h, wide = (s.stop - s.start for s in spot)
+                if h and wide:
+                    small = cv2.resize(icon(icons, value), (wide, h), interpolation=cv2.INTER_AREA)
+                    part = c.a[spot].astype(np.float32)
+                    a = small[..., 3:].astype(np.float32) / 255
+                    part[..., :3] = small[..., :3] * a + part[..., :3] * (1 - a)
+                    c.a[spot] = np.rint(part).astype(np.uint8)
+            x += w + (gap if blank else 0)
+        y += pitch
+    c.lay(black, (12, 12, 12), 1.35)
+    c.lay(tags, (255, 255, 255), 1.3)
+    return top
+
+
+def flavour_lines(text, room):
+    """(size, lines): the translator's line breaks where they fit, else lines of even length."""
+    for size in np.arange(7.4, 6.5, -0.2):
+        lines = wrap(text, size, room)
+        if len(lines) == text.count("§") + 1:
+            return size, lines
+    whole, size = " ".join(text.replace("§", " ").split()), 7.4
+    while len(wrap(whole, size, room)) > 3 and size > 5.4:
+        size -= 0.2
+    count, narrow = len(wrap(whole, size, room)), room
+    while narrow > 30 and len(wrap(whole, size, narrow - 2)) == count:
+        narrow -= 2
+    return size, wrap(whole, size, narrow)
+
+
+def draw_flavour(c, place, text, bottom, band):
+    """band: upper edge of the light band the picture has already."""
+    middle, room, _ = place["flavour"]
+    size, lines = flavour_lines(text, room - 6)
+    pitch = size * 1.02
+    top = bottom - len(lines) * pitch - 0.6
+    where = c.box(middle - room / 2, top, middle + room / 2, max(top, min(bottom, band)))
+    h, w = (s.stop - s.start for s in where)
+    t = np.linspace(0, 1, max(w, 1), dtype=np.float32)
+    c.over(where, np.broadcast_to(np.clip(np.minimum(t, 1 - t) * 4, 0, 1) * 0.4, (h, w)), (255, 255, 255))
+    ink = c.mask()
+    gap = width(" ", size, 430)
+    y = top + size * 0.86
+    for line in lines:
+        long = sum(item_width(i, size) + (gap if i[2] else 0) for i in line) - gap
+        x = middle - long / 2
+        for item in line:
+            if item[0] == "word":
+                c.text(ink, x, y, item[1], size, 480)
+            x += item_width(item, size) + (gap if item[2] else 0)
+        y += pitch
+    glow = np.asarray(ink.resize((c.a.shape[1], c.a.shape[0]), Image.BOX), np.float32) / 255
+    k = 2 * int(round(c.s)) + 1
+    glow = cv2.GaussianBlur(cv2.dilate(glow, np.ones((k, k), np.uint8)), (0, 0), 0.6 * c.s)
+    c.over((slice(None), slice(None)), np.clip(glow * 0.6, 0, 0.6), (255, 255, 255))
+    c.lay(ink, (10, 10, 10), 1.35)
+
+
+def one_line(c, rect, text, size, weight, ink, outline=None):
+    """A centred line, squeezed to the rectangle."""
+    x0, y0, x1, y1 = rect
+    long = width(text, size, weight)
+    while long > (x1 - x0) / 0.8 and size > 5.2:
+        size -= 0.1
+        long = width(text, size, weight)
+    squeeze = min(1.0, (x1 - x0) / long)
+    m = c.mask()
+    c.text(m, (x0 + x1 - long * squeeze) / 2, (y0 + y1) / 2 + size * 0.355, text, size, weight, squeeze)
+    if outline:
+        flat = np.asarray(m.resize((c.a.shape[1], c.a.shape[0]), Image.BOX), np.float32) / 255
+        k = 2 * int(round(c.s)) + 1
+        halo = cv2.GaussianBlur(cv2.dilate(flat, np.ones((k, k), np.uint8)), (0, 0), 0.6 * c.s)
+        c.over((slice(None), slice(None)), np.clip(halo, 0, 1) * 0.6, outline)
+    c.lay(m, ink, 1.25)
+    return squeeze
+
+
+def paint(c, card, plates, icons, place=None, only=None):
+    """The English of a card on its canvas; only: rules or plate, for a picture with that piece alone."""
+    place = place or LAYOUT[card["type"]]
+    if only == "plate":
+        card = {**card, "jp_rules": [], "jp_flavour": ""}
+    elif only == "rules":
+        card = {**card, "name": "", "jp_flavour": ""}
+    x0, x1, bottom = place["rules"]
+    top = old_top(c, place, card["jp_rules"])
+    middle, room, base = place["flavour"]
+    old = card["jp_flavour"].strip("\u3000 §")
+    n = card["jp_flavour"].count("§") + 1 if old else 0
+    if n:
+        low = base or top
+        for i, line in enumerate(card["jp_flavour"].split("§")[::-1]):
+            whole = len(card["jp_flavour"]) <= 28       # a break the picture may not have
+            half = min(sum(1.9 if x.isascii() else 3.4 for x in (old if whole else line)) + 5, room / 2 + 10)
+            erase(c, middle - half, low - FLAVOUR * (i + 1) - 2, middle + half, low - FLAVOUR * i, False)
+    if card["jp_rules"]:
+        erase(c, x0, top, x1, bottom, True)
+        top = draw_rules(c, place, card["rules"], top, icons)
+    if n and card["flavour"].strip():
+        draw_flavour(c, place, card["flavour"], base or top - 0.8, low - FLAVOUR * n)
+    clean = plates[card["type"], card["colour"]]
+    for rect, patch in zip([place["plate"], *place["traits"]], clean):
+        i = 0 if rect == place["plate"] else 1 + place["traits"].index(rect)
+        text = card["name"] if not i else card["slots"][i - 1]
+        if not text:
+            continue
+        where = c.box(*rect)
+        h, w = (s.stop - s.start for s in where)
+        if not h or not w:
+            continue
+        c.a[where][..., :3] = cv2.resize(patch, (w, h), interpolation=cv2.INTER_CUBIC) if c.s != 1 else patch
+        if not i:
+            one_line(c, place["name"], text, 8.6, 640, (255, 255, 255), (20, 20, 20))
+        else:
+            one_line(c, (rect[0] + 2, rect[1], rect[2] - 2, rect[3]), text, 5.9, 560, (16, 12, 0))
+
+
+# ---- the game's data
+
+def path_of(card, size):
+    return f"CARD/{card.split('_')[0]}/{card}_{size}/{card}_{size}.GIM"
+
+
+def load(d):
+    """{card id: what stands on it} of the 1232 cards the game knows."""
+    elf = eboot.Elf(d.eboot())
+    doc = {p: json.loads((ROOT / f"script/{p}.json").read_text(encoding="utf-8"))["entries"]
+           for p in ("eboot_cards", "eboot_abilities")}
+    text = {e["id"]: e for e in doc["eboot_cards"]}
+    rules = {n: e for e in doc["eboot_abilities"] for n in e["records"]}
+    out = {}
+    for k in range(eboot.CARD_COUNT):
+        at = eboot.CARDS + eboot.CARD_SIZE * k
+        field = {i: elf.words[at + 4 * i] for i in range(9) if at + 4 * i in elf.words}
+
+        def raw(i):
+            return elf.raw(field[i]).decode("cp932") if i in field else ""
+
+        def english(i):
+            e = text.get(f"eb:{field[i]:x}") if i in field else None
+            t = (e["en"] or e["jp"]) if e else raw(i)
+            t = re.sub(r"\[ea(4f|68)\]", "♥", t).replace("--", "—").replace("β", "ß")     # hearts the game has no icon for
+            return unicodedata.normalize("NFKC", t).strip()
+        numbers = [n for n in struct.unpack_from("<4h", elf.data, elf.offset(at) + 0x2C) if n > 0]
+        traits = [english(i) for i in (6, 7) if raw(i)]
+        slots = traits if len(traits) == 2 else ["", *traits] if traits else ["", ""]      # a lone trait stands right
+        out[raw(0)] = {
+            "type": raw(4), "colour": raw(5), "name": english(2), "slots": slots, "flavour": english(8),
+            "jp_flavour": raw(8), "rules": [rules[n]["en"] for n in numbers if n in rules],
+            "jp_rules": [rules[n]["jp"] for n in numbers if n in rules]}
+    return out
+
+
+def upright(pixels, card):
+    return np.rot90(pixels) if card["type"] == "CX" else pixels
+
+
+def clean_plates(d, cards):
+    """{(type, colour): [the name plate and trait plates without letters]}: names are light on dark plates and traits dark
+    on light ones, so at each point a low (high) value of all cards of a colour shows the plate."""
+    groups = {}
+    for name, card in cards.items():
+        groups.setdefault((card["type"], card["colour"]), []).append(name)
+    out = {}
+    for key, names in groups.items():
+        pictures = [upright(gimw.read(d.read(path_of(n, "L")))[1], cards[n]) for n in names[::max(1, len(names) // 90)]]
+        place, out[key] = LAYOUT[key[0]], []
+        for i, (x0, y0, x1, y1) in enumerate([place["plate"], *place["traits"]]):
+            stack = np.stack([p[y0:y1, x0:x1, :3] for p in pictures]).astype(np.float32)
+            grey = stack.mean(3)
+            order = np.argsort(grey, axis=0)
+            pick = order[int(len(order) * (0.3 if i == 0 else 0.8))]
+            patch = np.take_along_axis(stack, pick[None, ..., None], 0)[0].astype(np.uint8)
+            if i == 0:          # the plate has no detail along its middle: smooth what the letters left
+                inner = cv2.GaussianBlur(patch, (0, 0), sigmaX=6, sigmaY=0.3)
+                t = np.clip((np.minimum(np.arange(x1 - x0), np.arange(x1 - x0)[::-1]) - 5) / 6, 0, 1)[None, :, None]
+                patch = np.rint(patch * (1 - t) + inner * t).astype(np.uint8)
+            out[key].append(patch)
+    return out
+
+
+def demos(d):
+    """[(card id, path, offset, size)] of the climax demo textures with card text (docs/re/graphics.tsv)."""
+    with open(ROOT / "docs/re/graphics.tsv", encoding="utf-8", newline="") as f:
+        rows = [r for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if r["source"].startswith("CLIMAX/")]
+    return [(r["source"].split("/")[2], r["source"], int(r["offset"], 16), r["size"]) for r in rows]
+
+
+def make_card(job):
+    """[(path, new file)] of the L and M pictures of a card."""
+    name, card, large, small, plates, icons = job
+    _, old = gimw.read(large)
+    new = old.copy()
+    paint(Canvas(upright(new, card)), card, plates, icons)
+    changed = (new != old).any(2)
+    out = [(path_of(name, "L"), gimw.write(large, new))]
+    _, half = gimw.read(small)
+    h, w = half.shape[:2]
+    down = new.reshape(h, 2, w, 2, 4).astype(np.float32).mean((1, 3))
+    where = changed.reshape(h, 2, w, 2).any((1, 3))
+    out.append((path_of(name, "M"), gimw.write(small, np.where(where[..., None], np.rint(down), half).astype(np.uint8))))
+    return out
+
+
+def paint_demo(pixels, name, offset, size, card, plates, icons):
+    """Paint one texture of a demo; two of them hold the pieces of a strip among other sprites."""
+    key = f"{name}:{offset:X}"
+    if key == "KW_W11_048:CDC2C":
+        c = np.rot90(pixels, 3)
+        paint(Canvas(c, 1.88, 1.3, -274.2), card, plates, icons, {**CX, "top": 214}, "rules")
+        paint(Canvas(c, 1.88, -249.8, -405.2), card, plates, icons, CX, "plate")
+    elif key == "SY_W08_075:D230":
+        paint(Canvas(pixels, 0.8, -0.2, 307.8), card, plates, icons, {**CX, "top": 215})
+    elif size == "512x512" and key != "RG_W10_075:4E89C":
+        paint(Canvas(pixels, *FULL), card, plates, icons)
+    elif size == "128x512":
+        paint(Canvas(np.rot90(pixels), *ODD.get(key, STRIP)), card, plates, icons)
+
+
+def make_demo(job):
+    name, card, path, parts, data, plates, icons = job
+    for offset, size in parts:
+        _, old = gimw.read(data, offset)
+        new = old.copy()
+        paint_demo(new, name, offset, size, card, plates, icons)
+        data = gimw.write(data, new, offset)
+    return [(path, data)]
+
+
+def cached(kind, job):
+    key = hashlib.sha1(Path(__file__).read_bytes() + pickle.dumps((kind, job))).hexdigest()
+    path = CACHE / f"{key}.bin"
+    if path.is_file():          # only ever written below, on this machine
+        return pickle.loads(path.read_bytes())
+    out = {"card": make_card, "demo": make_demo}[kind](job)
+    path.write_bytes(pickle.dumps(out))
+    return out
+
+
+def jobs(d, only=None):
+    cards = load(d)
+    plates = clean_plates(d, cards)
+    icons = gimw.read(d.read("SYSTEM/FONTDATA/FONTPICT.GIM"))[1]
+    for name, card in cards.items():
+        if only is None or name in only:
+            mine = {k: v for k, v in plates.items() if k == (card["type"], card["colour"])}
+            yield "card", (name, card, d.read(path_of(name, "L")), d.read(path_of(name, "M")), mine, icons)
+    files = {}
+    for name, path, offset, size in demos(d):
+        if name in cards and (only is None or name in only):
+            files.setdefault((name, path), []).append((offset, size))
+    for (name, path), parts in files.items():
+        card = cards[name]
+        mine = {k: v for k, v in plates.items() if k == (card["type"], card["colour"])}
+        yield "demo", (name, card, path, parts, d.read(path), mine, icons)
+
+
+def edits(d):
+    """{path under FILES/: new file} for every card picture and climax demo."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    work = list(jobs(d))
+    with ProcessPoolExecutor(JOBS) as pool:
+        return {path: data for out in pool.map(cached, *zip(*work), chunksize=8) for path, data in out}
+
+
+def check():
+    problems = []
+    for name, card in load(disc.Disc()).items():
+        place = LAYOUT[card["type"]]
+        size, _, lines = fit_rules(card["rules"], place)
+        if size <= 4.4:
+            problems.append(f"{name}: rules need {len(lines)} lines at the smallest size")
+        for text, rect in [(card["name"], place["name"]), *zip(card["slots"], place["traits"])]:
+            long = width(text, 5.2 if text == card["name"] else 5.2, 600)
+            if long * 0.62 > rect[2] - rect[0]:
+                problems.append(f"{name}: {text!r} is too long")
+    return problems
+
+
+def compare(out, zoom, pairs):
+    """Pairs of pictures side by side: original above, English below."""
+    def flat(x):                # see-through parts over a mid tone
+        a = x[..., 3:] / 255
+        return Image.fromarray(np.ascontiguousarray(x[..., :3] * a + np.float32((110, 130, 150)) * (1 - a)).astype(np.uint8))
+    pairs = [[flat(x) for x in p] for p in pairs]
+    sheet = Image.new("RGB", (sum(p[0].width for p in pairs) * zoom, 2 * max(p[0].height for p in pairs) * zoom), "#567")
+    x = 0
+    for p in pairs:
+        for i, im in enumerate(p):
+            im = im.resize((im.width * zoom, im.height * zoom), Image.LANCZOS if zoom > 1 else Image.NEAREST)
+            sheet.paste(im, (x, i * sheet.height // 2))
+        x += p[0].width * zoom
+    sheet.save(out)
+    print(out, sheet.size)
+
+
+def main(args):
+    if args == ["check"]:
+        problems = check()
+        print("\n".join(problems[:30] + [f"card pictures: {len(problems)} problems"]))
+        return bool(problems)
+    kind, out, *names = args
+    zoom = int(names.pop(0)) if names[0].isdigit() else 1
+    d, pairs = disc.Disc(), []
+    for k, job in jobs(d, set(names)):
+        if kind == "sheet" and k == "card":
+            new = make_card(job)[0][1]
+            crop = (slice(None), slice(0, 183))
+            pairs.append([upright(gimw.read(x)[1][crop], job[1]) for x in (job[2], new)])
+        elif kind == "demo" and k == "demo":
+            new = make_demo(job)[0][1]
+            for offset, size in job[3]:
+                pairs.append([np.rot90(p) if size == "128x512" else p for p in
+                              (gimw.read(x, offset)[1] for x in (job[4], new))])
+    compare(out, zoom, pairs)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.exit(main(sys.argv[1:]))

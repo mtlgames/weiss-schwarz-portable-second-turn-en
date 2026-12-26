@@ -25,3 +25,17 @@ transcriptions as hints, rows noted `unclear` or `key-matched` need a zoom, and 
   footage (keep). The card end frames carry card text.
 - Climax card demos (`CLIMAX/*/DEMOCLIMAX.GMO`) embed card art as GIMs (the "card" rows).
 - Official logo (`Weiß Schwarz`) is already Latin; keep it, redraw 2ターン目.
+
+## How the English gets in (phase 6)
+- **Menu and battle pictures:** `gfx/<group>.tsv`, drawn by `tools/gfx.py` at build time (columns in its docstring; `view` shows
+  an image with a ruler and its sprite cuts, `draw GROUP` a before/after sheet). `gfx/copies.tsv` names the identical copies,
+  `gfx/scope.tsv` rules rows out; `gfx.py check` fails on a row that is neither drawn nor ruled out, and on a "main game" row
+  with a copy in a file the limited modes load.
+- **verified** (all text turned into lavender blocks when it changed): `SYSTEM/FONTDATA/FONTPICT.GIM` holds the icons inside
+  text, and its palette entries 0-127 are the text colours (8 ramps of 16). The build never changes that palette.
+- **Cards:** `tools/cardart.py` typesets name, traits, flavour and rules on the L and M picture of every card and on the
+  pictures of the climax demos, from `script/eboot_*.json`. `CARD/SSIZE` thumbnails (not legible) and `_disc/LIMITEDCHARA`
+  (characters, no text) stay.
+- **XMB pictures:** `PIC0`, `PIC1`, `ICON0` are drawn from the redrawn menu logo (`gfx.pngs`).
+- **Movies:** `tools/pmf.py`. The card stands at (64, 9), 1.376 times its L picture; the English fades in with the original.
+  Only the GOPs of the last two seconds are encoded again, in the original's packs; `build.py` writes them in place.

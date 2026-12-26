@@ -22,3 +22,14 @@
   load means too many emulators at once, not a bad build. Three at a time work in 16 GB.
 - emulator-qa.md: an outer `timeout` around a script that starts emulators leaves them running, and they lock the ISO.
 - emulator-qa.md: many memory read breakpoints crash PPSSPPHeadless qa-4.
+- platform-psp.md: a picture's palette may be shared: this game draws all text with the palette of its button icon sheet
+  (entries the icons do not use). Redrawing the icons with "free" entries turned every text box into a lavender block, and
+  `emu.py --smoke` still passed. Look at real screens after a redraw.
+- graphics.md §Survey: rule a survey row out of scope only after checking where its identical copies stand: the deck
+  editor's whole search panel was filed under an unreachable menu that holds the same picture.
+- graphics.md §Edit: encode an image once and splice the bytes into its copies (the same GIM stands in up to 18 files).
+- graphics.md §Edit: sprites cut a picture where the models say (GMO texture coordinates): lettering across a cut breaks.
+- SKILL.md: Edit drops a tab at the end of a replaced TSV line; a table with an empty last column loses it.
+- platform-psp.md: PMF movies can be edited in place: encode only the changed GOPs (x264, Main@2.1, no B frames, AUD, HRD),
+  refill the same packs, rewrite the 0xBF index packet (`tools/pmf.py`; first written for seitokai-no-ichizon-lv-2).
+- emulator-qa.md: two warp runs at once need their own `--work` folder.

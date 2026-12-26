@@ -1,0 +1,54 @@
+source	offset	turn	clear	how	box	text	style
+@menu	-	-	-	-	-	-	font=Baloo2-wght.ttf wght=800 size=18 fill=#000 stroke=2.5#fff
+@big	-	-	-	-	-	-	font=Baloo2-wght.ttf wght=800 size=20 fill=#000
+@nsmall	-	-	-	-	-	-	font=Exo2-wght.ttf wght=800 size=11 fill=#2070d0>#104890 stroke=1.5#fff
+@nbig	-	-	-	-	-	-	font=Exo2-Italic-wght.ttf wght=900 size=22 stroke=2#fff
+@haru	-	-	-	-	-	-	font=ArchivoBlack.ttf size=19 fill=#fff stroke=1.5#fff stroke=2.5#d80818
+@toaru	-	-	-	-	-	-	font=PlayfairDisplay-Italic-wght.ttf wght=900 size=20 stroke=2#fff
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	C32F0	90	76,3,4,18;80,3,4,18;84,3,4,18;88,3,4,18;92,3,4,18	copy:96,3	-	-	-
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	C32F0	90	76,35,4,18;80,35,4,18;84,35,4,18;88,35,4,18;92,35,4,18	copy:96,35	-	-	-
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	C32F0	90	64,3,15,18	fill	64,3,38,18	of 8	font=RobotoCondensed-wght.ttf wght=700 size=15 fill=#000 align=l
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	C32F0	90	64,35,15,18	fill	64,35,38,18	of 8	font=RobotoCondensed-wght.ttf wght=700 size=15 fill=#000 align=l
+_disc/MENU/LIMITEDSEPARATE/INTEGRATE.FRP	C642C	90	76,3,4,18;80,3,4,18;84,3,4,18;88,3,4,18;92,3,4,18	copy:96,3	-	-	-
+_disc/MENU/LIMITEDSEPARATE/INTEGRATE.FRP	C642C	90	64,3,15,18	fill	71,3,30,18	Won	font=RobotoCondensed-wght.ttf wght=700 size=15 fill=#000 align=l
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	11D33C	90	0,0,210,28	clear	4,3,207,24	Super Challenge Mode	@big fill=#5c4414 stroke=2.5#5c4414
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	11D33C	90	-	-	2,1,207,24	Super Challenge Mode	@big stroke=2.5#d4d8e0
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	11D33C	90	0,28,138,26	clear	4,31,136,23	Challenge Mode	@big fill=#144c5c stroke=2.5#144c5c
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	11D33C	90	-	-	2,29,136,23	Challenge Mode	@big stroke=2.5#d4d8e0
+_disc/MENU/LIMITEDSEPARATE/INTEGRATE.FRP	110760	90	30,4,96,28	clear	33,6,93,24	Single Battle	@big fill=#681014 stroke=2.5#681014
+_disc/MENU/LIMITEDSEPARATE/INTEGRATE.FRP	110760	90	-	-	31,4,93,24	Single Battle	@big stroke=2.5#d4d8e0
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	99480	90	0,0,175,20	clear	1,0,167,21	Super Challenge Mode	@menu
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	99480	90	0,20,116,20	clear	1,19,109,22	Challenge Mode	@menu
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	99480	90	28,40,90,24	clear	30,41,86,23	Edit Deck	@menu size=19
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	99480	90	174,0,76,23	clear	174,1,73,21	Single Battle	@menu size=16.5
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	9D980	90	0,20,116,20	clear	1,19,109,22	Challenge Mode	@menu
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	9D980	90	28,40,90,24	clear	30,41,86,23	Edit Deck	@menu size=19
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	9D980	90	174,0,76,23	clear	174,1,73,21	Single Battle	@menu size=16.5
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	96AB0	90	0,0,256,32	clear	3,5,250,22	Produced by NAMCO BANDAI Games Inc.	font=RobotoCondensed-wght.ttf wght=800 size=15 fill=#000 stroke=2.5#fff
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	86564	0	55,104,118,10;217,141,12,44	dark	-	-	-
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	86564	0	63,96,118,16;204,149,32,43	clear	-	-	-
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	86564	0	8,172,150,29	under:#fce9f1:6,207,9,204,12,201,15,199,18,197,24,194,32,191,44,188,60,185,84,184,100,184,116,185,132,187,148,191,156,193,164,196	-	-	-
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	86564	0	16,200,40,6;56,200,40,6;96,200,40,6;136,200,14,6;16,206,40,6;56,206,40,6;96,206,26,6;16,212,40,6;56,212,40,6;96,212,26,6;16,218,40,6;56,218,40,6;96,218,26,6;14,224,40,6;14,228,34,4;54,222,16,4;104,221,22,4;11,215,6,6;11,221,6,5	copy:62,189	-	-	-
+_disc/MENU/LIMITEDMENU/INTEGRATE.FRP	86564	0	-	-	2,184,172,44	Second Turn	font=BerkshireSwash.ttf size=32 track=0.5 fill=#d8106c>#f060a0 stroke=5#f4a8cc stroke=3#fff stroke=0.5#e8408c
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	30,8,183,90	clear	-	-	-
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	24,12,150,17	Magical Girl Lyrical	@nsmall
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	30,28,108,32	Nanoha	@nbig fill=#f04040>#b80818
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	133,28,40,32	A's	@nbig fill=#a8dcff>#2070d0 align=l
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	80,58,150,16	Magical Girl Lyrical	@nsmall
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	58,72,90,27	Nanoha	@nbig size=19 fill=#f04040>#b80818 align=r
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	151,72,100,27	StrikerS	@nbig size=19 fill=#a8dcff>#2070d0 align=l
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	0,129,128,127;128,160,128,96	clear	2,175,124,24	The	@haru valign=b
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	1,199,126,24	Melancholy	@haru valign=b
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	130,161,124,24	of Haruhi	@haru valign=t
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	129,186,126,24	Suzumiya	@haru valign=t
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	20,264,200,64	clear	30,270,140,26	A Certain	@toaru fill=#40a8e8>#1060b0
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	30,295,160,28	Magical Index	@toaru fill=#40a8e8>#1060b0
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	50,326,200,58	clear	70,327,140,26	A Certain	@toaru fill=#f89040>#e05810
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	50,353,200,28	Scientific Railgun	@toaru fill=#f04030>#c01818
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	20,449,200,63	clear	24,455,208,48	Kud Wafter	font=Fredoka-wght.ttf wght=700 size=36 fill=#fff0d0>#f0b860 stroke=3#fff stroke=2.5#8c5028
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	260,270,248,112	clear	292,286,188,18	Detective Opera	font=Cinzel-wght.ttf wght=900 size=12 fill=#b86c30 stroke=2#fff
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	272,304,228,52	Milky Holmes	font=BerkshireSwash.ttf size=36 fill=#e8a060>#a04810 stroke=2.5#fff glow=3#fff
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	256,388,256,124	clear	302,394,180,18	Macross Frontier the Movie:	font=Exo2-Italic-wght.ttf wght=900 size=13 fill=#fff stroke=2.5#d01828
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	302,413,180,24	The False Songstress	font=Exo2-Italic-wght.ttf wght=900 size=17 fill=#fff>#e0f0ff>#90b8e8 stroke=2.5#182850
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	322,444,180,18	Macross Frontier the Movie:	font=Exo2-Italic-wght.ttf wght=900 size=13 fill=#fff stroke=2.5#d01828
+_disc/MENU/LIMITEDCHALLENGE/INTEGRATE.FRP	122F94	0	-	-	310,463,196,24	The Wings of Farewell	font=Exo2-Italic-wght.ttf wght=900 size=17 fill=#fff>#e0f0ff>#90b8e8 stroke=2.5#182850

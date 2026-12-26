@@ -1,0 +1,14 @@
+pattern	verdict	why
+ 1いうえおか	placeholder	font texture the game overwrites with letters at run time
+^CLIMAX/RG/RG_W10_075/DEMOCLIMAX.GMO (2E344|4E89C) 	developer note	notes between sprites, never on screen
+^CLIMAX/	drawn by cardart.py	text of the card in its climax demo
+^MENU/ONEGAIRESULT/INTEGRATE.FRP 8800 	developer note	stand-in card back; the game puts the finishing card there
+^SHEET/SHEET(?!2PLAYER)	kept	series logo on a play mat (D13)
+^SLEEVE/	kept	series logo on a card sleeve (D13)
+^COMPONENTS/(LISTDECKHOLDER|LISTSHEET|LISTSKIN|LISTSLEEVE)/	main game	item lists of the shop and the collection (D10)
+^COMPONENTS/DATEMONEYWINDOW/	main game	date, money and stats (D10)
+^MENU/(BATTLEMODERESULT|BATTLEMODESTART|CALENDAR|CARDCOLLECTION|CHARAMAKE|ENDROLL|FREEBATTLESELECTCPU|GALLERY)/	main game	not reachable on this disc (D10)
+^MENU/(NETWORKMENU|NETWORKTRADE|ONEGAIPARTNERRESULT|PROFILEMENU|TOKUBETUNAONEGAI|TUTORIALSELECT)/	main game	not reachable on this disc (D10)
+^NOWLOADINGDATA/NOWLOADINGDATE/	main game	calendar between story days (D10)
+^STORY/	main game	story pictures (D10)
+^TUTORIAL/	main game	tutorial pages (D10)

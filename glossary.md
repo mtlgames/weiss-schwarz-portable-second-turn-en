@@ -103,6 +103,17 @@ Official English wording. The full sentence patterns are in docs/style-reference
 - **Bandai Namco:** Luke, Tear, Jade, Guy, Anise, Natalia, Asch, Ion; Lindow, Sakuya, Kota, Soma, Alisa, Shio, Tsubaki; Fenrir,
   Aragami, God Arc, God Eater; Susumu / Taizo / Ataru Hori, Puchi, Anna; Wonder Momo; Gil, Ki, Druaga, Ishtar.
 
+- **Partners of the main game (status screen):** Suzuka Yukino, Suiko Ameku, Minami Shiba, Serina Ega, Aria Yozuki, Nana
+  Kureo, Ei Erisawa, Shio Kawato (romanized by us: no official English).
+- **Terms:** Riot Force 6, Linker Core (Nanoha); the Three Cards (Milky Holmes); Producer-san (Idolm@ster).
+
+## Menus and pictures
+- Modes: Challenge Mode, Super Challenge Mode, Single Battle, Edit Deck. Deck rules: Standard, Neo-Standard, Side Limited,
+  Title Limited. Deck editor: Deck, Binder, Deck Holder, Deck Info.
+- Card icons 自 / 永 / 起: AUTO / CONT / ACT. Colors: Yellow, Green, Red, Blue.
+- Series names: Magical Girl Lyrical Nanoha A's / StrikerS / The MOVIE 1st, A Certain Magical Index, A Certain Scientific
+  Railgun, The Melancholy of Haruhi Suzumiya, Kud Wafter, Detective Opera Milky Holmes, Macross Frontier the Movie.
+
 ## Decisions from earlier batches
 - 風紀委員 -> Judgment (official Railgun wording), trait included.
 - 運命 -> destiny in card names (Fate is a character); free in flavor text.

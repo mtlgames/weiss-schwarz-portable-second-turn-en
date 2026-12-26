@@ -1,0 +1,6 @@
+source	offset	turn	clear	how	box	text	style
+@menudark	-	-	-	-	-	-	font=Exo2-Italic-wght.ttf wght=800 size=13 fill=#2414c0>#a08cf0>#3424a8 stroke=1.5#0c0c24
+TITLES/INTEGRATE.FRP	23C68	90	64,0,128,64	clear	66,0,124,16	New Game	@menudark
+TITLES/INTEGRATE.FRP	23C68	90	-	-	66,16,124,16	Continue	@menudark
+TITLES/INTEGRATE.FRP	23C68	90	-	-	66,32,124,16	Resume Fight	@menudark
+TITLES/INTEGRATE.FRP	23C68	90	-	-	66,48,124,16	Data Install	@menudark

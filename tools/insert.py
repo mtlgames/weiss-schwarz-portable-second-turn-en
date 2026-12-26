@@ -31,8 +31,8 @@ def english(docs):
     def stored(jp, en):
         if jp in cards.traits:
             return bfont.condense(en) if en in cardlint.CONDENSED else en
-        if jp.endswith("：") and en.endswith(":"):
-            return en + " "         # the full-width colon carries its own gap before the value the game adds
+        if en.endswith(":") or jp == "特別":
+            return en + " "         # the game adds the value (behind 特別: 初期デッキ, Starter Deck) right behind the label
         return cards.guard(jp, en) if jp in cards.any else en
     return {e["id"]: stored(e["jp"], e["en"]) for e in entries if e.get("en")}
 
@@ -152,17 +152,25 @@ def sfo(data, title):
     raise ValueError("PARAM.SFO has no TITLE")
 
 
+def place(d, files, loose, final):
+    """Sort files {path under FILES/: new bytes} into the edits of the loose files and of the FINAL archive."""
+    for path, data in files.items():
+        if disc.FILES + path in d.files:
+            packed = d.file(disc.FILES + path)[:2] == b"\x1f\x8b"      # the game hangs on a plain copy of a packed file
+            key, target = disc.FILES + path, loose
+            data = gzip.compress(data, 9, mtime=0) if packed else data
+        else:
+            key, target = disc.brp.name_hash(path.encode("ascii")), final
+        if key in target:
+            raise ValueError(f"{path}: two edits of one file")
+        target[key] = data
+
+
 def edits(d, docs, texts):
     """The build's changes for texts {entry id: str}: (loose files {path in the image: bytes}, FINAL entries
     {hash: bytes}, EBOOT writer). An entry without a text keeps its Japanese."""
     loose, final = {}, {}
-    files = {**add_listings(d, {**bins(d, docs, texts), **fonts(d)}), **scripts(d, docs, texts)}
-    for path, data in files.items():
-        if disc.FILES + path in d.files:
-            packed = d.file(disc.FILES + path)[:2] == b"\x1f\x8b"      # the game hangs on a plain copy of a packed file
-            loose[disc.FILES + path] = gzip.compress(data, 9, mtime=0) if packed else data
-        else:
-            final[disc.brp.name_hash(path.encode("ascii"))] = data
+    place(d, {**add_listings(d, {**bins(d, docs, texts), **fonts(d)}), **scripts(d, docs, texts)}, loose, final)
     w = elf(d.eboot(), docs, texts)
     loose[disc.EBOOT] = ebootw.sign(w.finish())
     if "sfo:TITLE" in texts:

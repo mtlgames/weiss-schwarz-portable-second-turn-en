@@ -1,0 +1,16 @@
+source	offset	turn	clear	how	box	text	style
+@small	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=800 size=13 stroke=2#0c0c0c fill=#fff
+@turn	-	-	-	-	-	-	@small size=14 align=l
+@pill	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=800 size=13 track=0.5 fill=#0c0c0c
+@rank	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=900 size=17 align=l stroke=2#0c0c0c
+MENU/ONEGAIRESULT/INTEGRATE.FRP	300	90	106,82,64,21	clear	107,83,32,20	Total	@small align=r x=0.9
+MENU/ONEGAIRESULT/INTEGRATE.FRP	300	90	-	-	147,83,23,20	times	@small align=l x=0.85
+MENU/ONEGAIRESULT/INTEGRATE.FRP	300	90	30,107,128,19	clear	32,108,126,17	Finishing Card	@small fill=#6ce4fc
+MENU/ONEGAIRESULT/INTEGRATE.FRP	194CC	0	13,3,75,16	fill	12,2,77,18	CVP Reward	@pill
+MENU/ONEGAIRESULT/INTEGRATE.FRP	194CC	0	13,26,75,16	fill	12,25,77,18	Prize Money	@pill
+MENU/ONEGAIRESULT/INTEGRATE.FRP	66B40	90	33,3,27,26	clear	27,4,30,24	st	@rank fill=#fcfc9c>#fccc0c>#9c6c0c>#e4b40c
+MENU/ONEGAIRESULT/INTEGRATE.FRP	67840	90	33,3,27,26	clear	27,4,30,24	nd	@rank fill=#fff>#e4e4e4>#848484>#ccc
+MENU/ONEGAIRESULT/INTEGRATE.FRP	68540	90	33,3,27,26	clear	27,4,30,24	rd	@rank fill=#fcd4a8>#e4740c>#9c3c0c>#d4640c
+MENU/ONEGAIRESULT/INTEGRATE.FRP	69A3C	90	46,0,12,32;58,0,12,32;70,0,12,32;82,0,12,32;94,0,12,32;106,0,12,32;118,0,12,32;130,0,12,32	copy:3,0	30,0,130,32	Results	font=Cinzel-wght.ttf wght=900 size=22 fill=#fcc4dc>#fff>#fce4f0 stroke=1.5#0004 stroke=3.5#e4147c
+MENU/ONEGAIRESULT/INTEGRATE.FRP	6CCFC	90	33,0,95,20	clear	34,1,92,18	Turn Win!	@turn fill=#fc3c3c
+MENU/ONEGAIRESULT/INTEGRATE.FRP	6CCFC	90	33,20,95,20	clear	34,21,92,18	Turn Loss...	@turn fill=#3cb4fc
