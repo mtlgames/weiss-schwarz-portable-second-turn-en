@@ -1,0 +1,139 @@
+{
+ "bins": [
+  "MENU/LIMITEDSEPARATE/INTEGRATE.BXI"
+ ],
+ "entries": [
+  {
+   "id": "bin:limited_separate:102:3",
+   "jp": "フェイト・テスタロッサ",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:4",
+   "jp": "長門有希",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:5",
+   "jp": "インデックス",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:6",
+   "jp": "能美クドリャフカ",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:7",
+   "jp": "遠坂凜",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:8",
+   "jp": "如月千早",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:9",
+   "jp": "コーデリア・グラウカ",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:10",
+   "jp": "ランカ・リー",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:11",
+   "jp": "高町なのは",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:12",
+   "jp": "涼宮ハルヒ",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:13",
+   "jp": "御坂美琴",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:14",
+   "jp": "立華かなで",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:15",
+   "jp": "セイバー",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:16",
+   "jp": "天海春香",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:17",
+   "jp": "シャーロック・シェリンフオード",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:18",
+   "jp": "シェリル・ノーム",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:19",
+   "jp": "[ea54]決定[ea55]戻る",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:20",
+   "jp": "やり直しになりますがよろしいですか？",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:21",
+   "jp": "はい",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:22",
+   "jp": "いいえ",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:23",
+   "jp": "？？？",
+   "en": "",
+   "box": "limited_separate.102"
+  },
+  {
+   "id": "bin:limited_separate:102:24",
+   "jp": "このキャラクターと対戦しますか？",
+   "en": "",
+   "box": "limited_separate.102"
+  }
+ ]
+}

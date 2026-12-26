@@ -1,0 +1,207 @@
+{
+ "bins": [
+  "SYSTEM/UTILITY/INTEGRATE.BXI",
+  "SYSTEM/UTILITYS/INTEGRATE.BXI",
+  "SYSTEM/UTILITYL/INTEGRATE.BXI"
+ ],
+ "entries": [
+  {
+   "id": "bin:system_utility:0:3",
+   "jp": "ヴァイスシュヴァルツ ポータブル",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:4",
+   "jp": "セーブデータ",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:5",
+   "jp": "名前：○○○○○○　○○○○○○　○○月○週前半§所持金：＄○○○○○○　所持ＣＶＰ：○○○○○○§パートナー：天珀　翠子　信頼度Ｌｖ：○§総プレイ時間：○○:○○:○○",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:6",
+   "jp": "中断データ：",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:7",
+   "jp": "クリアデータ",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:8",
+   "jp": "体験版セーブデータの説明",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:9",
+   "jp": "セーブデータを削除して、空き容量を確保しますか？",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:10",
+   "jp": "セーブを続けますか？",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:11",
+   "jp": "セーブを中止しますか？",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:12",
+   "jp": "ロードを中止しますか？",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:13",
+   "jp": "削除を中止しますか？",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:15",
+   "jp": "体験版セーブデータ",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:16",
+   "jp": "名前：",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:17",
+   "jp": "月",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:18",
+   "jp": "週",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:20",
+   "jp": "ＣＶＰ",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:21",
+   "jp": "ターン",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:22",
+   "jp": "信頼度[ea5e]：",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:23",
+   "jp": "総プレイ時間",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:25",
+   "jp": "雪乃 涼花",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:26",
+   "jp": "天珀 翠子",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:27",
+   "jp": "柴 美波",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:28",
+   "jp": "江賀 瀬利奈",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:29",
+   "jp": "夜月 アリア",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:30",
+   "jp": "呉尾 菜々",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:31",
+   "jp": "襟沢 英",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:32",
+   "jp": "河遠 史緒",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:33",
+   "jp": "前半",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:34",
+   "jp": "後半",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:35",
+   "jp": "クリア回数：",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:36",
+   "jp": "追加データの読込みに失敗しました。§追加データを確認して下さい。",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:37",
+   "jp": "追加データの認証に失敗しました。§もう一度ダウンロードしてください。",
+   "en": "",
+   "box": "system_utility.0"
+  },
+  {
+   "id": "bin:system_utility:0:38",
+   "jp": "追加データの読込みに失敗しました。§読込み中に記憶メディアが抜かれました。",
+   "en": "",
+   "box": "system_utility.0"
+  }
+ ]
+}

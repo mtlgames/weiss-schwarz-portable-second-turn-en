@@ -1,0 +1,139 @@
+{
+ "bins": [
+  "MENU/LIMITEDCHALLENGE/INTEGRATE.BXI"
+ ],
+ "entries": [
+  {
+   "id": "bin:limited_challenge:94:3",
+   "jp": "フェイト・テスタロッサ",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:4",
+   "jp": "長門有希",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:5",
+   "jp": "インデックス",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:6",
+   "jp": "能美クドリャフカ",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:7",
+   "jp": "遠坂凜",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:8",
+   "jp": "如月千早",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:9",
+   "jp": "コーデリア・グラウカ",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:10",
+   "jp": "ランカ・リー",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:11",
+   "jp": "高町なのは",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:12",
+   "jp": "涼宮ハルヒ",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:13",
+   "jp": "御坂美琴",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:14",
+   "jp": "立華かなで",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:15",
+   "jp": "セイバー",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:16",
+   "jp": "天海春香",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:17",
+   "jp": "シャーロック・シェリンフオード",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:18",
+   "jp": "シェリル・ノーム",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:19",
+   "jp": "[ea54]決定[ea55]戻る",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:20",
+   "jp": "やり直しになりますがよろしいですか？",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:21",
+   "jp": "はい",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:22",
+   "jp": "いいえ",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:23",
+   "jp": "？？？",
+   "en": "",
+   "box": "limited_challenge.94"
+  },
+  {
+   "id": "bin:limited_challenge:94:24",
+   "jp": "このキャラクターと対戦しますか？",
+   "en": "",
+   "box": "limited_challenge.94"
+  }
+ ]
+}

@@ -2,19 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Phases 0-3 done 2026-12-27.
-- **Done:** recon recorded in `docs/re/`. Readers/writers with byte-exact tests: BRH index and name hash, Lua 5.1, BIN
-  tables; unpacker; glyph font reader; graphics sheets. Debug tool `tools/debug/` (docs/re/scripts.md): 29 limited-mode
-  scenes from a cold boot with no save, plus a message viewer. Identity build (`tests/test_identity.py`): `brp.rebuild`
-  keeps unchanged entries' stored bytes, so no edits give the original archives and image; edited entries are
-  recompressed (proven to load). `build.py` still replaces nothing: fill `loose_edits()` / `archive_edits()`.
-- **Scope** (decisions.md D10): what a player of this disc reaches: limited menus, LIMITED CHALLENGE / SEPARATE, deck
-  edit, battles, cards (card text is in 1234 card images), system messages. Not the main-game story.
-- **Next (phase 4):** list the reachable scripts and filelists from LOGOLIMITED (fixes the extraction ranges), then
-  extract Lua constants, BIN tables, EBOOT and loose-file strings into `script/` with a roundtrip and coverage test
-  (docs/re/text.md). Set phase 4's check in status.json.
-- **Later:** add debug scenes for battle main/attack/level-up/refresh and the reward windows when phase 5 measures
-  their boxes. Battle scenes' random draws shift when load times change (docs/re/scripts.md, "Known limit").
+- **Phase:** 5. Engine spike and marker build, not started. Phases 0-4 done 2026-12-27.
+- **Done:** recon in `docs/re/`. Readers/writers with byte-exact tests (BRH/BRP, Lua 5.1, BIN tables, EBOOT strings).
+  Debug tool `tools/debug/` (docs/re/scripts.md): 29 limited-mode scenes from a cold boot, plus a message viewer.
+  Identity build. `tools/extract.py` -> `script/*.json`: 5373 strings, ~114k Japanese characters, of which the EBOOT
+  holds 88k (1203 cards' names, traits, flavor lines; effect text pieces). `build.py` still replaces nothing.
+- **Next (phase 5):**
+  1. Insertion: fill `loose_edits()` / `archive_edits()` from `script/` (BIN and Lua rebuild with longer strings;
+     `lua` entries list their places in `at`; `bin_*` files list theirs in `bins`; loose BIN files are not in FINAL).
+     EBOOT: patch within `slot` bytes or grow the data segment and repoint (platform-psp.md; `eboot.Elf.words` has
+     the pointers, `lui`/`addiu` references are not read yet), then re-sign with `pyeboot.sign`.
+  2. Marker build, font decision (text.md §Fonts: ASCII is wide), measure every box (`boxes` groups: the entries'
+     `box` field), `boxes.py` as the phase check. Add debug scenes for battle main/attack/level-up/refresh and the
+     reward windows. Battle scenes' random draws shift when load times change (docs/re/scripts.md, "Known limit").
+  3. Confirm how card effects match names and traits (entries with `dup`/`note`) and how effect pieces combine.
+- **For phase 6:** entries sharing a `dup` must get the same English (add that to the lint); `[xxxx]` tokens are
+  button icons and stay; copy the skill's `batches.py` to `tools/` with `NEWLINE = "§"`.
 - **Open bugs:** none.
 - **Waiting on the user** (not blocking):
   - This ISO is the limited-edition disc: it needs the main game's save and only plays the limited modes. The whole

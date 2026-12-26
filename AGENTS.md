@@ -8,6 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/wsp2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen --jobs 4` (all scenes, `tools/debug/scenes.tsv`), `run SCENE`, `view ID|"text"`; needs `pip install lupa`; never ask the user to play to a scene (docs/re/scripts.md)
+- Extract:  `python -X utf8 tools/extract.py` -> `script/*.json` (keeps English; ids and `dup` in its docstring, docs/re/text.md)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9, not written yet; never publish without the user)
 - Archives: `python -X utf8 tools/brp.py x work/iso/PSP_GAME/USRDIR/FILES work/final` (after `tools/skill.py iso9660.py x rom/wsp2.iso work/iso`)
 - Formats:  `tools/unpack.py` (-> `work/unpacked/`), `luac.py`, `bintbl.py`, `bfont.py`, `gfxsheet.py`

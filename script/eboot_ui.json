@@ -1,0 +1,964 @@
+{
+ "entries": [
+  {
+   "id": "eb:109998",
+   "jp": "記録メディアが見つかりません。\nインストールデータの読み込みを中止し\nＵＭＤ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 75
+  },
+  {
+   "id": "eb:1099e4",
+   "jp": "インストールデータが壊れています。\nデータインストールし直して下さい。\nインストールデータの読み込みを中止し\nＵＭＤ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 115
+  },
+  {
+   "id": "eb:109a58",
+   "jp": "インストールデータが見つかりません。\nインストールデータの読み込みを中止し\nＵＭＤ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 83
+  },
+  {
+   "id": "eb:109aac",
+   "jp": "インストールデータの読み込みに失敗しました。\nインストールデータの読み込みを中止し\nＵＭＤ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 91
+  },
+  {
+   "id": "eb:109b08",
+   "jp": "読み込みに切り替えます。\n\nデータインストール設定をOFFにしました。",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 71
+  },
+  {
+   "id": "eb:109e78",
+   "jp": "手札交換をしない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:109e8c",
+   "jp": "１枚以上手札交換する",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:109ea4",
+   "jp": "手札交換しない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 15
+  },
+  {
+   "id": "eb:109eb4",
+   "jp": "手札を全部交換する",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:109ec8",
+   "jp": "このクロックフェイズでカードを置く",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:109eec",
+   "jp": "このクロックフェイズでカードを置かない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:109f14",
+   "jp": "このメインフェイズ中はキャラを置かない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:109f3c",
+   "jp": "このメインフェイズ中に何かキャラを置く",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:109f64",
+   "jp": "このメインフェイズ中にイベントカードをプレイ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:109f94",
+   "jp": "このメインフェイズ中にイベントカードはプレイしない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:109fc8",
+   "jp": "このメインフェイズ中に２つ以上キャラを置く",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:109ff4",
+   "jp": "前列中央にキャラを置いてフェイズ終了",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:10a01c",
+   "jp": "前列左にキャラを置いてフェイズ終了",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:10a040",
+   "jp": "前列右にキャラを置いてフェイズ終了",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:10a064",
+   "jp": "なにか起動効果を使う",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:10a07c",
+   "jp": "起動効果を使わない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:10a090",
+   "jp": "なにか起動能力を使う",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:10a0a8",
+   "jp": "起動能力を使わない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:10a0bc",
+   "jp": "前列どこかにキャラを置いてフェイズ終了",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:10a0e4",
+   "jp": "後列どこかにキャラを置いてフェイズ終了",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:10a10c",
+   "jp": "クライマックスカードを置かない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:10a12c",
+   "jp": "クライマックスカードを置く",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 27
+  },
+  {
+   "id": "eb:10a148",
+   "jp": "クライマックスカードは置かない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:10a168",
+   "jp": "このアタックフェイズでは全部アタックする",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:10a194",
+   "jp": "このアタックフェイズで１ダメージ以上与える",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:10a1c0",
+   "jp": "このアタックフェイズに１回以上サイドアタックする",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:10a1f4",
+   "jp": "このアタックフェイズに１回以上フロントアタックする",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:10a228",
+   "jp": "このアタックフェイズではフロントアタックしない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:10a258",
+   "jp": "このアタックフェイズで相手キャラをリバースさせる",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:10a28c",
+   "jp": "このアタックフェイズではサイドアタックしない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:10a2bc",
+   "jp": "このアタックフェイズではフロントアタックのみする",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:10a2f0",
+   "jp": "このアタックフェイズで計３ダメージ以上与える",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:10a320",
+   "jp": "このアタックフェイズでダメージキャンセルされない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:10a354",
+   "jp": "このアタックフェイズで相手をレベルアップさせない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:10a388",
+   "jp": "このアタックフェイズで計４ダメージ以上与える",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:10a3b8",
+   "jp": "このアタックフェイズでトリガー効果を発生させる",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:10a3e8",
+   "jp": "カウンターor助太刀を使う",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 27
+  },
+  {
+   "id": "eb:10a404",
+   "jp": "カウンターor助太刀を使わない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:10a424",
+   "jp": "アンコールしないで",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:10a438",
+   "jp": "アンコールしよう",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:11caa4",
+   "jp": "バリアジャケットなのは",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:11cabc",
+   "jp": "ともだちに…なりたいんだ……",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:11caf4",
+   "jp": "無謀な封印フェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:11cb08",
+   "jp": "止まれ…止まれ…止まれ……っ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:122084",
+   "jp": "代わりの人形フェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:12209c",
+   "jp": "母さんの捜し物……§ジュエルシードは、ここにある……",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 55
+  },
+  {
+   "id": "eb:1220f0",
+   "jp": "対等のパートナー アルフ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:122108",
+   "jp": "ま、いざとなったら、§あたしがそいつらブチのめしちゃる……！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 63
+  },
+  {
+   "id": "eb:122164",
+   "jp": "もうひとりの魔法少女フェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:122184",
+   "jp": "今度は、手加減できないかもしれない",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:1221c4",
+   "jp": "失われた過去プレシア",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:1221dc",
+   "jp": "病気",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 7
+  },
+  {
+   "id": "eb:1221e4",
+   "jp": "取り戻すの………§こんなはずじゃなかった、世界のすべてを…！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 63
+  },
+  {
+   "id": "eb:122240",
+   "jp": "プレシア・テスタロッサ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:122258",
+   "jp": "手に入れてきて…母さんのために",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:122294",
+   "jp": "教育係リニス",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 15
+  },
+  {
+   "id": "eb:1222a4",
+   "jp": "お嬢様……お名前は？",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:1222d8",
+   "jp": "ひたすらに一途フェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:1222f0",
+   "jp": "だから…ほんとの自分をはじめるために……§いままでの自分を…終わらせよう！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 75
+  },
+  {
+   "id": "eb:122358",
+   "jp": "狼形態アルフ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 15
+  },
+  {
+   "id": "eb:122368",
+   "jp": "フェイトのジャマを……するなぁあああ！！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:1223b0",
+   "jp": "母を想うフェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:1223c4",
+   "jp": "勝つんだ……。§勝って、母さんのところに帰るんだ……！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 55
+  },
+  {
+   "id": "eb:122418",
+   "jp": "ファランクスシフト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:12242c",
+   "jp": "打ち……砕けェェッッ！！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 27
+  },
+  {
+   "id": "eb:122464",
+   "jp": "意地っ張りアリサ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:122478",
+   "jp": "別にいいわよ……大事な用事なんでしょ？",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:1224bc",
+   "jp": "自分の意思なのは",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:1224d0",
+   "jp": "レイジングハート、セット・アップ！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:122510",
+   "jp": "月村 すずか",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 11
+  },
+  {
+   "id": "eb:12251c",
+   "jp": "……なのはちゃん、今日もだめなんだよね？",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:122564",
+   "jp": "敏腕オペレータ エイミィ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:12257c",
+   "jp": "戦闘開始…かな",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 15
+  },
+  {
+   "id": "eb:1225a8",
+   "jp": "優しい少女すずか",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:1225bc",
+   "jp": "傷が痛むのかも…。§そっとしといてあげようか…？",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 51
+  },
+  {
+   "id": "eb:12260c",
+   "jp": "アリサ・バニングス",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:122620",
+   "jp": "遅いよ、なのは…！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:122650",
+   "jp": "時空管理局提督リンディ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:122668",
+   "jp": "終わりですよ……§次元震はわたしが押さえてます",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:1226b4",
+   "jp": "アースラの切り札クロノ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:1226cc",
+   "jp": "どんな魔法を使っても……§過去を取り戻すことなんか、できやしない…！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 71
+  },
+  {
+   "id": "eb:122730",
+   "jp": "信じた思い なのは",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:122744",
+   "jp": "二人でせーの、で、一気に封印！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:122780",
+   "jp": "全力全開なのは",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 15
+  },
+  {
+   "id": "eb:122790",
+   "jp": "はじめよう……§最初で最後の、本気の勝負！！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:1227dc",
+   "jp": "分け合う気持ち なのは＆フェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 31
+  },
+  {
+   "id": "eb:1227fc",
+   "jp": "フェイト・なのは「せーーーのっ！」",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:12283c",
+   "jp": "制服のなのは",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 15
+  },
+  {
+   "id": "eb:122868",
+   "jp": "フェレット形態ユーノ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:122880",
+   "jp": "それを手に……目を閉じて、心を澄ませて…",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:1228c8",
+   "jp": "魔法の資質なのは",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:1228dc",
+   "jp": "私に教えて……魔法の、上手な使い方！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:122920",
+   "jp": "結界魔導師ユーノ",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 19
+  },
+  {
+   "id": "eb:122934",
+   "jp": "なんで君たちはジュエルシードを集める！？§あれは危険なものなんだ！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 67
+  },
+  {
+   "id": "eb:122994",
+   "jp": "レイジングハート「Divine Buster」",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:1229d4",
+   "jp": "受けてみて…これが私の、全力全開ッッッ！！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:13d3e4",
+   "jp": "岸",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 3
+  },
+  {
+   "id": "eb:13d3e8",
+   "jp": "麻雄",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 7
+  },
+  {
+   "id": "eb:13d3fc",
+   "jp": "江賀さん",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 11
+  },
+  {
+   "id": "eb:13d408",
+   "jp": "瀬利奈",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:瀬利奈",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13d410",
+   "jp": "セリなん",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 11
+  },
+  {
+   "id": "eb:13d850",
+   "jp": "＃そのIDのメッセージはありません＃",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 35
+  },
+  {
+   "id": "eb:13d878",
+   "jp": "＃ページが見つかりません＃",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:13d8f0",
+   "jp": "＞ NOT FIND MATCHING...",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 23
+  },
+  {
+   "id": "eb:13df50",
+   "jp": "非難に耐えて、パラメータが上がった！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 39
+  },
+  {
+   "id": "eb:13df78",
+   "jp": "次は頑張らないと…。パラメータが上がった！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 43
+  },
+  {
+   "id": "eb:13dfa4",
+   "jp": "逆に励まされたような…。パラメータが上がった！",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 47
+  },
+  {
+   "id": "eb:13e130",
+   "jp": "ちょっぴり不思議 絵理",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:ちょっぴり不思議 絵理",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 23
+  },
+  {
+   "id": "eb:13e148",
+   "jp": "フェイト",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 11
+  },
+  {
+   "id": "eb:13e154",
+   "jp": "本",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:本",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 3
+  },
+  {
+   "id": "eb:13e158",
+   "jp": "魔法",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:魔法",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e160",
+   "jp": "音楽",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:音楽",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e168",
+   "jp": "サーヴァント",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:サーヴァント",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 15
+  },
+  {
+   "id": "eb:13e178",
+   "jp": "SOS団",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:SOS団",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e180",
+   "jp": "探偵",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:探偵",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e188",
+   "jp": "動物",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:動物",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e190",
+   "jp": "バジュラ",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:バジュラ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 11
+  },
+  {
+   "id": "eb:13e19c",
+   "jp": "“歌は祈命”シェリル",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:“歌は祈命”シェリル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 23
+  },
+  {
+   "id": "eb:13e1b4",
+   "jp": "シェリル",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:シェリル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 11
+  },
+  {
+   "id": "eb:13e1c0",
+   "jp": "ランカ",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:ランカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e7c0",
+   "jp": "なし",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:なし",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e7d4",
+   "jp": "☆射",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e7dc",
+   "jp": "☆戻",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 7
+  },
+  {
+   "id": "eb:13e7e4",
+   "jp": "溜",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:溜",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 3
+  },
+  {
+   "id": "eb:13e7e8",
+   "jp": "拾",
+   "en": "",
+   "box": "eboot.ui",
+   "slot": 3
+  },
+  {
+   "id": "eb:13e7ec",
+   "jp": "引",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:引",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 3
+  },
+  {
+   "id": "eb:13e7f0",
+   "jp": "宝",
+   "en": "",
+   "box": "eboot.ui",
+   "dup": "term:宝",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
+   "slot": 7
+  }
+ ]
+}

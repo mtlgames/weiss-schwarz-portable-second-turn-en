@@ -1,0 +1,61 @@
+{
+ "bins": [
+  "MENU/LIMITEDMENU/INTEGRATE.BXI"
+ ],
+ "entries": [
+  {
+   "id": "bin:limited_menu:28:3",
+   "jp": "８名のキャラクターと順に§ファイトします。§全てに勝利を収めたとき、§新たな扉が開かれるでしょう。",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:4",
+   "jp": "８名のさらなる強敵とファイト§していきます。§見事勝ち残ることができれば、§莫大な報酬があなたの手に。",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:5",
+   "jp": "一度勝利したことのある相手を§選び、１戦勝負ができます。§通算勝利数によって、報酬が§増加します。",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:6",
+   "jp": "デッキの編集ができます。§本編から持ち込んだデッキの§情報は上書きされます。",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:7",
+   "jp": "[ea54]決定[ea5c][ea5d]セーブ",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:8",
+   "jp": "セーブデータがありません＃この限定版をプレイするには＃本編のセーブデータが必要です",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:9",
+   "jp": "記録メディアが見つかりません＃この限定版をプレイするには＃本編のセーブデータが必要です",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:10",
+   "jp": "セーブデータが壊れています＃この限定版をプレイするには＃本編のセーブデータが必要です",
+   "en": "",
+   "box": "limited_menu.28"
+  },
+  {
+   "id": "bin:limited_menu:28:11",
+   "jp": "セーブデータの読み込みに失敗しました＃この限定版をプレイするには＃本編のセーブデータが必要です",
+   "en": "",
+   "box": "limited_menu.28"
+  }
+ ]
+}

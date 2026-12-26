@@ -1,0 +1,187 @@
+{
+ "bins": [
+  "MENU/NETWORKTRADE/INTEGRATE.BXI"
+ ],
+ "entries": [
+  {
+   "id": "bin:network_trade:227:3",
+   "jp": "…他",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:4",
+   "jp": "タイトル",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:5",
+   "jp": "カラー",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:6",
+   "jp": "種類",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:7",
+   "jp": "コスト",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:8",
+   "jp": "ソウル",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:9",
+   "jp": "能力",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:10",
+   "jp": "レア度",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:11",
+   "jp": "トリガー",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:12",
+   "jp": "カウンター",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:13",
+   "jp": "レベル",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:14",
+   "jp": "特徴",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:15",
+   "jp": "[ea58][ea59]カテゴリ切替[ea56]カテゴリクリア[ea57]検索クリア[ea5c][ea5d]検索開始",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:16",
+   "jp": "[ea58][ea59]選択切替[ea56]詳細[ea54]カード追加[ea55]カード除去[ea5c][ea5d]検索[ea5b][ea5a]終了",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:17",
+   "jp": "トレードをキャンセルして§通信を終了しますか？",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:18",
+   "jp": "はい",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:19",
+   "jp": "いいえ",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:20",
+   "jp": "[ea50][ea51]上下切替[ea56]詳細[ea54][ea5b][ea5a]決定[ea55]戻る",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:21",
+   "jp": "トレードを開始しますか？",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:22",
+   "jp": "相手の決定を待っています",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:23",
+   "jp": "トレードを終了しますか？",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:24",
+   "jp": "キャンセルされました§通信を終了します",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:25",
+   "jp": "終了",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:26",
+   "jp": "[ea54]決定[ea55]戻る",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:27",
+   "jp": "通信相手のプロフィールを§リストに登録しますか？",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:28",
+   "jp": "プロフィールを§新規登録しました",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:29",
+   "jp": "登録されている§プロフィールを更新しました",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:30",
+   "jp": "リストがいっぱいです§登録できませんでした",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:31",
+   "jp": "完了",
+   "en": "",
+   "box": "network_trade.227"
+  },
+  {
+   "id": "bin:network_trade:227:32",
+   "jp": "通信を切断しています",
+   "en": "",
+   "box": "network_trade.227"
+  }
+ ]
+}

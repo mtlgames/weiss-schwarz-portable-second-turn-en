@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import brp  # noqa: E402
+import disc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DISC = ROOT / "work/iso/PSP_GAME"
@@ -28,9 +29,8 @@ def gunzip(data):
 def eboot():
     path = ROOT / "work/re/eboot.elf"
     if not path.is_file():
-        import pyeboot
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(pyeboot.decrypt((DISC / "SYSDIR/EBOOT.BIN").read_bytes()))
+        path.write_bytes(disc.decrypt((DISC / "SYSDIR/EBOOT.BIN").read_bytes()))
     return path.read_bytes()
 
 

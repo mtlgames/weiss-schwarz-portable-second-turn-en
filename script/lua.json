@@ -1,0 +1,3212 @@
+{
+ "entries": [
+  {
+   "id": "lua:bd9fb01f",
+   "jp": "なし",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0 51",
+    "LUA/DECKEDIT.LUA 0 91",
+    "LUA/NETWORKTRADE.LUA 0 80"
+   ],
+   "dup": "term:なし",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7902f7bd",
+   "jp": "追加パワー：",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 44"
+   ]
+  },
+  {
+   "id": "lua:5c58914b",
+   "jp": "追加ソウル：",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 47"
+   ]
+  },
+  {
+   "id": "lua:1799aebd",
+   "jp": "追加レベル：",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 49"
+   ]
+  },
+  {
+   "id": "lua:93127ed7",
+   "jp": "追加特徴：",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 51"
+   ]
+  },
+  {
+   "id": "lua:033c75f0",
+   "jp": "追加能力：",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0.0 70"
+   ]
+  },
+  {
+   "id": "lua:ca02278f",
+   "jp": "－－－－",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/BATTLERESULT.LUA 0 129"
+   ]
+  },
+  {
+   "id": "lua:90c45630",
+   "jp": "パイロット",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/COSTCHALLENGE/COSTCHALLENGE0001.LUA 0 153",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0748.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0778.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0784.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0787.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0788.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0792.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0797.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0803.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 124",
+    "LUA/NETWORKTRADE.LUA 0 113"
+   ],
+   "dup": "term:パイロット",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:62bfed4e",
+   "jp": "アルカンシェル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0009.LUA 0 29"
+   ],
+   "dup": "term:アルカンシェル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:359bbdf9",
+   "jp": "動物",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0010.LUA 0 31",
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0027.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0022.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0053.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0060.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0063.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0160.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0200.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0236.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0246.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0555.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0625.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 174",
+    "LUA/NETWORKTRADE.LUA 0 163"
+   ],
+   "dup": "term:動物",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e8e2a5f0",
+   "jp": "応援",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0015.LUA 0 29"
+   ],
+   "dup": "term:応援",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:210488b5",
+   "jp": "衣装変更",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0016.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0154.LUA 0 45"
+   ],
+   "dup": "term:衣装変更",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:65f3f567",
+   "jp": "音楽",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0019.LUA 0 31",
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0025.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0122.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0136.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0140.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0141.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0147.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0163.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0165.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0168.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0174.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0176.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0179.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0180.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0181.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0195.LUA 0 44",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0198.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0223.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0459.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0738.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0739.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0748.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0749.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0758.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0767.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0770.LUA 0 151",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0814.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 144",
+    "LUA/NETWORKTRADE.LUA 0 133"
+   ],
+   "dup": "term:音楽",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:a19fa10e",
+   "jp": "プレゼント",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0021.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0154.LUA 0 47"
+   ],
+   "dup": "term:プレゼント",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9828359b",
+   "jp": "ある日の風景",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0022.LUA 0 150",
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0023.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0154.LUA 0 48"
+   ],
+   "dup": "term:ある日の風景",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:67093134",
+   "jp": "魔法",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0030.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0017.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0087.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0098.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0100.LUA 0 139",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0102.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0282.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0300.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0301.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0359.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0369.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0428.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0429.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0545.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0554.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0560.LUA 0 44",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0831.LUA 0 31",
+    "LUA/DECKEDIT.LUA 0 184",
+    "LUA/NETWORKTRADE.LUA 0 173"
+   ],
+   "dup": "term:魔法",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b4eb66ef",
+   "jp": "メカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0031.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0310.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0311.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0316.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0319.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0327.LUA 0 32",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0329.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0332.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0343.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0785.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 134",
+    "LUA/NETWORKTRADE.LUA 0 123"
+   ],
+   "dup": "term:メカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:37904b18",
+   "jp": "武器",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0033.LUA 0 29",
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0046.LUA 0 30",
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0057.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0026.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0061.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0309.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0343.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0344.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0610.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0614.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0621.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0639.LUA 0 32",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0641.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0642.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0650.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 180",
+    "LUA/NETWORKTRADE.LUA 0 169"
+   ],
+   "dup": "term:武器",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:272140c4",
+   "jp": "風紀委員",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0036.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0387.LUA 0 155",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0391.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0393.LUA 0 154",
+    "LUA/DECKEDIT.LUA 0 181",
+    "LUA/NETWORKTRADE.LUA 0 170"
+   ],
+   "dup": "term:風紀委員",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:106ef172",
+   "jp": "聖ジョージの聖域",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0037.LUA 0 29"
+   ],
+   "dup": "term:聖ジョージの聖域",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:783f0323",
+   "jp": "明るい親子 愛＆舞",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0038.LUA 0 149",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0433.LUA 0 29"
+   ],
+   "dup": "term:明るい親子 愛＆舞",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f5a5e126",
+   "jp": "団長",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0041.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0462.LUA 0 143",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0523.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 169",
+    "LUA/NETWORKTRADE.LUA 0 158"
+   ],
+   "dup": "term:団長",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:df7503fc",
+   "jp": "時間",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0042.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0483.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0511.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0512.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0514.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0527.LUA 0 149",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0674.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0676.LUA 0 125",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0677.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0678.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 155",
+    "LUA/NETWORKTRADE.LUA 0 144"
+   ],
+   "dup": "term:時間",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:54a4d021",
+   "jp": "フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0044.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0009.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0039.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0054.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0073.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0298.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0308.LUA 0 156",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0342.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0550.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0557.LUA 0 28"
+   ],
+   "dup": "term:フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:461c7958",
+   "jp": "サーヴァント",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0046.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0568.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0594.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 115",
+    "LUA/NETWORKTRADE.LUA 0 104"
+   ],
+   "dup": "term:サーヴァント",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:0817e83e",
+   "jp": "マスター",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0048.LUA 0 31",
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0055.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0570.LUA 0 33",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0571.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0586.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0605.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0644.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 130",
+    "LUA/NETWORKTRADE.LUA 0 119"
+   ],
+   "dup": "term:マスター",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:bc629bd2",
+   "jp": "探偵",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0051.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0603.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0637.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0685.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0688.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0689.LUA 0 149",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0690.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0691.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0694.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0701.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0706.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0708.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0714.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0718.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0722.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0727.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0730.LUA 0 149",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0733.LUA 0 150",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0735.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0737.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 168",
+    "LUA/NETWORKTRADE.LUA 0 157"
+   ],
+   "dup": "term:探偵",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e82add2e",
+   "jp": "SOS団",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0053.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0470.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0473.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0491.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0495.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0500.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0501.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0507.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0521.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0524.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0531.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0672.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0675.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0678.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0679.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0682.LUA 0 44",
+    "LUA/DECKEDIT.LUA 0 100",
+    "LUA/NETWORKTRADE.LUA 0 89"
+   ],
+   "dup": "term:SOS団",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:3daa568b",
+   "jp": "凛",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0054.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0563.LUA 0 39",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0564.LUA 0 146",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0615.LUA 0 155",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0628.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0668.LUA 0 155"
+   ],
+   "dup": "term:凛",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e72265c2",
+   "jp": "士郎",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0056.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0617.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0627.LUA 0 28"
+   ],
+   "dup": "term:士郎",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:842da7de",
+   "jp": "ノーザンクロス",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0058.LUA 0 29"
+   ],
+   "dup": "term:ノーザンクロス",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:0aba631b",
+   "jp": "カエル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0059.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0411.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0418.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0420.LUA 0 31",
+    "LUA/DECKEDIT.LUA 0 111",
+    "LUA/NETWORKTRADE.LUA 0 100"
+   ],
+   "dup": "term:カエル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:5c69ed05",
+   "jp": "死",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0060.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0199.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0207.LUA 0 44",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0224.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0233.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0234.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0249.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0250.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0252.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0258.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0261.LUA 0 143",
+    "LUA/DECKEDIT.LUA 0 154",
+    "LUA/NETWORKTRADE.LUA 0 143"
+   ],
+   "dup": "term:死",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:be97104d",
+   "jp": "王族",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/PAYCOST/PAYCOST0061.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0816.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 143",
+    "LUA/NETWORKTRADE.LUA 0 132"
+   ],
+   "dup": "term:王族",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:3f47431f",
+   "jp": "八神",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0007.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0109.LUA 0 32"
+   ],
+   "dup": "term:八神",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:85e31bbd",
+   "jp": "ソニックフォーム フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0008.LUA 0 36"
+   ],
+   "dup": "term:ソニックフォーム フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7efcb070",
+   "jp": "“八神家”シグナム",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0008.LUA 0 38",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0041.LUA 0 30"
+   ],
+   "dup": "term:“八神家”シグナム",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:5ee12e31",
+   "jp": "“八神家”はやて",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0015.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0097.LUA 0 36"
+   ],
+   "dup": "term:“八神家”はやて",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1667c1f2",
+   "jp": "使い魔",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0016.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0102.LUA 0 30",
+    "LUA/DECKEDIT.LUA 0 153",
+    "LUA/NETWORKTRADE.LUA 0 142"
+   ],
+   "dup": "term:使い魔",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d6893444",
+   "jp": "クローン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0022.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0042.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0364.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0365.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 113",
+    "LUA/NETWORKTRADE.LUA 0 102"
+   ],
+   "dup": "term:クローン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7852bce2",
+   "jp": "“雷光”フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0023.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0074.LUA 0 29"
+   ],
+   "dup": "term:“雷光”フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2a73df25",
+   "jp": "戯れるフェイト＆アルフ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0027.LUA 0 36"
+   ],
+   "dup": "term:戯れるフェイト＆アルフ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f2214ea6",
+   "jp": "祝福するなのは",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0032.LUA 0 29"
+   ],
+   "dup": "term:祝福するなのは",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:bc31697f",
+   "jp": "なのは",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0038.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0054.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0082.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0284.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0325.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0342.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0552.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0553.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0561.LUA 0 28"
+   ],
+   "dup": "term:なのは",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:08f21729",
+   "jp": "“強敵”シグナム",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0041.LUA 0 28"
+   ],
+   "dup": "term:“強敵”シグナム",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:903022b3",
+   "jp": "本",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0047.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0110.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0111.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0432.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0537.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 183",
+    "LUA/NETWORKTRADE.LUA 0 172"
+   ],
+   "dup": "term:本",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:c8556b00",
+   "jp": "“友達”アリサ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0049.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0050.LUA 0 29"
+   ],
+   "dup": "term:“友達”アリサ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:3f81c25a",
+   "jp": "未来を変える力 クロノ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0059.LUA 0 29"
+   ],
+   "dup": "term:未来を変える力 クロノ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8c99c878",
+   "jp": "仲良し四人組",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0062.LUA 0 36"
+   ],
+   "dup": "term:仲良し四人組",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:605256fd",
+   "jp": "“揺るぎ無い意志”なのは",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0077.LUA 0 36"
+   ],
+   "dup": "term:“揺るぎ無い意志”なのは",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e5406387",
+   "jp": "ヴィータ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0091.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0101.LUA 0 28"
+   ],
+   "dup": "term:ヴィータ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:dc1fa054",
+   "jp": "シグナム",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0099.LUA 0 28"
+   ],
+   "dup": "term:シグナム",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6673e853",
+   "jp": "マスター はやて",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0103.LUA 0 36"
+   ],
+   "dup": "term:マスター はやて",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e45a0ba9",
+   "jp": "はやて",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0106.LUA 0 32",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0114.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0341.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0342.LUA 0 31"
+   ],
+   "dup": "term:はやて",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:922618f4",
+   "jp": "仮面の戦士",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0112.LUA 0 36"
+   ],
+   "dup": "term:仮面の戦士",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:dc183bb1",
+   "jp": "一生懸命な雪歩",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0116.LUA 0 36"
+   ],
+   "dup": "term:一生懸命な雪歩",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:0a99ec3c",
+   "jp": "お茶",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0117.LUA 0 114",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0515.LUA 0 54",
+    "LUA/DECKEDIT.LUA 0 108",
+    "LUA/NETWORKTRADE.LUA 0 97"
+   ],
+   "dup": "term:お茶",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:c8060e65",
+   "jp": "双海 真美",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0118.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0139.LUA 0 100"
+   ],
+   "dup": "term:双海 真美",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:03614277",
+   "jp": "双海 亜美",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0120.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0139.LUA 0 29"
+   ],
+   "dup": "term:双海 亜美",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9d97b606",
+   "jp": "じゃじゃ馬お嬢様 伊織",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0121.LUA 0 36"
+   ],
+   "dup": "term:じゃじゃ馬お嬢様 伊織",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4dcd27a5",
+   "jp": "誘い上手な美希",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0123.LUA 0 36"
+   ],
+   "dup": "term:誘い上手な美希",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:a6ea8efa",
+   "jp": "お姫様 貴音",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0124.LUA 0 36"
+   ],
+   "dup": "term:お姫様 貴音",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4b5ceedb",
+   "jp": "オールマイティ律子",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0130.LUA 0 36"
+   ],
+   "dup": "term:オールマイティ律子",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:652612f3",
+   "jp": "マイペースあずさ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0132.LUA 0 36"
+   ],
+   "dup": "term:マイペースあずさ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f7dee8f4",
+   "jp": "ハイタッチやよい",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0133.LUA 0 28"
+   ],
+   "dup": "term:ハイタッチやよい",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6470cb6d",
+   "jp": "双子",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0138.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 167",
+    "LUA/NETWORKTRADE.LUA 0 156"
+   ],
+   "dup": "term:双子",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e1dd3533",
+   "jp": "寄り道",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0153.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0154.LUA 0 46"
+   ],
+   "dup": "term:寄り道",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9b10a4b7",
+   "jp": "動物大好き響",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0155.LUA 0 36"
+   ],
+   "dup": "term:動物大好き響",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:fde96bbb",
+   "jp": "愛",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0160.LUA 0 50",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0440.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0442.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0445.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0449.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0457.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0757.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 138",
+    "LUA/NETWORKTRADE.LUA 0 127"
+   ],
+   "dup": "term:愛",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e3566442",
+   "jp": "パワー全開やよい",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0164.LUA 0 29"
+   ],
+   "dup": "term:パワー全開やよい",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6b86b058",
+   "jp": "200％元気！やよい",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0167.LUA 0 36"
+   ],
+   "dup": "term:200％元気！やよい",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:01ccced7",
+   "jp": "パワフルガール真",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0171.LUA 0 36"
+   ],
+   "dup": "term:パワフルガール真",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e21b7bd8",
+   "jp": "歌への情熱 春香",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0172.LUA 0 36"
+   ],
+   "dup": "term:歌への情熱 春香",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f66ca8ec",
+   "jp": "水瀬 伊織",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0173.LUA 0 28"
+   ],
+   "dup": "term:水瀬 伊織",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2d4a13a9",
+   "jp": "歌の女神 千早",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0183.LUA 0 36"
+   ],
+   "dup": "term:歌の女神 千早",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e8055ce6",
+   "jp": "科学",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0203.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0222.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0267.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0274.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0275.LUA 0 31",
+    "LUA/DECKEDIT.LUA 0 146",
+    "LUA/NETWORKTRADE.LUA 0 135"
+   ],
+   "dup": "term:科学",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:01105cec",
+   "jp": "この世界からの卒業 ゆり",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0208.LUA 0 36"
+   ],
+   "dup": "term:この世界からの卒業 ゆり",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:5b0e7207",
+   "jp": "戦う理由 かなで",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0225.LUA 0 32",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0228.LUA 0 29"
+   ],
+   "dup": "term:戦う理由 かなで",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:90912f38",
+   "jp": "生徒会",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0226.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0538.LUA 0 30",
+    "LUA/DECKEDIT.LUA 0 164",
+    "LUA/NETWORKTRADE.LUA 0 153"
+   ],
+   "dup": "term:生徒会",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:51748f32",
+   "jp": "麦わら帽子のかなで",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0231.LUA 0 29"
+   ],
+   "dup": "term:麦わら帽子のかなで",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:06a207f8",
+   "jp": "クド",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0238.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0247.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0248.LUA 0 29"
+   ],
+   "dup": "term:クド",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1016b5a7",
+   "jp": "果てしない高さへの一歩 クド",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0239.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0242.LUA 0 36"
+   ],
+   "dup": "term:果てしない高さへの一歩 クド",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:baacd65c",
+   "jp": "椎菜",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0245.LUA 0 29"
+   ],
+   "dup": "term:椎菜",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:bab91fe3",
+   "jp": "過去を求める音無",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0257.LUA 0 29"
+   ],
+   "dup": "term:過去を求める音無",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:737c2e12",
+   "jp": "『星屑』 氷室",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0266.LUA 0 29"
+   ],
+   "dup": "term:『星屑』 氷室",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b1d58036",
+   "jp": "ご隠居 あーちゃん先輩",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0268.LUA 0 36"
+   ],
+   "dup": "term:ご隠居 あーちゃん先輩",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:54d628f0",
+   "jp": "スポーツ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0278.LUA 0 31",
+    "LUA/DECKEDIT.LUA 0 117",
+    "LUA/NETWORKTRADE.LUA 0 106"
+   ],
+   "dup": "term:スポーツ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8d0e8366",
+   "jp": "怪盗",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0279.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0742.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 147",
+    "LUA/NETWORKTRADE.LUA 0 136"
+   ],
+   "dup": "term:怪盗",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e0529bbd",
+   "jp": "エリオ・モンディアル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0287.LUA 0 28"
+   ],
+   "dup": "term:エリオ・モンディアル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4fc6dd12",
+   "jp": "スバル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0289.LUA 0 45"
+   ],
+   "dup": "term:スバル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6f8cd339",
+   "jp": "“エース・オブ・エース”なのは",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0291.LUA 0 28"
+   ],
+   "dup": "term:“エース・オブ・エース”なのは",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4bb19aa9",
+   "jp": "“真ソニックフォーム”フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0291.LUA 0 30"
+   ],
+   "dup": "term:“真ソニックフォーム”フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d7aba399",
+   "jp": "ユニゾン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0292.LUA 0 127",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0331.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 136",
+    "LUA/NETWORKTRADE.LUA 0 125"
+   ],
+   "dup": "term:ユニゾン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7f99e33b",
+   "jp": "竜",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0294.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0309.LUA 0 114",
+    "LUA/DECKEDIT.LUA 0 185",
+    "LUA/NETWORKTRADE.LUA 0 174"
+   ],
+   "dup": "term:竜",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b79e5670",
+   "jp": "エリオ＆キャロ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0295.LUA 0 29"
+   ],
+   "dup": "term:エリオ＆キャロ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:85226129",
+   "jp": "エリオ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0296.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0308.LUA 0 157"
+   ],
+   "dup": "term:エリオ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b34c712d",
+   "jp": "なのは＆フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0305.LUA 0 29"
+   ],
+   "dup": "term:なのは＆フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1d076e8b",
+   "jp": "ギンガ・ナカジマ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0315.LUA 0 29"
+   ],
+   "dup": "term:ギンガ・ナカジマ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2bd59b44",
+   "jp": "ゼスト・グランガイツ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0330.LUA 0 29"
+   ],
+   "dup": "term:ゼスト・グランガイツ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:37c2424a",
+   "jp": "“最後の夜天の主”はやて",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0345.LUA 0 29"
+   ],
+   "dup": "term:“最後の夜天の主”はやて",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:412aae50",
+   "jp": "超能力",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0363.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0364.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0365.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0368.LUA 0 31",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0373.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0379.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0386.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0389.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0390.LUA 0 44",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0401.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0415.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0416.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0424.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0527.LUA 0 151",
+    "LUA/DECKEDIT.LUA 0 172",
+    "LUA/NETWORKTRADE.LUA 0 161"
+   ],
+   "dup": "term:超能力",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e98df81d",
+   "jp": "“幻想殺し”当麻",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0374.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0381.LUA 0 29"
+   ],
+   "dup": "term:“幻想殺し”当麻",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7c6c0fe2",
+   "jp": "妹達",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0377.LUA 0 29"
+   ],
+   "dup": "term:妹達",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:473f9458",
+   "jp": "佐天",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0387.LUA 0 157"
+   ],
+   "dup": "term:佐天",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:44b77cb6",
+   "jp": "“風紀委員”初春",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0392.LUA 0 29"
+   ],
+   "dup": "term:“風紀委員”初春",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:aa834d35",
+   "jp": "記憶",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0394.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0396.LUA 0 29"
+   ],
+   "dup": "term:記憶",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:58136fa4",
+   "jp": "水着の初春",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0395.LUA 0 36"
+   ],
+   "dup": "term:水着の初春",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b220ce51",
+   "jp": "まゆげ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0399.LUA 0 114",
+    "LUA/DECKEDIT.LUA 0 132",
+    "LUA/NETWORKTRADE.LUA 0 121"
+   ],
+   "dup": "term:まゆげ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:96df976a",
+   "jp": "“超能力者”美琴",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0407.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0410.LUA 0 29"
+   ],
+   "dup": "term:“超能力者”美琴",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:55d92a6b",
+   "jp": "“聖人”神裂",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0425.LUA 0 36"
+   ],
+   "dup": "term:“聖人”神裂",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:66b7af0c",
+   "jp": "氷華＆インデックス",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0427.LUA 0 29"
+   ],
+   "dup": "term:氷華＆インデックス",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:be0368bf",
+   "jp": "涼",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0439.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0452.LUA 0 28"
+   ],
+   "dup": "term:涼",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:32015c42",
+   "jp": "アイドルとしての才能 愛",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0441.LUA 0 127",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0443.LUA 0 29"
+   ],
+   "dup": "term:アイドルとしての才能 愛",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:0117dc1c",
+   "jp": "舞",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0445.LUA 0 30"
+   ],
+   "dup": "term:舞",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:a4e3efdf",
+   "jp": "“とつげき豆タンク”愛",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0447.LUA 0 36"
+   ],
+   "dup": "term:“とつげき豆タンク”愛",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b42bacf3",
+   "jp": "受け継いだ夢 絵理",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0455.LUA 0 36"
+   ],
+   "dup": "term:受け継いだ夢 絵理",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:59046023",
+   "jp": "マルチアーティスト絵理",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0458.LUA 0 29"
+   ],
+   "dup": "term:マルチアーティスト絵理",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2c776864",
+   "jp": "トラブルガール ハルヒ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0461.LUA 0 36"
+   ],
+   "dup": "term:トラブルガール ハルヒ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:88d0b620",
+   "jp": "水着のハルヒ＆長門",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0464.LUA 0 36"
+   ],
+   "dup": "term:水着のハルヒ＆長門",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:924a2a9a",
+   "jp": "宇宙人",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0469.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0477.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0478.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0486.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0488.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0527.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0535.LUA 0 143",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0538.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0684.LUA 0 147",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0827.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 140",
+    "LUA/NETWORKTRADE.LUA 0 129"
+   ],
+   "dup": "term:宇宙人",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:76b0e408",
+   "jp": "“いつも”のハルヒ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0471.LUA 0 149",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0472.LUA 0 32"
+   ],
+   "dup": "term:“いつも”のハルヒ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:c2eaba59",
+   "jp": "異時間同位体 みくる＆みくる（大）",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0476.LUA 0 36"
+   ],
+   "dup": "term:異時間同位体 みくる＆みくる（大）",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9d27cab6",
+   "jp": "“いつも”のキョン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0481.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0494.LUA 0 36"
+   ],
+   "dup": "term:“いつも”のキョン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:57dc5395",
+   "jp": "キョン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0482.LUA 0 147"
+   ],
+   "dup": "term:キョン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d2030819",
+   "jp": "浴衣のキョン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0484.LUA 0 29"
+   ],
+   "dup": "term:浴衣のキョン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:13b32995",
+   "jp": "和服",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0485.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 187",
+    "LUA/NETWORKTRADE.LUA 0 176"
+   ],
+   "dup": "term:和服",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:99747f87",
+   "jp": "見えざる信頼関係 ハルヒ＆キョン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0490.LUA 0 149"
+   ],
+   "dup": "term:見えざる信頼関係 ハルヒ＆キョン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1400ec85",
+   "jp": "メイド",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0492.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0493.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0813.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 133",
+    "LUA/NETWORKTRADE.LUA 0 122"
+   ],
+   "dup": "term:メイド",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1e822d8a",
+   "jp": "ネコミミ みくる",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0510.LUA 0 29"
+   ],
+   "dup": "term:ネコミミ みくる",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:665afb91",
+   "jp": "未来から来たみくる",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0516.LUA 0 36"
+   ],
+   "dup": "term:未来から来たみくる",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6c40824c",
+   "jp": "ウェイトレスみくる",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0517.LUA 0 36"
+   ],
+   "dup": "term:ウェイトレスみくる",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f5e5684a",
+   "jp": "チャイナドレスの長門",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0534.LUA 0 36"
+   ],
+   "dup": "term:チャイナドレスの長門",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:074948bf",
+   "jp": "“スリーカード”トゥエンティ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 28"
+   ],
+   "dup": "term:“スリーカード”トゥエンティ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:df8a64aa",
+   "jp": "“スリーカード”ストーンリバー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 30"
+   ],
+   "dup": "term:“スリーカード”ストーンリバー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:64dd758b",
+   "jp": "“スリーカード”ラット",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 31"
+   ],
+   "dup": "term:“スリーカード”ラット",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:85d0ec88",
+   "jp": "母を想うフェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0542.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0544.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0551.LUA 0 28"
+   ],
+   "dup": "term:母を想うフェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:240c9da1",
+   "jp": "狼形態アルフ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0543.LUA 0 36"
+   ],
+   "dup": "term:狼形態アルフ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:ec551eb8",
+   "jp": "もうひとりの魔法少女フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0549.LUA 0 32"
+   ],
+   "dup": "term:もうひとりの魔法少女フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:778e7e10",
+   "jp": "紅茶好き コーデリア",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0558.LUA 0 29"
+   ],
+   "dup": "term:紅茶好き コーデリア",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1754cfe8",
+   "jp": "分け合う気持ち なのは＆フェイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0559.LUA 0 28"
+   ],
+   "dup": "term:分け合う気持ち なのは＆フェイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:209be42e",
+   "jp": "信じた思い なのは",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0562.LUA 0 36"
+   ],
+   "dup": "term:信じた思い なのは",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7e60ed01",
+   "jp": "衛宮 士郎",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0570.LUA 0 50"
+   ],
+   "dup": "term:衛宮 士郎",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:ac60ab94",
+   "jp": "水辺の王様セイバー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0573.LUA 0 36"
+   ],
+   "dup": "term:水辺の王様セイバー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:bcac210c",
+   "jp": "ライダー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0576.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0577.LUA 0 28"
+   ],
+   "dup": "term:ライダー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1e764706",
+   "jp": "水着の凛",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0584.LUA 0 29"
+   ],
+   "dup": "term:水着の凛",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f29d9d66",
+   "jp": "水着のライダー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0585.LUA 0 29"
+   ],
+   "dup": "term:水着のライダー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:55b16806",
+   "jp": "セイバー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0590.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0622.LUA 0 33",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0636.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0812.LUA 0 32"
+   ],
+   "dup": "term:セイバー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4d2140b0",
+   "jp": "月下の紅 凛＆アーチャー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0593.LUA 0 29"
+   ],
+   "dup": "term:月下の紅 凛＆アーチャー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:48c3a02d",
+   "jp": "破城槌 イリヤ＆バーサーカー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0597.LUA 0 29"
+   ],
+   "dup": "term:破城槌 イリヤ＆バーサーカー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:672f090c",
+   "jp": "臨戦態勢ライダー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0606.LUA 0 29"
+   ],
+   "dup": "term:臨戦態勢ライダー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:3aaa0f2f",
+   "jp": "桜",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0609.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0616.LUA 0 28"
+   ],
+   "dup": "term:桜",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2d9b142d",
+   "jp": "アーチャー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0611.LUA 0 28"
+   ],
+   "dup": "term:アーチャー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f63a0348",
+   "jp": "騎士王セイバー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0613.LUA 0 29"
+   ],
+   "dup": "term:騎士王セイバー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:ee924dad",
+   "jp": "ゴルゴンの末女ライダー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0626.LUA 0 144"
+   ],
+   "dup": "term:ゴルゴンの末女ライダー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:bed83619",
+   "jp": "黒き聖杯 桜",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0640.LUA 0 29"
+   ],
+   "dup": "term:黒き聖杯 桜",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8c8e069f",
+   "jp": "錬鉄の英霊アーチャー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0645.LUA 0 29"
+   ],
+   "dup": "term:錬鉄の英霊アーチャー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1de4bc07",
+   "jp": "凛＆アーチャー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0647.LUA 0 29"
+   ],
+   "dup": "term:凛＆アーチャー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:23745304",
+   "jp": "バーサーカー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0652.LUA 0 29"
+   ],
+   "dup": "term:バーサーカー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2a687ee7",
+   "jp": "先生",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0654.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 165",
+    "LUA/NETWORKTRADE.LUA 0 154"
+   ],
+   "dup": "term:先生",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:fa3ed1b0",
+   "jp": "小次郎",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0655.LUA 0 29"
+   ],
+   "dup": "term:小次郎",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:eb72552c",
+   "jp": "佐々木 小次郎",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0656.LUA 0 32"
+   ],
+   "dup": "term:佐々木 小次郎",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:34cf8583",
+   "jp": "葛木 宗一郎",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0660.LUA 0 29"
+   ],
+   "dup": "term:葛木 宗一郎",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b9b560ad",
+   "jp": "宗一郎＆キャスター",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0662.LUA 0 32"
+   ],
+   "dup": "term:宗一郎＆キャスター",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:430aad16",
+   "jp": "オデコ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0677.LUA 0 30",
+    "LUA/DECKEDIT.LUA 0 106",
+    "LUA/NETWORKTRADE.LUA 0 95"
+   ],
+   "dup": "term:オデコ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:aa23f111",
+   "jp": "お花見 ハルヒ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0680.LUA 0 36"
+   ],
+   "dup": "term:お花見 ハルヒ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9e194265",
+   "jp": "エンドレスエイト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0682.LUA 0 29"
+   ],
+   "dup": "term:エンドレスエイト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2ba25b55",
+   "jp": "けなげでひたむき シャロ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0686.LUA 0 29"
+   ],
+   "dup": "term:けなげでひたむき シャロ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9df539cd",
+   "jp": "ハロウィンナイト エリー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0698.LUA 0 36"
+   ],
+   "dup": "term:ハロウィンナイト エリー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9e34a98b",
+   "jp": "警察",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0700.LUA 0 154",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0703.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0723.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0725.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0729.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 151",
+    "LUA/NETWORKTRADE.LUA 0 140"
+   ],
+   "dup": "term:警察",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b474d5cf",
+   "jp": "ドジっ子探偵 シャロ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0702.LUA 0 36"
+   ],
+   "dup": "term:ドジっ子探偵 シャロ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d4ee77ac",
+   "jp": "怪盗 アルセーヌ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0704.LUA 0 36"
+   ],
+   "dup": "term:怪盗 アルセーヌ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:034397a2",
+   "jp": "ネコミミ ネロ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0712.LUA 0 36",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0713.LUA 0 29"
+   ],
+   "dup": "term:ネコミミ ネロ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:07f91154",
+   "jp": "恥ずかしがり屋 エリー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0721.LUA 0 29"
+   ],
+   "dup": "term:恥ずかしがり屋 エリー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e6afed34",
+   "jp": "シャロ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0731.LUA 0 31"
+   ],
+   "dup": "term:シャロ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f3f2dec0",
+   "jp": "頼れるお姉さん コーデリア",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0734.LUA 0 36"
+   ],
+   "dup": "term:頼れるお姉さん コーデリア",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b70201f3",
+   "jp": "バジュラ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0738.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0764.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0769.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 126",
+    "LUA/NETWORKTRADE.LUA 0 115"
+   ],
+   "dup": "term:バジュラ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6103735a",
+   "jp": "“歌は祈命”シェリル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0744.LUA 0 36"
+   ],
+   "dup": "term:“歌は祈命”シェリル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6334dd0a",
+   "jp": "シェリル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0745.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0772.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0773.LUA 0 28"
+   ],
+   "dup": "term:シェリル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4c06bf87",
+   "jp": "銀河の妖精 シェリル・ノーム",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0750.LUA 0 29"
+   ],
+   "dup": "term:銀河の妖精 シェリル・ノーム",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f4818d14",
+   "jp": "はじめてのCMソング ランカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0761.LUA 0 28"
+   ],
+   "dup": "term:はじめてのCMソング ランカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:b5a696f9",
+   "jp": "開拓重機 ランカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0761.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0763.LUA 0 36"
+   ],
+   "dup": "term:開拓重機 ランカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:3be28981",
+   "jp": "バジュラ（大）",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0762.LUA 0 29"
+   ],
+   "dup": "term:バジュラ（大）",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8dbeb1a6",
+   "jp": "“歌は魔法”ランカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0766.LUA 0 36"
+   ],
+   "dup": "term:“歌は魔法”ランカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:5e5dd0e2",
+   "jp": "超時空シンデレラ ランカ・リー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0768.LUA 0 29"
+   ],
+   "dup": "term:超時空シンデレラ ランカ・リー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:944eea54",
+   "jp": "ランカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0772.LUA 0 30",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0773.LUA 0 30"
+   ],
+   "dup": "term:ランカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cbd5f409",
+   "jp": "バジュラから逃げるアルト＆シェリル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0774.LUA 0 28"
+   ],
+   "dup": "term:バジュラから逃げるアルト＆シェリル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:be5816e1",
+   "jp": "至近距離 アルト＆ランカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0775.LUA 0 28"
+   ],
+   "dup": "term:至近距離 アルト＆ランカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:81245d1b",
+   "jp": "三角関係 アルト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0777.LUA 0 139",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0781.LUA 0 36"
+   ],
+   "dup": "term:三角関係 アルト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d770c6f4",
+   "jp": "VB-6ケーニッヒモンスター（カナリア機）",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0779.LUA 0 28"
+   ],
+   "dup": "term:VB-6ケーニッヒモンスター（カナリア機）",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:df609d1e",
+   "jp": "いつもの笑顔 クラン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0791.LUA 0 36"
+   ],
+   "dup": "term:いつもの笑顔 クラン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4571d0aa",
+   "jp": "悲しみに暮れるクラン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0793.LUA 0 28",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0794.LUA 0 29"
+   ],
+   "dup": "term:悲しみに暮れるクラン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:10b2341a",
+   "jp": "オズマ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0799.LUA 0 28"
+   ],
+   "dup": "term:オズマ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cc9df0b5",
+   "jp": "経験",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0801.LUA 0 29"
+   ],
+   "dup": "term:経験",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cfa7cff5",
+   "jp": "YF-29デュランダル（アルト機）",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0806.LUA 0 29"
+   ],
+   "dup": "term:YF-29デュランダル（アルト機）",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:10aa62c7",
+   "jp": "元気",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0815.LUA 0 99"
+   ],
+   "dup": "term:元気",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:c63e2b42",
+   "jp": "譜術",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0817.LUA 0 29",
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0820.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 179",
+    "LUA/NETWORKTRADE.LUA 0 168"
+   ],
+   "dup": "term:譜術",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1b653bc8",
+   "jp": "フォミクリー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0821.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 127",
+    "LUA/NETWORKTRADE.LUA 0 116"
+   ],
+   "dup": "term:フォミクリー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:5504a075",
+   "jp": "雨宮 リンドウ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0823.LUA 0 29"
+   ],
+   "dup": "term:雨宮 リンドウ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:2cd03977",
+   "jp": "神機",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0824.LUA 0 29",
+    "LUA/DECKEDIT.LUA 0 161",
+    "LUA/NETWORKTRADE.LUA 0 150"
+   ],
+   "dup": "term:神機",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cdf1f663",
+   "jp": "ワンダーモモ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0826.LUA 0 36"
+   ],
+   "dup": "term:ワンダーモモ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:dd77f012",
+   "jp": "ギル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0829.LUA 0 36"
+   ],
+   "dup": "term:ギル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:be1256d8",
+   "jp": "アラガミ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 101",
+    "LUA/NETWORKTRADE.LUA 0 90"
+   ],
+   "dup": "term:アラガミ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:ce1c48e5",
+   "jp": "ウェイトレス",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 102",
+    "LUA/NETWORKTRADE.LUA 0 91"
+   ],
+   "dup": "term:ウェイトレス",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f13e2e88",
+   "jp": "オカマ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 103",
+    "LUA/NETWORKTRADE.LUA 0 92"
+   ],
+   "dup": "term:オカマ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e7432f7e",
+   "jp": "オタク",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 104",
+    "LUA/NETWORKTRADE.LUA 0 93"
+   ],
+   "dup": "term:オタク",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8cec4d99",
+   "jp": "オッドアイ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 105",
+    "LUA/NETWORKTRADE.LUA 0 94"
+   ],
+   "dup": "term:オッドアイ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:efd9f0ee",
+   "jp": "お菓子",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 107",
+    "LUA/NETWORKTRADE.LUA 0 96"
+   ],
+   "dup": "term:お菓子",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:a4de1c27",
+   "jp": "お弁当",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 109",
+    "LUA/NETWORKTRADE.LUA 0 98"
+   ],
+   "dup": "term:お弁当",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:3aab8ec9",
+   "jp": "カードゲーム",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 110",
+    "LUA/NETWORKTRADE.LUA 0 99"
+   ],
+   "dup": "term:カードゲーム",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:eede4079",
+   "jp": "カメラ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 112",
+    "LUA/NETWORKTRADE.LUA 0 101"
+   ],
+   "dup": "term:カメラ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8fd2adfa",
+   "jp": "コック",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 114",
+    "LUA/NETWORKTRADE.LUA 0 103"
+   ],
+   "dup": "term:コック",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:ffac6665",
+   "jp": "スイカ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 116",
+    "LUA/NETWORKTRADE.LUA 0 105"
+   ],
+   "dup": "term:スイカ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:4b803ecd",
+   "jp": "タバコ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 118",
+    "LUA/NETWORKTRADE.LUA 0 107"
+   ],
+   "dup": "term:タバコ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:16c73e47",
+   "jp": "テレビ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 119",
+    "LUA/NETWORKTRADE.LUA 0 108"
+   ],
+   "dup": "term:テレビ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:060eb7c0",
+   "jp": "ドリル",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 120",
+    "LUA/NETWORKTRADE.LUA 0 109"
+   ],
+   "dup": "term:ドリル",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f6dc72cc",
+   "jp": "ドレス",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 121",
+    "LUA/NETWORKTRADE.LUA 0 110"
+   ],
+   "dup": "term:ドレス",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:dcc40e4a",
+   "jp": "ナルシスト",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 122",
+    "LUA/NETWORKTRADE.LUA 0 111"
+   ],
+   "dup": "term:ナルシスト",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e3259677",
+   "jp": "ネット",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 123",
+    "LUA/NETWORKTRADE.LUA 0 112"
+   ],
+   "dup": "term:ネット",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:fd778abc",
+   "jp": "パジャマ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 125",
+    "LUA/NETWORKTRADE.LUA 0 114"
+   ],
+   "dup": "term:パジャマ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:7fd3a002",
+   "jp": "ヘッドフォン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 128",
+    "LUA/NETWORKTRADE.LUA 0 117"
+   ],
+   "dup": "term:ヘッドフォン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:31342775",
+   "jp": "ホムンクルス",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 129",
+    "LUA/NETWORKTRADE.LUA 0 118"
+   ],
+   "dup": "term:ホムンクルス",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:6e6c9e68",
+   "jp": "マネージャー",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 131",
+    "LUA/NETWORKTRADE.LUA 0 120"
+   ],
+   "dup": "term:マネージャー",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:8af66d8c",
+   "jp": "メガネ",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 135",
+    "LUA/NETWORKTRADE.LUA 0 124"
+   ],
+   "dup": "term:メガネ",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:49cffd57",
+   "jp": "ラーメン",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 137",
+    "LUA/NETWORKTRADE.LUA 0 126"
+   ],
+   "dup": "term:ラーメン",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:209506e4",
+   "jp": "悪魔",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 139",
+    "LUA/NETWORKTRADE.LUA 0 128"
+   ],
+   "dup": "term:悪魔",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:fc77955d",
+   "jp": "影",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 141",
+    "LUA/NETWORKTRADE.LUA 0 130"
+   ],
+   "dup": "term:影",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:28af521a",
+   "jp": "炎",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 142",
+    "LUA/NETWORKTRADE.LUA 0 131"
+   ],
+   "dup": "term:炎",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cb30d4dd",
+   "jp": "仮面",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 145",
+    "LUA/NETWORKTRADE.LUA 0 134"
+   ],
+   "dup": "term:仮面",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:35e9b06d",
+   "jp": "改造",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 148",
+    "LUA/NETWORKTRADE.LUA 0 137"
+   ],
+   "dup": "term:改造",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:ecd0d33b",
+   "jp": "眼帯",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 149",
+    "LUA/NETWORKTRADE.LUA 0 138"
+   ],
+   "dup": "term:眼帯",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cc553d30",
+   "jp": "虚無",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 150",
+    "LUA/NETWORKTRADE.LUA 0 139"
+   ],
+   "dup": "term:虚無",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:1df122d2",
+   "jp": "傘",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 152",
+    "LUA/NETWORKTRADE.LUA 0 141"
+   ],
+   "dup": "term:傘",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:520e651c",
+   "jp": "執事",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 156",
+    "LUA/NETWORKTRADE.LUA 0 145"
+   ],
+   "dup": "term:執事",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:35e520cb",
+   "jp": "酒",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 157",
+    "LUA/NETWORKTRADE.LUA 0 146"
+   ],
+   "dup": "term:酒",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e11869a3",
+   "jp": "盾",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 158",
+    "LUA/NETWORKTRADE.LUA 0 147"
+   ],
+   "dup": "term:盾",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:17e8a9ba",
+   "jp": "女装",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 159",
+    "LUA/NETWORKTRADE.LUA 0 148"
+   ],
+   "dup": "term:女装",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:9ccfc54b",
+   "jp": "神",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 160",
+    "LUA/NETWORKTRADE.LUA 0 149"
+   ],
+   "dup": "term:神",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:60ba56e6",
+   "jp": "人形",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 162",
+    "LUA/NETWORKTRADE.LUA 0 151"
+   ],
+   "dup": "term:人形",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f103ef68",
+   "jp": "水着",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 163",
+    "LUA/NETWORKTRADE.LUA 0 152"
+   ],
+   "dup": "term:水着",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:75c6e23f",
+   "jp": "扇子",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 166",
+    "LUA/NETWORKTRADE.LUA 0 155"
+   ],
+   "dup": "term:扇子",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:55f3dc38",
+   "jp": "男装",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 170",
+    "LUA/NETWORKTRADE.LUA 0 159"
+   ],
+   "dup": "term:男装",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:cc902f16",
+   "jp": "虫",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 171",
+    "LUA/NETWORKTRADE.LUA 0 160"
+   ],
+   "dup": "term:虫",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:f1dc5c99",
+   "jp": "天使",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 173",
+    "LUA/NETWORKTRADE.LUA 0 162"
+   ],
+   "dup": "term:天使",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d92113ac",
+   "jp": "八重歯",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 175",
+    "LUA/NETWORKTRADE.LUA 0 164"
+   ],
+   "dup": "term:八重歯",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:09228f8b",
+   "jp": "鉢巻",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 176",
+    "LUA/NETWORKTRADE.LUA 0 165"
+   ],
+   "dup": "term:鉢巻",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:d866f93e",
+   "jp": "秘書",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 177",
+    "LUA/NETWORKTRADE.LUA 0 166"
+   ],
+   "dup": "term:秘書",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:c3f2e40a",
+   "jp": "病気",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 178",
+    "LUA/NETWORKTRADE.LUA 0 167"
+   ]
+  },
+  {
+   "id": "lua:d1686295",
+   "jp": "宝石",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 182",
+    "LUA/NETWORKTRADE.LUA 0 171"
+   ],
+   "dup": "term:宝石",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:c6043efa",
+   "jp": "錬金術",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 186",
+    "LUA/NETWORKTRADE.LUA 0 175"
+   ],
+   "dup": "term:錬金術",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:fd91ba61",
+   "jp": "巫女",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 188",
+    "LUA/NETWORKTRADE.LUA 0 177"
+   ],
+   "dup": "term:巫女",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:eb739d55",
+   "jp": "☆射",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 94",
+    "LUA/NETWORKTRADE.LUA 0 83"
+   ]
+  },
+  {
+   "id": "lua:dfa3f1ae",
+   "jp": "☆戻",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 95",
+    "LUA/NETWORKTRADE.LUA 0 84"
+   ]
+  },
+  {
+   "id": "lua:7015f8f8",
+   "jp": "引",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 96",
+    "LUA/NETWORKTRADE.LUA 0 85"
+   ],
+   "dup": "term:引",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:175e6d02",
+   "jp": "拾",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 97",
+    "LUA/NETWORKTRADE.LUA 0 86"
+   ]
+  },
+  {
+   "id": "lua:8ce20318",
+   "jp": "宝",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 98",
+    "LUA/NETWORKTRADE.LUA 0 87"
+   ],
+   "dup": "term:宝",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  },
+  {
+   "id": "lua:e5b2e2e1",
+   "jp": "溜",
+   "en": "",
+   "box": "lua",
+   "at": [
+    "LUA/DECKEDIT.LUA 0 99",
+    "LUA/NETWORKTRADE.LUA 0 88"
+   ],
+   "dup": "term:溜",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "bins": [
+  "DATABASE/DATAINSTALLINFO/INTEGRATE.BXI"
+ ],
+ "entries": [
+  {
+   "id": "bin:datainstall:1:3",
+   "jp": "ヴァイスシュヴァルツ ポータブル",
+   "en": "",
+   "box": "datainstall.1"
+  },
+  {
+   "id": "bin:datainstall:1:4",
+   "jp": "インストールデータ",
+   "en": "",
+   "box": "datainstall.1"
+  },
+  {
+   "id": "bin:datainstall:1:5",
+   "jp": "ヴァイスシュヴァルツ ポータブルの§インストールデータです。",
+   "en": "",
+   "box": "datainstall.1"
+  },
+  {
+   "id": "bin:datainstall:1:6",
+   "jp": "インストールに失敗しました。§記憶メディアの空き容量が不足しています。§　§データインストールには§約700MB以上の空き容量が必要です。",
+   "en": "",
+   "box": "datainstall.1"
+  }
+ ]
+}
