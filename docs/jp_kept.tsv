@@ -1,0 +1,18 @@
+place	text	reason
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.BXI 276:27	－－	two full-width dashes standing for no value: a sign, no words
+MENU/LIMITEDCHALLENGE/INTEGRATE.BXI 94:23	？？？	full-width question marks for an unknown rival: a sign, no words
+MENU/LIMITEDSEPARATE/INTEGRATE.BXI 102:23	？？？	full-width question marks for an unknown rival: a sign, no words
+SYSTEM/UTILITY/INTEGRATE.BXI 0:20	ＣＶＰ	already Latin letters (full-width), nothing to translate
+SYSTEM/UTILITYS/INTEGRATE.BXI 0:20	ＣＶＰ	already Latin letters (full-width), nothing to translate
+SYSTEM/UTILITYL/INTEGRATE.BXI 0:20	ＣＶＰ	already Latin letters (full-width), nothing to translate
+LUA/BATTLERESULT.LUA 0 129	－－－－	full-width dashes standing for no value: a sign, no words
+eb:10c124	…………………[ea4f]	flavor line of dots and a heart icon: no words
+eb:1135c0	ＷＡＳ	card name already in Latin letters (full-width)
+eb:114394	Salvere000！	flavor line already in Latin letters, one full-width sign
+eb:119508	…	flavor line that is an ellipsis: no words
+eb:11ebfc	Es laβt frei. ElieSalve――――！	flavor line already in German and Latin letters, full-width signs
+eb:123c80	"ＫＩＳＳＹ"	flavor line already in Latin letters (full-width)
+eb:123f08	ＳＡＶＥ　ＭＥ，§Ｍｒ．GIL!!	flavor line already in English (full-width letters)
+eb:123fdc	ＤＩＥ　ＹＯＵ§ＥＶＩＬ§ＤＲＵＡＧＡ!!	flavor line already in English (full-width letters)
+eb:124034	Ｈｅｈ．Ｈｅｈ．Ｈｅｈ…	flavor line already in English (full-width letters)
+eb:1240b8	YOU ZAPPED TO…	flavor line already in English, ending in an ellipsis

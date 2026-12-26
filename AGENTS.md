@@ -7,8 +7,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Build:    `python -X utf8 build.py` -> build/wsp2_en.iso (checks the dump against `rom.sha1` first)
 - Marker:   `python -X utf8 build.py --marker` -> build/wsp2_marker.iso, every string shows its tag (`work/marker.tsv`)
 - Width:    `python -X utf8 tools/textboxes.py check` (box and pixel gate; `list` = every box with its size; docs/re/text.md §Boxes)
-- Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
-- Writes:   `python -X utf8 tools/writes.py check` (the built image differs from the original only where the sources say)
+- Check:    `python -X utf8 tools/check.py` (tests + lint + a fresh temporary build and its image check, ~3 min; the pre-commit hook runs this)
+- Writes:   `python -X utf8 tools/writes.py check` (every translation and picture is in the image, nothing else differs, leftover Japanese has a reason: `docs/jp_kept.tsv`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/wsp2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen --jobs 4` (all scenes, `tools/debug/scenes.tsv`), `run SCENE`, `view ID|"text"`; needs `pip install lupa`; never ask the user to play to a scene (docs/re/scripts.md)
 - Extract:  `python -X utf8 tools/extract.py` -> `script/*.json` (keeps English; ids and `dup` in its docstring, docs/re/text.md)

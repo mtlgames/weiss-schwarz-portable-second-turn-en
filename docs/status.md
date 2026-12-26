@@ -11,9 +11,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   climax movies (`tools/pmf.py`), series logos (D17). What stays Japanese and why: `gfx/scope.tsv`, D10, D14, D17, D18.
   The review gate needs a result in `script/review/` for each of the 4675 texts and 245 pictures as they are now (pictures
   by their drawn pixels, cards with all their text); after any change run `tools/review.py run`.
-  `tools/check.py` = tests, text lint, reachability gate (`tools/reach.py`), width gate, review gate, graphics gates. All 43
-  scenes were looked at in the English build, and the first turns of a battle in each of the 12 skins.
-  `tools/writes.py check` compares the built image with the original: only what the sources name has changed.
+  `tools/check.py` = tests, text lint, reachability gate (`tools/reach.py`), width gate, review gate, graphics gates, then
+  a fresh temporary build checked by `tools/writes.py` (about 3 minutes). All 43 scenes were looked at in the English
+  build, and the first turns of a battle in each of the 12 skins.
+  `tools/writes.py check` holds the image to the sources: every translated slot and redrawn picture, edited files and
+  archive whole, the ISO layout byte for byte, the EBOOT's disjoint writes in permitted places, and no Japanese in the
+  built text or program without a reason (`tools/leftover.py`, `docs/jp_kept.tsv`). The phase 7 review's four Important
+  findings are fixed this way.
+- **Left from the phase 7 review (minor, not fixed):** `bin:deckselect:300:46` "Temp: " is stored 2 px wider than its
+  39 px budget (the combination fits the 159 px box); the honorific lint is not configured (D1); no test covers branches
+  into the overwritten ability code (`0x1BE18`, bypassed by the new jump at `0x1BDE8`).
 - **Next (phase 8):** record new proof thumbnails for the scenes from the English build (`warp.py regen --update`; the
   phase 2 check compares with a loose tolerance and still passes), then tour every scene and have the visual-QA verdicts
   written by codex (`$SKILL/scripts/vqa.py` or `review_agent.py`), and set phase 8's `check` in `docs/status.json` to

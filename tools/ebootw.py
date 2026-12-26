@@ -1,5 +1,8 @@
 """ebootw.py: write English into the plain EBOOT ELF, patch its code, re-sign it (docs/re/text.md §EBOOT).
 
+Every write goes into Writer.log once: writes may not overlap. A pool of released slots is assembled in a buffer of its
+own and logged with its final bytes by finish().
+
 Strings: every text string is reached only through its start address, from pointer words (R_MIPS_32) or lui/addiu pairs
 (tests/test_insert.py). A replaced string gives its slot to a pool; new strings take the pool first, then a blob behind
 .bss (the data segment gets file bytes for .bss and the blob; sections and relocations move back in the file).
@@ -10,6 +13,7 @@ card searches compare them (0x660D8), nothing draws them any more.
 
 Line breaks: the text renderer keeps a run of digits on one line (0x134D4-0x134F4). The run is widened to every
 character from "!" to "~", so English breaks at spaces."""
+import bisect
 import struct
 import tempfile
 from pathlib import Path
@@ -50,7 +54,9 @@ class Writer:
         self.data = bytearray(data)
         self.log = []                    # (file offset, original bytes, new bytes, what)
         self.blob = bytearray()
-        self.free = []                   # [start, end) link addresses of the pool
+        self.free = []                   # [next free, end, pool start] link addresses
+        self.pools = {}                  # pool start -> its bytes, written by finish()
+        self.spans = []                  # sorted (start, end) file offsets written
         self.known = {}                  # bytes -> address
         self.pointers = {}               # target -> pointer word addresses
         for at, target in self.elf.words.items():
@@ -64,6 +70,13 @@ class Writer:
         before = self.orig[off:off + len(new)]
         if old is not None and before != old:
             raise ValueError(f"{what}: {address:#x} holds {before.hex()}, expected {old.hex()}")
+        end = off + len(new)
+        k = bisect.bisect_left(self.spans, (off, end))
+        if k < len(self.spans) and self.spans[k] == (off, end) and self.data[off:end] == new:
+            return                       # the same write again: a lui that two low halves share
+        if k and self.spans[k - 1][1] > off or k < len(self.spans) and self.spans[k][0] < end:
+            raise ValueError(f"{what}: {address:#x} is written twice")
+        self.spans.insert(k, (off, end))
         self.log.append((off, before, bytes(new), what))
         self.data[off:off + len(new)] = new
 
@@ -82,9 +95,13 @@ class Writer:
                 merged[-1][1] = max(end, merged[-1][1])
             else:
                 merged.append([start, end])
-        self.free = merged
-        for start, end in merged:        # nothing Japanese stays behind in the slots
-            self.put(start, bytes(end - start), "pool")
+        self.free = [[start, end, start] for start, end in merged]
+        self.pools = {start: bytearray(end - start) for start, end in merged}   # nothing Japanese stays in the slots
+
+    def flush(self):
+        for start, data in sorted(self.pools.items()):
+            self.put(start, data, "pool")
+        self.pools, self.free = {}, []
 
     def place(self, raw):
         """The address of the string raw, stored once."""
@@ -93,9 +110,9 @@ class Writer:
         need = (len(raw) + 4) // 4 * 4
         best = min((r for r in self.free if r[1] - r[0] >= need), key=lambda r: r[1] - r[0], default=None)
         if best:
-            at = best[0]
+            at, _, start = best
             best[0] += need
-            self.put(at, raw + b"\0", "string")
+            self.pools[start][at - start:at - start + len(raw)] = raw
         else:
             at = self.blob_at + len(self.blob)
             self.blob += raw.ljust(need, b"\0")
@@ -197,6 +214,7 @@ class Writer:
     def finish(self):
         if len(self.blob) > BLOB_MAX:
             raise ValueError(f"{len(self.blob)} bytes of new strings, limit {BLOB_MAX}")
+        self.flush()
         return grow(bytes(self.data), self.blob_at, bytes(self.blob)) if self.blob else bytes(self.data)
 
 
