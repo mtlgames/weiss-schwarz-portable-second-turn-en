@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+36fab0a9ddf077e46fc9a79a7b8f61baf3ba6625  rom/wsp2.iso

@@ -1,0 +1,16 @@
+# Cold boot to the title screen, fresh memstick (no save data).
+300 -          # copyright warning
+10 start       # skip logos
+90 -
+10 start
+90 -
+10 circle
+90 -
+10 start
+90 -
+10 start
+90 -
+10 start
+90 -
+10 start
+400 -          # title + "no save data: this limited edition needs the main game's save" box
