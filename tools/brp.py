@@ -21,6 +21,26 @@ def index(brh):
     return list(zip(w[:n], w[n:2 * n], w[2 * n:3 * n], w[3 * n:]))
 
 
+def _table():
+    for i in range(256):
+        c = i << 24
+        for _ in range(8):
+            c = ((c << 1) ^ 0x04C11DB7 if c & 0x80000000 else c << 1) & 0xFFFFFFFF
+        yield c
+
+
+_CRC = tuple(_table())
+
+
+def name_hash(name):
+    """The index key of a path such as b'LUA/CORESTART.LUA': CRC-32, MSB first, poly 04C11DB7, init 0, inverted
+    (EBOOT 0001a738). Case matters; the game uses upper case."""
+    c = 0
+    for b in name:
+        c = ((c << 8) & 0xFFFFFFFF) ^ _CRC[(c >> 24) ^ b]
+    return c ^ 0xFFFFFFFF
+
+
 def ext(data):
     if data[:4] == b"\x1bLua":
         return "lua"

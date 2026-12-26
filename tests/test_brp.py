@@ -18,6 +18,11 @@ class Index(unittest.TestCase):
         with self.assertRaises(ValueError):
             brp.index(raw[:-4])
 
+    def test_name_hash(self):
+        # keys present in the FINAL index for paths the EBOOT and scripts name
+        self.assertEqual(brp.name_hash(b"LUA/CORESTART.LUA"), 0x884C7C39)
+        self.assertEqual(brp.name_hash(b"LOGO.BXI"), 0xB6FA87D9)
+
     @unittest.skipUnless(ISO.is_file(), "no ROM")
     def test_disc_archives(self):
         with open(ISO, "rb") as f:
