@@ -6,8 +6,8 @@ All game text is Shift-JIS (cp932). No pointer tables to patch in data files: bo
 - **verified** (the DECKEDIT help line reads with a button before each label; `tests/test_extract.py`): codes
   0xEA40-0xEA9E, the unused end of JIS level 2, are redrawn as PSP buttons and ability icons. In `script/` they are
   tokens like `[ea54]`, kept as they are.
-- Line breaks: `§` in BIN and EBOOT card text, `\n` in Lua and engine messages. `＃` in BIN tables: **guess** page
-  break. `<主人公名前>` etc.: name placeholders.
+- Line breaks: `§` in BIN and EBOOT card text, `\n` in Lua and engine messages. `＃` in BIN tables: next line
+  of a dialog (§Boxes). `鹽` and `鸛` in Lua: color codes. `<主人公名前>` etc.: name placeholders.
 
 ## Lua scripts (`tools/luac.py`)
 - **verified** (`tests/test_luac.py`: all 2040 archive scripts and the 3 loose ones rebuild byte for byte): compiled
@@ -29,14 +29,24 @@ All game text is Shift-JIS (cp932). No pointer tables to patch in data files: bo
 - **verified**: `pyeboot.decrypt(in path, out path)` gives the plain ELF (1923329 bytes), same size as BOOT.BIN.
 - **verified** (tests): every Japanese string sits at link addresses 0x109940-0x13EF40 (file offset = address + 0xC0).
   Outside it, kana bytes occur only in two cp932 code tables. No UTF-8 or UTF-16 Japanese.
-- **verified** (relocations followed): the card database is here, 1203 records of 15 words from 0x149588: id, number,
-  name, rarity, type, color, two traits, flavor line, 6 data words. Card names, traits and flavor lines are strings,
-  not only pictures.
-- **verified** (relocations): 0x160BE8-0x162054 is a table of 1307 pointers to the pieces (timing, cost, effect)
-  card effect text is composed from. **guess**: ability records before it pick the pieces by number (phase 5/6).
-- A string is found by scanning the range, not by its pointers: some are reached by `lui`/`addiu` only. Those equal
-  to part of a card name or trait (`フェイト`, `魔法`, `ランカ`) are what effects **guess** match on by substring: they
-  carry `dup` and a note.
+- **verified** (relocations followed): the card database is here, 1232 records of 15 words from 0x149588: id, number,
+  name, rarity, type, color, two traits, flavor line, data; four ability record numbers (i16) at +0x2C.
+- **verified** (played with replaced texts): ability records are at 0x15B648, 20 bytes each. The original joins up to 11
+  numbered pieces per ability (function 0x1BDE8, pointer table 0x160BE8-0x162054). The build replaces that function: it
+  returns one whole string per record, so `script/eboot_abilities.json` holds whole sentences (`ebootw.ability_code`).
+- Strings are reached from pointer words or `lui`/`addiu` pairs. The relocation table groups the pairs, not the order of
+  the code: a `lui` in a branch delay slot belongs to another path (`ebootw.code_pairs`). Never overwrite a relocated
+  word such as a `jal`: the loader adds the load address to whatever is there.
+- **verified** (freeze reproduced and fixed): the game joins a card's abilities in a 512-byte buffer at link address
+  0x270B20 without checking the length; 600 bytes in starts the table its name hashing uses, and overwriting that stops
+  every script (battle hangs at the first draw, the emulator logs nothing). The longest Japanese card needs 548 bytes.
+  The build moves the buffer to 4096 bytes (`ebootw.join_buffer`).
+- Every string the scripts touch is interned in a 1 MB heap (0x30DE4; 256 buckets at 0x16C7FC): about 310 KB used in a
+  battle. The build may add up to 512 KB to the EBOOT (`BLOB_MAX`); 640 KB of padding played without trouble.
+- **verified** (code and scripts): the game compares names and traits as strings, also by substring (`フェイト` in a card
+  name). For every match term T and name or trait N, `T_en in N_en` must hold exactly when `T_jp in N_jp` does. Terms:
+  Lua constants (`EXTRACTION`, `ADDDISTINCTION`, `ADDCARDNAME`, `searchtable`), EBOOT strings from 0x13E130 and
+  0x13E7C0, and BIN battlefield table 245 (`CHECKTEXTSTRING`). Entries that must stay equal share a `dup`.
 
 ## Scope of `script/` (decisions.md D10)
 `tools/extract.py` lists it: the BIN files of the limited menus, battle, deck edit, network and system; the Lua
@@ -51,6 +61,24 @@ FRP, GIM, GMO and AT3 files hold no text strings (kana byte runs in them are pix
   u32 width*height, u32 first pixel, 0), then 8-bit pixels (values 0..15). Width is per glyph, all 94 ASCII present
   (i 5-8, a 9-11, W 14, space 6).
 - Five fonts: FONTDEFAULT and STORY1 (2626 glyphs), STORY2 and BATTLE2 (4496), BATTLE1 (1293); FONTNUMBER is a GIM.
-- **guess**: the game advances by the entry's width (proportional); confirm with a marker build. ASCII is wide for
-  English, so phase 5 should regenerate the Latin glyphs narrower.
+- **verified** (marker build): the game advances by the entry's width, so text is proportional without a patch. The build
+  redraws ASCII narrower in FONTDEFAULT (M PLUS 1p) and FONTSTORY2 (Roboto Condensed), the two the reachable screens
+  use; everything else in them stays (`bfont.latin`, docs/fonts.md).
 - Card names, rules text and flavor lines are also drawn into the card images (graphics.md): both need English.
+
+## Boxes (`tools/textboxes.py`, `docs/boxes.tsv`)
+- Every box is a FONTINFO record in a layout table (`tools/boxinfo.py` lists them): WIDTH, HEIGHT, glyph set, ALIGN, and
+  TURNDOWN when it wraps by itself. `textboxes.BOXES` names the records each group is drawn with; `docs/boxes.tsv` has
+  the measured width and a shot of each (the marker text ends in "|" on the last pixel that fits).
+- **verified**: a line exactly as wide as the box loses its last glyph, so the limit is width - 1.
+- **verified**: the original breaks lines anywhere except before closing punctuation and inside digits. The build widens
+  the digit rule to all printable ASCII and lets a space overflow, so English breaks at spaces (`ebootw.WRAP`). A single
+  word wider than its box is not drawn at all.
+- Line breaks: `§` and newline; `＃` splits a dialog message into its three one-line boxes.
+- **Card names**: the battle side panel runs off the screen after 213 px (about 28 letters; 20 Japanese names are cut
+  there too); every other place shows 255 px. Names between the two are a warning, not an error, in `textboxes.py check`.
+- The side panel in battle shows the first 7 lines of the rules text and cuts the rest, as the original does; triangle
+  opens all of it (9 lines of 479 px, climax cards 11 of 383 px).
+- One string can serve several message ids and boxes; the narrowest counts.
+- `textboxes.UNUSED` are strings no player of this disc sees (main game, network). The partner's request text (message
+  358) is set in every battle, but the limited modes only ever show the rival's portrait there, without text.

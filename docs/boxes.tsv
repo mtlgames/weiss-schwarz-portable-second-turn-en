@@ -1,0 +1,36 @@
+# Every text box, measured in the marker build (docs/re/text.md §Boxes). tools/textboxes.py check compares them with
+# the layout records and measures the English in pixels. The marker text ends in "|" on the last pixel that fits.
+# group	wrap	line_max	shot	note
+menu.help	px	207	docs/boxes/menu_help_super.png	4 lines
+menu.keys	px	456	docs/boxes/menu_help_super.png	the icons and all labels together
+menu.dialog	px	287	docs/boxes/message_nosave.png	three boxes of one line
+menu.rival	px	239	docs/boxes/separate_select.png	one line
+setup.help	px	448	docs/boxes/status_edit.png	one line
+setup.keys	px	479	docs/boxes/status_edit.png	the icons and all labels together
+deck.popup	px	304	docs/boxes/deckedit_quit.png	5 lines
+deck.box	px	255	docs/boxes/deck_select.png	a number follows
+deck.name	px	159	docs/boxes/deck_select.png	one of the two shown names is filled to 159 px together with its prefix (deck.trial, deck.prefix)
+deck.trial	px	120	docs/boxes/deck_select.png	drawn behind deck.prefix
+deck.prefix	px	39	docs/boxes/deck_select.png	in front of deck.trial
+deck.owner	px	95	docs/boxes/deck_select.png	two strings in one box
+deck.rule	px	108	docs/boxes/deck_select.png	four plates in a row
+deck.search	px	159	docs/boxes/deckedit_found.png	one line
+deck.holder	px	255	docs/boxes/deckedit_holder.png	one line
+deck.holder_help	px	192	docs/boxes/deckedit_holder.png	4 lines
+card.name	px	213	docs/boxes/battle_clock.png	the side panel; other places show 255 px
+card.trait	px	88	docs/boxes/battle_clock.png	the plate in the side panel
+card.flavor	px	484	docs/boxes/battle_cardinfo.png	3 lines
+card.flavor_cx	px	404	docs/boxes/battle_cardinfo_cx.png	3 lines
+card.rules	px	479	docs/boxes/battle_cardinfo.png	9 lines
+card.rules_cx	px	383	docs/boxes/battle_cardinfo_cx.png	11 lines
+card.ability	px	511	docs/boxes/battle_effect.png	5 lines; the side panel shows 7 narrower ones
+battle.prompt	px	480	docs/boxes/battle_clock.png	one line
+battle.key	px	96	docs/boxes/battle_clock.png	up to five in a row
+battle.question	px	383	docs/boxes/battle_question.png	2 lines
+battle.choice	px	383	docs/boxes/battle_question.png	one line
+battle.talk	px	383	docs/boxes/battle_talk.png	3 lines
+battle.place	px	127	docs/boxes/battle_effect.png	one line
+battle.pause	px	191	docs/boxes/battle_pause.png	a turn number may follow
+result.keys	px	456	docs/boxes/result_win_last.png	one line
+result.prize	px	447	docs/boxes/result_prize.png	one line
+result.gain	px	160	docs/boxes/result_prize.png	two strings around two amounts

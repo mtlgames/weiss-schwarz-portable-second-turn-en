@@ -18,6 +18,7 @@ import check_rom  # noqa: E402
 import disc  # noqa: E402
 import insert  # noqa: E402
 import iso9660  # noqa: E402
+import textboxes  # noqa: E402
 
 ORIG = ROOT / "rom" / "wsp2.iso"
 OUT = ROOT / "build" / "wsp2_en.iso"
@@ -45,10 +46,11 @@ def disc_edits(loose, archives):
     return repl
 
 
-def marker_list(docs):
-    texts, tags = insert.text_of(docs, True), insert.tags(docs)
+def marker_list(docs, texts):
+    tags = textboxes.tags(docs)
     rows = [f"{tags[e['id']]}\t{e['id']}\t{e['box']}\t" + "\t".join(
-        s.replace("\n", "\\n") for s in (e["jp"], texts[e["id"]])) for doc in docs.values() for e in doc["entries"]]
+        s.replace("\n", "\\n") for s in (e["jp"], texts[e["id"]])) for doc in docs.values() for e in doc["entries"]
+        if e["id"] in texts]
     out = ROOT / "work" / "marker.tsv"
     out.parent.mkdir(exist_ok=True)
     out.write_text("tag\tid\tbox\tjp\tmarker\n" + "\n".join(rows) + "\n", encoding="utf-8")
@@ -65,13 +67,14 @@ def main():
     check_rom.check()
     out.parent.mkdir(parents=True, exist_ok=True)
     docs = insert.load()
+    texts = textboxes.markers(docs, a.marker) if a.marker else insert.english(docs)
     d = disc.Disc(ORIG)
     try:
-        loose, final, writer = insert.edits(d, docs, a.marker)
+        loose, final, writer = insert.edits(d, docs, texts)
     finally:
         d.close()
     if a.marker:
-        marker_list(docs)
+        marker_list(docs, texts)
     repl = disc_edits(loose, {"FINAL": final} if final else {})
     iso9660.patch(str(ORIG), str(out), repl)
     print(f"{out}: {len(loose)} loose files, {len(final)} archive entries, {len(writer.blob)} bytes of strings added "

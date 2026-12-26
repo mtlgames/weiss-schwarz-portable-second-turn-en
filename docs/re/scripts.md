@@ -19,11 +19,14 @@
   set RAM flags, redirect the next stage, or show any message id / text in the title's message box.
 - `scenes.tsv` + `warp.py regen`: cold boot per scene, savestate in `work/states/`, proof = a 16x9 grey thumbnail of
   the last frame. After a change that should alter a screen, look at `work/debug/<scene>/final.png`, then `--update`.
-- **Known limit:** a run is repeatable per build, but the game's random draws (opponent order, hands, first player)
-  follow load timing: when changed files load faster or slower, battle and character scenes show other cards and a
-  route can end on the opponent's turn (8 of 29 did with a recompressed archive). Check the shot, then `--update`; if
-  routes drift, fix the draws in the debug image (scripts call `be.com('SYSTEM','RANDOM',a,b)`, which `warp.lua` can
-  answer; the battle engine's shuffle is native, seed not found yet).
-- Menu buttons: triangle = card detail, square = end selection, START = pause (with Give Up) in battle.
-- Not covered yet: later battle phases (main, attack, level up, refresh) and the reward windows. Add scenes when
-  phase 5/8 needs their boxes.
+- **Fixed draws:** the game seeds its random numbers once from the clock (0x1C514). The debug image seeds them with a
+  constant (`warp.fixed_draws`), so hands and opponent order no longer follow load timing.
+- `{"decks":true}` in a scene's cfg makes the menu's third item open the deck editor with eight filled decks
+  (`tools/debug/decks.lua`), which a fresh save does not have.
+- Battle buttons: circle = pick, square = end selection, triangle = card detail, R = switch between moving a card and
+  its ability, START = pause (with Give Up).
+- Not covered yet: attack, level up and refresh. Their texts use boxes already measured (battle.prompt, battle.question).
+- Never kill `warp.py` from outside (`timeout`): its emulators go on and lock the image.
+- `tools/luacalls.py` lists every `be.com(...)` call of the scripts with its arguments: which text goes to which box.
+- **Reachable battles** are `BATTLERULEMODE` 6 (challenge), 7 (super) and 8 (separate): no partner, no requests, no
+  confirm screen. The prize window opens after winning step 8 of mode 6.

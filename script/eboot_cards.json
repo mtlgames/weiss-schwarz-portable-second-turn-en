@@ -13,7 +13,7 @@
    "jp": "魔法",
    "en": "",
    "box": "card.trait",
-   "cards": "NA_W12_101 NA_W12_T03 NA_W12_T07 NA_W12_T09 NA_W12_002 NA_W12_003S NA_W12_005 NA_W12_006 NA_W12_007 NA_W12_008 NA_W12_009 NA_W12_010 NA_W12_011 NA_W12_015 NA_W12_016 NA_W12_018 NA_W12_019 NA_W12_027 NA_W12_031 NA_W12_033 NA_W12_036 NA_W12_037 NA_W12_040 NA_W12_041 NA_W12_043 NA_W12_051 NA_W12_052 NA_W12_052S NA_W12_053 NA_W12_054 NA_W12_055 NA_W12_056 NA_W12_057 NA_W12_058 NA_W12_059 NA_W12_060 NA_W12_061 NA_W12_062 NA_W12_063 NA_W12_064 NA_W12_065 NA_W12_067 NA_W12_068 NA_W12_069 NA_W12_076S NA_W12_077 NA_W12_079 NA_W12_080 NA_W12_081 NA_W12_082 NA_W12_086 NA_W12_087 NA_W12_088 NA_W12_089 NA_W12_090 NA_W12_103V1 NA_W12_104V1 NS_W04_006R NS_W04_036R NS_W04_052R NS_W04_081R NS_W04_001S NS_W04_002S NS_W04_026S NS_W04_056S NS_W04_076S NS_W04_077S NS_W04_003 NS_W04_004 NS_W04_005 NS_W04_006 NS_W04_007 NS_W04_008 NS_W04_009 NS_W04_010 NS_W04_011 NS_W04_013 NS_W04_014 NS_W04_015 NS_W04_016 NS_W04_017 NS_W04_018 NS_W04_027S NS_W04_028 NS_W04_029 NS_W04_031 NS_W04_034 NS_W04_035 NS_W04_036 NS_W04_038 NS_W04_041 NS_W04_042 NS_W04_052 NS_W04_057 NS_W04_058 NS_W04_059 NS_W04_060 NS_W04_061 NS_W04_064 NS_W04_066 NS_W04_067 NS_W04_068 NS_W04_078 NS_W04_079 NS_W04_080 NS_W04_081 NS_W04_084 NS_W04_085 NS_W04_086 NS_W04_088 NS_W04_090 NS_W04_091 NS_W04_092 NS_W04_093 NS_W04_101 NS_W04_102 ID_W10_077R ID_W10_079S ID_W10_082S ID_W10_019 ID_W10_076 ID_W10_077 ID_W10_078 ID_W10_079 ID_W10_080 ID_W10_081 ID_W10_082 ID_W10_083 ID_W10_085 ID_W10_086 ID_W10_087 ID_W10_088 ID_W10_089 ID_W10_090 ID_W10_091 ID_W10_092 ID_W10_093 ID_W10_094 ID_W10_095 FH_SE03_028V1 NS_W04_103 NA_W12_108 NA_W12_109 ID_W10_108 FS_S03_060 FS_S03_068 FS_S03_077 BN_WSP_044 BN_WSP_045 BN_WSP_046 BN_WSP_050",
+   "cards": "NA_W12_101 NA_W12_T03 NA_W12_T07 NA_W12_T09 NA_W12_002 NA_W12_003S NA_W12_005 NA_W12_006 NA_W12_007 NA_W12_008 NA_W12_009 NA_W12_010 NA_W12_011 NA_W12_015 NA_W12_016 NA_W12_018 NA_W12_019 NA_W12_027 NA_W12_031 NA_W12_033 NA_W12_036 NA_W12_037 NA_W12_040 NA_W12_041 NA_W12_043 NA_W12_051 NA_W12_052 NA_W12_052S NA_W12_053 NA_W12_054 NA_W12_055 NA_W12_056 NA_W12_057 NA_W12_058 NA_W12_059 NA_W12_060 NA_W12_061 NA_W12_062 NA_W12_063 NA_W12_064 NA_W12_065 NA_W12_067 NA_W12_068 NA_W12_069 NA_W12_076S NA_W12_077 NA_W12_079 NA_W12_080 NA_W12_081 NA_W12_082 NA_W12_086 NA_W12_087 NA_W12_088 NA_W12_089 NA_W12_090 NA_W12_103V1 NA_W12_104V1 NS_W04_006R NS_W04_036R NS_W04_052R NS_W04_081R NS_W04_001S NS_W04_002S NS_W04_026S NS_W04_056S NS_W04_076S NS_W04_077S NS_W04_003 NS_W04_004 NS_W04_005 NS_W04_006 NS_W04_007 NS_W04_008 NS_W04_009 NS_W04_010 NS_W04_011 NS_W04_013 NS_W04_014 NS_W04_015 NS_W04_016 NS_W04_017 NS_W04_018 NS_W04_027S NS_W04_028 NS_W04_029 NS_W04_031 NS_W04_034 NS_W04_035 NS_W04_036 NS_W04_038 NS_W04_041 NS_W04_042 NS_W04_052 NS_W04_057 NS_W04_058 NS_W04_059 NS_W04_060 NS_W04_061 NS_W04_064 NS_W04_066 NS_W04_067 NS_W04_068 NS_W04_078 NS_W04_079 NS_W04_080 NS_W04_081 NS_W04_084 NS_W04_085 NS_W04_086 NS_W04_088 NS_W04_090 NS_W04_091 NS_W04_092 NS_W04_093 NS_W04_101 NS_W04_102 ID_W10_077R ID_W10_079S ID_W10_082S ID_W10_019 ID_W10_076 ID_W10_077 ID_W10_078 ID_W10_079 ID_W10_080 ID_W10_081 ID_W10_082 ID_W10_083 ID_W10_085 ID_W10_086 ID_W10_087 ID_W10_088 ID_W10_089 ID_W10_090 ID_W10_091 ID_W10_092 ID_W10_093 ID_W10_094 ID_W10_095 FH_SE03_028V1 NS_W04_103 N1_WE06_28 N1_WE06_31 NA_W12_108 NA_W12_109 ID_W10_108 FS_S03_060 FS_S03_068 FS_S03_077 N1_WE06_01V1 N1_WE06_03V1 N1_WE06_04V1 N1_WE06_05V1 N1_WE06_07V1 N1_WE06_09V1 N1_WE06_12V1 N1_WE06_17V1 N1_WE06_18V1 N1_WE06_19V1 N1_WE06_20V1 N1_WE06_21V1 N1_WE06_22V1 N1_WE06_23V1 N1_WE06_24V1 N1_WE06_25V1 BN_WSP_044 BN_WSP_045 BN_WSP_046 BN_WSP_050",
    "dup": "term:魔法",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "slot": 7
@@ -23,7 +23,7 @@
    "jp": "クローン",
    "en": "",
    "box": "card.trait",
-   "cards": "NA_W12_101 NA_W12_T07 NA_W12_002 NA_W12_007 NA_W12_009 NA_W12_010 NA_W12_011 NA_W12_015 NA_W12_017 NA_W12_033 NA_W12_054 NA_W12_103V1 ID_W10_003S ID_W10_007S ID_W10_003 ID_W10_007 ID_W10_014 ID_W10_017 ID_W10_020 NA_W12_109 BN_WSP_028",
+   "cards": "NA_W12_101 NA_W12_T07 NA_W12_002 NA_W12_007 NA_W12_009 NA_W12_010 NA_W12_011 NA_W12_015 NA_W12_017 NA_W12_033 NA_W12_054 NA_W12_103V1 ID_W10_003S ID_W10_007S ID_W10_003 ID_W10_007 ID_W10_014 ID_W10_017 ID_W10_020 N1_WE06_31 NA_W12_109 N1_WE06_01V1 N1_WE06_03V1 N1_WE06_07V1 N1_WE06_09V1 N1_WE06_21V1 BN_WSP_028",
    "dup": "term:クローン",
    "slot": 11
   },
@@ -58,7 +58,7 @@
    "jp": "武器",
    "en": "",
    "box": "card.trait",
-   "cards": "NA_W12_102 NA_W12_T03 NA_W12_003S NA_W12_005 NA_W12_006 NA_W12_008 NA_W12_016 NA_W12_019 NA_W12_027 NA_W12_031 NA_W12_037 NA_W12_040 NA_W12_052 NA_W12_052S NA_W12_053 NA_W12_055 NA_W12_057 NA_W12_064 NA_W12_067 NA_W12_069 AB_W11_052R AB_W11_057S AB_W11_054S AB_W11_051 AB_W11_052 AB_W11_053 AB_W11_055 AB_W11_056 AB_W11_057 AB_W11_061 AB_W11_062 AB_W11_063 AB_W11_067 NA_W12_104V1 NS_W04_006R NS_W04_052R NS_W04_002S NS_W04_026S NS_W04_056S NS_W04_003 NS_W04_006 NS_W04_008 NS_W04_009 NS_W04_014 NS_W04_038 NS_W04_039 NS_W04_040 NS_W04_052 NS_W04_057 NS_W04_059 NS_W04_060 NS_W04_064 NS_W04_065 NS_W04_067 NS_W04_090 NS_W04_092 NS_W04_093 NS_W04_101 NS_W04_102 ID_W10_082S ID_W10_082 ID_W10_085 ID_W10_090 SY_W08_080 FH_SE03_001 FH_SE03_015 FH_SE03_015V1 FH_SE03_029V1 AB_W11_106 FS_S03_107 FS_S03_002R FS_S03_004SR FS_S03_005S FS_S03_001 FS_S03_002 FS_S03_003 FS_S03_004 FS_S03_009 FS_S03_010 FS_S03_011 FS_S03_012 FS_S03_015 FS_S03_016 FS_S03_018 FS_S03_027 FS_S03_030 FS_S03_036 FS_S03_042 FS_S03_052 FS_S03_054 FS_S03_056 FS_S03_058 FS_S03_059 FS_S03_064 FS_S03_066 FS_S03_091 FS_S03_093 MK_S11_019 MK_S11_030 MK_S11_037 MK_S11_040 MK_S11_056 MK_S11_061 MK_S11_063 BN_WSP_001 BN_WSP_003 BN_WSP_007 BN_WSP_014 BN_WSP_016 BN_WSP_032 BN_WSP_043 BN_WSP_049",
+   "cards": "NA_W12_102 NA_W12_T03 NA_W12_003S NA_W12_005 NA_W12_006 NA_W12_008 NA_W12_016 NA_W12_019 NA_W12_027 NA_W12_031 NA_W12_037 NA_W12_040 NA_W12_052 NA_W12_052S NA_W12_053 NA_W12_055 NA_W12_057 NA_W12_064 NA_W12_067 NA_W12_069 AB_W11_052R AB_W11_057S AB_W11_054S AB_W11_051 AB_W11_052 AB_W11_053 AB_W11_055 AB_W11_056 AB_W11_057 AB_W11_061 AB_W11_062 AB_W11_063 AB_W11_067 NA_W12_104V1 NS_W04_006R NS_W04_052R NS_W04_002S NS_W04_026S NS_W04_056S NS_W04_003 NS_W04_006 NS_W04_008 NS_W04_009 NS_W04_014 NS_W04_038 NS_W04_039 NS_W04_040 NS_W04_052 NS_W04_057 NS_W04_059 NS_W04_060 NS_W04_064 NS_W04_065 NS_W04_067 NS_W04_090 NS_W04_092 NS_W04_093 NS_W04_101 NS_W04_102 ID_W10_082S ID_W10_082 ID_W10_085 ID_W10_090 SY_W08_080 FH_SE03_001 FH_SE03_015 FH_SE03_015V1 FH_SE03_029V1 N1_WE06_28 AB_W11_106 FS_S03_107 FS_S03_002R FS_S03_004SR FS_S03_005S FS_S03_001 FS_S03_002 FS_S03_003 FS_S03_004 FS_S03_009 FS_S03_010 FS_S03_011 FS_S03_012 FS_S03_015 FS_S03_016 FS_S03_018 FS_S03_027 FS_S03_030 FS_S03_036 FS_S03_042 FS_S03_052 FS_S03_054 FS_S03_056 FS_S03_058 FS_S03_059 FS_S03_064 FS_S03_066 FS_S03_091 FS_S03_093 MK_S11_019 MK_S11_030 MK_S11_037 MK_S11_040 MK_S11_056 MK_S11_061 MK_S11_063 N1_WE06_12V1 N1_WE06_18V1 N1_WE06_19V1 N1_WE06_20V1 N1_WE06_22V1 N1_WE06_24V1 BN_WSP_001 BN_WSP_003 BN_WSP_007 BN_WSP_014 BN_WSP_016 BN_WSP_032 BN_WSP_043 BN_WSP_049",
    "dup": "term:武器",
    "slot": 7
   },
@@ -76,7 +76,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_105",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:スタンバイ・レディ"
   },
   {
    "id": "eb:10a798",
@@ -108,7 +109,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_T07 NA_W12_011",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:ソニックフォーム フェイト"
   },
   {
    "id": "eb:10a844",
@@ -124,7 +126,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_T08 NA_W12_025",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:シュツルムファルケン"
   },
   {
    "id": "eb:10a8ac",
@@ -156,7 +159,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_T12 NA_W12_092",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“八神家”はやて"
   },
   {
    "id": "eb:10a968",
@@ -188,7 +192,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_002",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“雷光”フェイト"
   },
   {
    "id": "eb:10aa04",
@@ -227,7 +232,7 @@
    "jp": "使い魔",
    "en": "",
    "box": "card.trait",
-   "cards": "NA_W12_004 NA_W12_012 NA_W12_013 NA_W12_014 NA_W12_017 NA_W12_029S NA_W12_059 NA_W12_066 NA_W12_084 NA_W12_085 NA_W12_091 NA_W12_093 NS_W04_007 NS_W04_013 NS_W04_080 NS_W04_085",
+   "cards": "NA_W12_004 NA_W12_012 NA_W12_013 NA_W12_014 NA_W12_017 NA_W12_029S NA_W12_059 NA_W12_066 NA_W12_084 NA_W12_085 NA_W12_091 NA_W12_093 NS_W04_007 NS_W04_013 NS_W04_080 NS_W04_085 N1_WE06_02V1 N1_WE06_06V1 N1_WE06_08V1",
    "dup": "term:使い魔",
    "slot": 7
   },
@@ -236,7 +241,7 @@
    "jp": "動物",
    "en": "",
    "box": "card.trait",
-   "cards": "NA_W12_004 NA_W12_012 NA_W12_014 NA_W12_028 NA_W12_029S NA_W12_030 NA_W12_032 NA_W12_034 NA_W12_036 NA_W12_039 NA_W12_042 NA_W12_044 NA_W12_060 NA_W12_061 NA_W12_063 NA_W12_084 NA_W12_085 NA_W12_093 IM_S07_029 IM_S07_032 IM_S07_035 IM_S07_038 IM_S07_043 KW_W11_027R KW_W11_077R KW_W11_032S KW_W11_080S KW_W11_078S KW_W11_026 KW_W11_028 KW_W11_029 KW_W11_030 KW_W11_033 KW_W11_034 KW_W11_035 KW_W11_036 KW_W11_037 KW_W11_038 KW_W11_042 KW_W11_076 KW_W11_079 KW_W11_080 KW_W11_081 KW_W11_082 KW_W11_083 KW_W11_084 KW_W11_085 KW_W11_086 KW_W11_087 KW_W11_088 KW_W11_089 KW_W11_090 KW_W11_091 KW_W11_092 KW_W11_093 KW_W11_094 KW_W11_T08 KW_W11_T10 KW_W11_T11 KW_W11_102 KW_W11_105 IM_SE04_05 SY_W08_003S SY_W08_009 SY_W08_019 SY_W08_034 SY_W08_037 SY_W08_041 SY_W08_067 SY_W08_092 KW_W11_108 KW_W11_112 FS_S03_029S FS_S03_033 FS_S03_043 SY_WE09_04 SY_WE09_23 MK_S11_007 MK_S11_013 BN_WSP_036 BN_WSP_041",
+   "cards": "NA_W12_004 NA_W12_012 NA_W12_014 NA_W12_028 NA_W12_029S NA_W12_030 NA_W12_032 NA_W12_034 NA_W12_036 NA_W12_039 NA_W12_042 NA_W12_044 NA_W12_060 NA_W12_061 NA_W12_063 NA_W12_084 NA_W12_085 NA_W12_093 IM_S07_029 IM_S07_032 IM_S07_035 IM_S07_038 IM_S07_043 KW_W11_027R KW_W11_077R KW_W11_032S KW_W11_080S KW_W11_078S KW_W11_026 KW_W11_028 KW_W11_029 KW_W11_030 KW_W11_033 KW_W11_034 KW_W11_035 KW_W11_036 KW_W11_037 KW_W11_038 KW_W11_042 KW_W11_076 KW_W11_079 KW_W11_080 KW_W11_081 KW_W11_082 KW_W11_083 KW_W11_084 KW_W11_085 KW_W11_086 KW_W11_087 KW_W11_088 KW_W11_089 KW_W11_090 KW_W11_091 KW_W11_092 KW_W11_093 KW_W11_094 KW_W11_T08 KW_W11_T10 KW_W11_T11 KW_W11_102 KW_W11_105 IM_SE04_05 SY_W08_003S SY_W08_009 SY_W08_019 SY_W08_034 SY_W08_037 SY_W08_041 SY_W08_067 SY_W08_092 KW_W11_108 KW_W11_112 FS_S03_029S FS_S03_033 FS_S03_043 SY_WE09_04 SY_WE09_23 MK_S11_007 MK_S11_013 N1_WE06_02V1 N1_WE06_06V1 N1_WE06_08V1 N1_WE06_11V1 N1_WE06_13V1 N1_WE06_15V1 N1_WE06_16V1 N1_WE06_23V1 N1_WE06_25V1 BN_WSP_036 BN_WSP_041",
    "dup": "term:動物",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "slot": 7
@@ -255,7 +260,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_005",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“強敵”シグナム"
   },
   {
    "id": "eb:10ab10",
@@ -440,7 +446,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_017",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:戯れるフェイト＆アルフ"
   },
   {
    "id": "eb:10aecc",
@@ -472,7 +479,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_019",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“八神家”シグナム"
   },
   {
    "id": "eb:10af7c",
@@ -536,7 +544,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_023 NA_W12_023S",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:雷光一閃"
   },
   {
    "id": "eb:10b0b4",
@@ -560,7 +569,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_024",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:理想との決別"
   },
   {
    "id": "eb:10b13c",
@@ -680,7 +690,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_032",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:“友達”アリサ"
   },
   {
    "id": "eb:10b3b8",
@@ -753,7 +764,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_036",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:仲良し四人組"
   },
   {
    "id": "eb:10b538",
@@ -769,7 +781,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_037",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:未来を変える力 クロノ"
   },
   {
    "id": "eb:10b58c",
@@ -881,7 +894,7 @@
    "jp": "お茶",
    "en": "",
    "box": "card.trait",
-   "cards": "NA_W12_043 IM_S07_002 IM_S07_004 IM_S07_010 IM_S07_013 IM_S07_016 IM_S07_018 KW_W11_094 IM_SE04_02",
+   "cards": "NA_W12_043 IM_S07_002 IM_S07_004 IM_S07_010 IM_S07_013 IM_S07_016 IM_S07_018 KW_W11_094 IM_SE04_02 N1_WE06_17V1",
    "dup": "term:お茶",
    "slot": 7
   },
@@ -963,7 +976,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_048S",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:アルカンシェル"
   },
   {
    "id": "eb:10b928",
@@ -979,7 +993,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_049",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:エターナルコフィン"
   },
   {
    "id": "eb:10b96c",
@@ -995,7 +1010,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_050",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:早く良くなってね[ea4f]"
   },
   {
    "id": "eb:10b9c4",
@@ -1028,7 +1044,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_052 NA_W12_052S",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:“揺るぎ無い意志”なのは"
   },
   {
    "id": "eb:10ba50",
@@ -1276,7 +1293,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_067",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:祝福するなのは"
   },
   {
    "id": "eb:10bfd0",
@@ -1372,7 +1390,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_073 NA_W12_073S",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:エクセリオンバスター"
   },
   {
    "id": "eb:10c1b0",
@@ -1404,7 +1423,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_075",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:轟天爆砕"
   },
   {
    "id": "eb:10c2bc",
@@ -1436,7 +1456,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_077",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:マスター はやて"
   },
   {
    "id": "eb:10c34c",
@@ -1587,7 +1608,7 @@
    "jp": "いってきます！",
    "en": "",
    "box": "card.flavor",
-   "cards": "NA_W12_086",
+   "cards": "NA_W12_086 N1_WE06_22V1",
    "slot": 15
   },
   {
@@ -1692,7 +1713,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_094",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:仮面の戦士"
   },
   {
    "id": "eb:10c958",
@@ -1765,7 +1787,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_098",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:癒しの力"
   },
   {
    "id": "eb:10ca88",
@@ -1781,7 +1804,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_099S",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:覚醒の時"
   },
   {
    "id": "eb:10cad4",
@@ -1797,7 +1821,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NA_W12_100",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:愛する者の為に"
   },
   {
    "id": "eb:10cb1c",
@@ -1813,7 +1838,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_023SP IM_S07_023",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:スタ→トスタ→"
   },
   {
    "id": "eb:10cb90",
@@ -1829,7 +1855,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_048SP IM_S07_048",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ふるふるフューチャー☆"
   },
   {
    "id": "eb:10cc18",
@@ -1853,7 +1880,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_099SP IM_S07_099",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:目が逢う瞬間"
   },
   {
    "id": "eb:10ccc8",
@@ -1943,7 +1971,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_005",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:双海 亜美"
   },
   {
    "id": "eb:10cea0",
@@ -1959,7 +1988,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_006",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:双海 真美"
   },
   {
    "id": "eb:10cee0",
@@ -1975,7 +2005,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_007",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:水瀬 伊織"
   },
   {
    "id": "eb:10cf1c",
@@ -2151,7 +2182,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_018",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:一生懸命な雪歩"
   },
   {
    "id": "eb:10d35c",
@@ -2167,7 +2199,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_019",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:じゃじゃ馬お嬢様 伊織"
   },
   {
    "id": "eb:10d3cc",
@@ -2199,7 +2232,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_021",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:衣装変更"
   },
   {
    "id": "eb:10d4a8",
@@ -2239,7 +2273,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_025",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:フタリの記憶"
   },
   {
    "id": "eb:10d604",
@@ -2344,7 +2379,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_031",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:お姫様 貴音"
   },
   {
    "id": "eb:10d884",
@@ -2360,7 +2396,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_032",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:動物大好き響"
   },
   {
    "id": "eb:10d908",
@@ -2392,7 +2429,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_034",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:誘い上手な美希"
   },
   {
    "id": "eb:10d9d8",
@@ -2593,7 +2631,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_046",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:寄り道"
   },
   {
    "id": "eb:10de7c",
@@ -2641,7 +2680,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_050",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:フラワーガール"
   },
   {
    "id": "eb:10e038",
@@ -2682,7 +2722,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_052",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:パワー全開やよい"
   },
   {
    "id": "eb:10e12c",
@@ -2707,7 +2748,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_053",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:高槻 やよい"
   },
   {
    "id": "eb:10e1a8",
@@ -2924,7 +2966,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_066",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:200％元気！やよい"
   },
   {
    "id": "eb:10e704",
@@ -2940,7 +2983,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_067",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ハイタッチやよい"
   },
   {
    "id": "eb:10e768",
@@ -2956,7 +3000,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_068",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:パワフルガール真"
   },
   {
    "id": "eb:10e7b8",
@@ -2972,7 +3017,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_069",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:歌への情熱 春香"
   },
   {
    "id": "eb:10e830",
@@ -3004,7 +3050,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_071",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:プレゼント"
   },
   {
    "id": "eb:10e8fc",
@@ -3036,7 +3083,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_073",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:キラメキラリ"
   },
   {
    "id": "eb:10e9f4",
@@ -3060,7 +3108,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_075",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:迷走Mind"
   },
   {
    "id": "eb:10ea70",
@@ -3108,7 +3157,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_078",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:癒し系あずさ"
   },
   {
    "id": "eb:10eba8",
@@ -3197,7 +3247,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_082",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:歌の女神 千早"
   },
   {
    "id": "eb:10edec",
@@ -3277,7 +3328,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_087",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:マイペースあずさ"
   },
   {
    "id": "eb:10f054",
@@ -3373,7 +3425,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_094",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:オールマイティ律子"
   },
   {
    "id": "eb:10f300",
@@ -3389,7 +3442,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_095",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ある日の風景"
   },
   {
    "id": "eb:10f374",
@@ -3437,7 +3491,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_098",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:いっぱいいっぱい"
   },
   {
    "id": "eb:10f4dc",
@@ -3461,7 +3516,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_S07_100",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:隣に…"
   },
   {
    "id": "eb:10f594",
@@ -3575,7 +3631,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_077R",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:『星屑』 氷室"
   },
   {
    "id": "eb:10f7dc",
@@ -3648,7 +3705,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_032S",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:果てしない高さへの一歩 クド"
   },
   {
    "id": "eb:10f94c",
@@ -3784,7 +3842,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_005",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:麦わら帽子のかなで"
   },
   {
    "id": "eb:10fc88",
@@ -3840,7 +3899,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_010",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:戦う理由 かなで"
   },
   {
    "id": "eb:10fd78",
@@ -4048,7 +4108,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_023",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:守るための力"
   },
   {
    "id": "eb:110180",
@@ -4064,7 +4125,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_024",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:舞い降りる天使"
   },
   {
    "id": "eb:1101b8",
@@ -4080,7 +4142,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_025 AB_W11_T07",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:女の最高の幸せ"
   },
   {
    "id": "eb:1101f4",
@@ -4409,7 +4472,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_048",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:天体観測"
   },
   {
    "id": "eb:110874",
@@ -4425,7 +4489,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_049",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:ロード・トゥ・マイルハイ"
   },
   {
    "id": "eb:1108e0",
@@ -4441,7 +4506,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_050",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:暴発事故"
   },
   {
    "id": "eb:11091c",
@@ -4513,7 +4579,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_056",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:過去を求める音無"
   },
   {
    "id": "eb:110a94",
@@ -4601,7 +4668,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_062",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:この世界からの卒業 ゆり"
   },
   {
    "id": "eb:110c74",
@@ -4769,7 +4837,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_073",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:死んだ世界戦線"
   },
   {
    "id": "eb:110fa8",
@@ -4785,7 +4854,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_074",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:生前の記憶"
   },
   {
    "id": "eb:110ff8",
@@ -4801,7 +4871,8 @@
    "en": "",
    "box": "card.name",
    "cards": "AB_W11_075",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:報われた気持ち"
   },
   {
    "id": "eb:111040",
@@ -5065,7 +5136,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_094",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ご隠居 あーちゃん先輩"
   },
   {
    "id": "eb:111618",
@@ -5113,7 +5185,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_098",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:飛べないアルビナの願い"
   },
   {
    "id": "eb:111790",
@@ -5129,7 +5202,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_099 KW_W11_T14",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:えきぞちっくな誓い"
   },
   {
    "id": "eb:1117fc",
@@ -5145,7 +5219,8 @@
    "en": "",
    "box": "card.name",
    "cards": "KW_W11_100 KW_W11_T13",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:プールサイドの遭遇"
   },
   {
    "id": "eb:111850",
@@ -5329,7 +5404,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_024SP",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:龍騎招来"
   },
   {
    "id": "eb:111cf0",
@@ -5344,8 +5420,9 @@
    "jp": "ディバインバスター",
    "en": "",
    "box": "card.name",
-   "cards": "NS_W04_049SP",
-   "slot": 19
+   "cards": "NS_W04_049SP N1_WE06_26V1",
+   "slot": 19,
+   "dup": "term:ディバインバスター"
   },
   {
    "id": "eb:111d50",
@@ -5360,8 +5437,9 @@
    "jp": "スターライトブレイカー",
    "en": "",
    "box": "card.name",
-   "cards": "NS_W04_073SP",
-   "slot": 23
+   "cards": "NS_W04_073SP N1_WE06_27V1",
+   "slot": 23,
+   "dup": "term:スターライトブレイカー"
   },
   {
    "id": "eb:111da0",
@@ -5377,7 +5455,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_098SP",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:フレースヴェルグ"
   },
   {
    "id": "eb:111de8",
@@ -5393,7 +5472,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_006R NS_W04_006",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:なのは＆フェイト"
   },
   {
    "id": "eb:111e38",
@@ -5434,7 +5514,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_052R NS_W04_052",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:“エース・オブ・エース”なのは"
   },
   {
    "id": "eb:111f00",
@@ -5450,7 +5531,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_081R NS_W04_081",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:“最後の夜天の主”はやて"
   },
   {
    "id": "eb:111f64",
@@ -5491,7 +5573,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_002S",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:“真ソニックフォーム”フェイト"
   },
   {
    "id": "eb:112030",
@@ -5507,7 +5590,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_026S",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:センターガード ティアナ"
   },
   {
    "id": "eb:112090",
@@ -5523,7 +5607,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_051S",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:ヴィヴィオ"
   },
   {
    "id": "eb:1120e0",
@@ -5548,7 +5633,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_056S",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:鉄槌の騎士ヴィータ"
   },
   {
    "id": "eb:112120",
@@ -5677,7 +5763,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_008",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:エリオ・モンディアル"
   },
   {
    "id": "eb:1123c4",
@@ -5693,7 +5780,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_009",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:金の閃光 フェイト"
   },
   {
    "id": "eb:112408",
@@ -5709,7 +5797,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_010",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:烈火の将シグナム"
   },
   {
    "id": "eb:112450",
@@ -5837,7 +5926,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_018",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:エリオ＆キャロ"
   },
   {
    "id": "eb:1126d0",
@@ -5917,7 +6007,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_023",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:迷いが晴れた時"
   },
   {
    "id": "eb:112860",
@@ -5933,7 +6024,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_025 NS_W04_T09",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:火龍・一閃！！"
   },
   {
    "id": "eb:1128a4",
@@ -5997,7 +6089,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_030",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:スカリエッティの秘書ウーノ"
   },
   {
    "id": "eb:1129f8",
@@ -6022,7 +6115,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_031",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ギンガ・ナカジマ"
   },
   {
    "id": "eb:112a44",
@@ -6135,7 +6229,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_038",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ティアナ・ランスター"
   },
   {
    "id": "eb:112c68",
@@ -6183,7 +6278,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_041",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:キャリバーズ スバル＆ギンガ"
   },
   {
    "id": "eb:112d6c",
@@ -6304,7 +6400,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_048",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:最後の模擬戦"
   },
   {
    "id": "eb:113008",
@@ -6320,7 +6417,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_050",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:助けに来ました！"
   },
   {
    "id": "eb:11304c",
@@ -6360,7 +6458,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_054",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:幻惑の使い手クアットロ"
   },
   {
    "id": "eb:11310c",
@@ -6376,7 +6475,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_055",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:次元犯罪者スカリエッティ"
   },
   {
    "id": "eb:113170",
@@ -6568,7 +6668,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_068",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ゼスト・グランガイツ"
   },
   {
    "id": "eb:113588",
@@ -6648,7 +6749,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_074",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ぶち抜けー！"
   },
   {
    "id": "eb:113708",
@@ -6664,7 +6766,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_075",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ママと約束ね"
   },
   {
    "id": "eb:113778",
@@ -6680,7 +6783,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_078",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:風の癒し手シャマル"
   },
   {
    "id": "eb:1137e4",
@@ -6696,7 +6800,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_079",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:カリム・グラシア"
   },
   {
    "id": "eb:113844",
@@ -6721,7 +6826,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_080",
-   "slot": 35
+   "slot": 35,
+   "dup": "term:守護騎士シャマル＆守護獣ザフィーラ"
   },
   {
    "id": "eb:1138a4",
@@ -6793,7 +6899,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_085",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:猛き守護獣ザフィーラ"
   },
   {
    "id": "eb:113a48",
@@ -7001,7 +7108,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_099",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:砕けないものなんて"
   },
   {
    "id": "eb:113ea0",
@@ -7017,7 +7125,8 @@
    "en": "",
    "box": "card.name",
    "cards": "NS_W04_100",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:限定解除"
   },
   {
    "id": "eb:113ee8",
@@ -7147,7 +7256,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_003S ID_W10_003",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:御坂妹"
   },
   {
    "id": "eb:11416c",
@@ -7179,7 +7289,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_029S",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“無能力者”佐天"
   },
   {
    "id": "eb:114224",
@@ -7243,7 +7354,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_082S ID_W10_082",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:“聖人”神裂"
   },
   {
    "id": "eb:114394",
@@ -7332,7 +7444,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_006",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“幻想殺し”当麻"
   },
   {
    "id": "eb:114544",
@@ -7444,7 +7557,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_014",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:妹達"
   },
   {
    "id": "eb:1147fc",
@@ -7597,7 +7711,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_023",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ミサカネットワーク"
   },
   {
    "id": "eb:114b88",
@@ -7613,7 +7728,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_024",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:すべてを打ち消す力"
   },
   {
    "id": "eb:114c04",
@@ -7629,7 +7745,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_025",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:学園都市最強の敵"
   },
   {
    "id": "eb:114c7c",
@@ -7661,7 +7778,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_027",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:水着の初春"
   },
   {
    "id": "eb:114d14",
@@ -7773,7 +7891,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_037",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“風紀委員”初春"
   },
   {
    "id": "eb:114f28",
@@ -7958,7 +8077,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_048",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:風紀委員の覚悟"
   },
   {
    "id": "eb:11525c",
@@ -7974,7 +8094,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_049 RG_W10_T06",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:最高の友達"
   },
   {
    "id": "eb:1152c4",
@@ -7990,7 +8111,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_050",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:せんせいの執念"
   },
   {
    "id": "eb:115324",
@@ -8078,7 +8200,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_057",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“超能力者”美琴"
   },
   {
    "id": "eb:115508",
@@ -8335,7 +8458,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_073",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:能力とちから"
   },
   {
    "id": "eb:115a60",
@@ -8351,7 +8475,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_074 RG_W10_T14",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:超電磁砲"
   },
   {
    "id": "eb:115aa8",
@@ -8367,7 +8492,8 @@
    "en": "",
    "box": "card.name",
    "cards": "RG_W10_075",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:風紀委員のお仕事"
   },
   {
    "id": "eb:115af8",
@@ -8440,7 +8566,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_080",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:氷華＆インデックス"
   },
   {
    "id": "eb:115c84",
@@ -8489,7 +8616,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_083",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:修道女 インデックス"
   },
   {
    "id": "eb:115d74",
@@ -8739,7 +8867,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_098",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:インデックスの得意技"
   },
   {
    "id": "eb:116280",
@@ -8755,7 +8884,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_099",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:聖ジョージの聖域"
   },
   {
    "id": "eb:1162cc",
@@ -8771,7 +8901,8 @@
    "en": "",
    "box": "card.name",
    "cards": "ID_W10_100",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:必要悪の教会の魔術師"
   },
   {
    "id": "eb:11632c",
@@ -9189,7 +9320,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_SE04_20",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:明るい親子 愛＆舞"
   },
   {
    "id": "eb:116eac",
@@ -9221,7 +9353,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_SE04_22",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:“とつげき豆タンク”愛"
   },
   {
    "id": "eb:116fc8",
@@ -9253,7 +9386,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_SE04_24",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:アイドルとしての才能 愛"
   },
   {
    "id": "eb:1170a8",
@@ -9360,7 +9494,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_SE04_32",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:マルチアーティスト絵理"
   },
   {
    "id": "eb:1173ac",
@@ -9417,7 +9552,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_SE04_35",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:受け継いだ夢 絵理"
   },
   {
    "id": "eb:117530",
@@ -9497,7 +9633,8 @@
    "en": "",
    "box": "card.name",
    "cards": "IM_SE04_36SP",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:プリコグ"
   },
   {
    "id": "eb:1177d4",
@@ -9548,7 +9685,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_T09 SY_W08_074",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:SOS団誕生！"
   },
   {
    "id": "eb:1178b8",
@@ -9589,7 +9727,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_T17 SY_W08_098",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:私のこと、あなたに教えておく"
   },
   {
    "id": "eb:117940",
@@ -9655,7 +9794,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_001R",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:キョン"
   },
   {
    "id": "eb:117a3c",
@@ -9687,7 +9827,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_026R",
-   "slot": 35
+   "slot": 35,
+   "dup": "term:異時間同位体 みくる＆みくる（大）"
   },
   {
    "id": "eb:117af8",
@@ -9767,7 +9908,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_007S",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:浴衣のキョン"
   },
   {
    "id": "eb:117ca4",
@@ -9881,7 +10023,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_082S",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:チャイナドレスの長門"
   },
   {
    "id": "eb:117eb4",
@@ -9922,7 +10065,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_005",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:見えざる信頼関係 ハルヒ＆キョン"
   },
   {
    "id": "eb:117f74",
@@ -9938,7 +10082,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_006",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“いつも”のキョン"
   },
   {
    "id": "eb:117fec",
@@ -10212,7 +10357,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_023",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:涼宮ハルヒの朗報"
   },
   {
    "id": "eb:118548",
@@ -10236,7 +10382,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_025",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:閉鎖空間"
   },
   {
    "id": "eb:1185f0",
@@ -10364,7 +10511,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_037",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ネコミミ みくる"
   },
   {
    "id": "eb:11888c",
@@ -10412,7 +10560,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_040",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ウェイトレスみくる"
   },
   {
    "id": "eb:118970",
@@ -10444,7 +10593,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_042",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:未来から来たみくる"
   },
   {
    "id": "eb:118a20",
@@ -10452,7 +10602,8 @@
    "en": "",
    "box": "card.flavor",
    "cards": "SY_W08_042 SY_W08_049",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:禁則事項です"
   },
   {
    "id": "eb:118a48",
@@ -10540,7 +10691,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_048",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:涼宮ハルヒの日常"
   },
   {
    "id": "eb:118bf8",
@@ -10564,7 +10716,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_050",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:もうボロ儲けだよっ！"
   },
   {
    "id": "eb:118c74",
@@ -10628,7 +10781,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_056",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“いつも”のハルヒ"
   },
   {
    "id": "eb:118de0",
@@ -10828,7 +10982,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_069",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:トラブルガール ハルヒ"
   },
   {
    "id": "eb:119188",
@@ -10892,7 +11047,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_075",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:サムデイ イン ザ レイン"
   },
   {
    "id": "eb:11933c",
@@ -10948,7 +11104,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_083",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:水着のハルヒ＆長門"
   },
   {
    "id": "eb:119418",
@@ -11181,7 +11338,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_099",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:情報制御空間の死闘"
   },
   {
    "id": "eb:119880",
@@ -11197,7 +11355,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_W08_100",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:うん、それ無理"
   },
   {
    "id": "eb:1198d4",
@@ -11255,7 +11414,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_008 FH_SE03_008V1",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:水辺の王様セイバー"
   },
   {
    "id": "eb:1199dc",
@@ -11271,7 +11431,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_010",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:天地乖離す開闢の星"
   },
   {
    "id": "eb:119a3c",
@@ -11328,7 +11489,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_019",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:水着のライダー"
   },
   {
    "id": "eb:119b20",
@@ -11360,7 +11522,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_023",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:エスコート"
   },
   {
    "id": "eb:119bbc",
@@ -11376,7 +11539,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_032 FH_SE03_032V1",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:水着の凛"
   },
   {
    "id": "eb:119c10",
@@ -11392,7 +11556,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_033",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:月下の紅 凛＆アーチャー"
   },
   {
    "id": "eb:119c68",
@@ -11408,7 +11573,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_034",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ミミック遠坂"
   },
   {
    "id": "eb:119cb8",
@@ -11603,7 +11769,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_009V1",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:決戦！　デッドブリッジ"
   },
   {
    "id": "eb:11a050",
@@ -11644,7 +11811,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_012V1",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ステンノ＆エウリュアレ"
   },
   {
    "id": "eb:11a130",
@@ -11764,7 +11932,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_024V1",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:大切な場所"
   },
   {
    "id": "eb:11a4b0",
@@ -11780,7 +11949,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_025V1",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:斬り抉る戦神の剣"
   },
   {
    "id": "eb:11a51c",
@@ -11796,7 +11966,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_026V1",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:お気に入りの空間"
   },
   {
    "id": "eb:11a56c",
@@ -11860,7 +12031,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_030V1",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:遠坂神社の巫女 凛"
   },
   {
    "id": "eb:11a6c8",
@@ -11964,7 +12136,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_042V1",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:破城槌 イリヤ＆バーサーカー"
   },
   {
    "id": "eb:11a928",
@@ -11980,7 +12153,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_043V1",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:おやすみの夜"
   },
   {
    "id": "eb:11a988",
@@ -11996,7 +12170,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_044V1",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:スパイラル・ラダー"
   },
   {
    "id": "eb:11a9d0",
@@ -12012,7 +12187,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FH_SE03_045V1",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:魔女の鉄槌"
   },
   {
    "id": "eb:11aa3c",
@@ -12199,7 +12375,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_011",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:銀河の妖精 シェリル・ノーム"
   },
   {
    "id": "eb:11aea4",
@@ -12376,7 +12553,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_023",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ユニバーサル・バニー"
   },
   {
    "id": "eb:11b298",
@@ -12384,7 +12562,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_024",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ノーザンクロス"
   },
   {
    "id": "eb:11b2a8",
@@ -12400,7 +12579,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_025",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:オベリスク"
   },
   {
    "id": "eb:11b2f4",
@@ -12432,7 +12612,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_027 MF_S13_027S",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:“歌は魔法”ランカ"
   },
   {
    "id": "eb:11b38c",
@@ -12544,7 +12725,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_034",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:バジュラ（大）"
   },
   {
    "id": "eb:11b610",
@@ -12586,7 +12768,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_037",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:開拓重機 ランカ"
   },
   {
    "id": "eb:11b6c8",
@@ -12666,7 +12849,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_043",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:はじめてのCMソング ランカ"
   },
   {
    "id": "eb:11b8bc",
@@ -12682,7 +12866,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_044",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:超時空シンデレラ ランカ・リー"
   },
   {
    "id": "eb:11b928",
@@ -12746,7 +12931,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_048",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:放課後オーバーフロウ"
   },
   {
    "id": "eb:11ba70",
@@ -12762,7 +12948,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_050",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:虹いろ[ea68]クマクマ"
   },
   {
    "id": "eb:11baec",
@@ -12810,7 +12997,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_053",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:至近距離 アルト＆ランカ"
   },
   {
    "id": "eb:11bc48",
@@ -12826,7 +13014,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_054",
-   "slot": 35
+   "slot": 35,
+   "dup": "term:バジュラから逃げるアルト＆シェリル"
   },
   {
    "id": "eb:11bca0",
@@ -12866,7 +13055,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_057R MF_S13_057S",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:三角関係 アルト"
   },
   {
    "id": "eb:11bd6c",
@@ -12922,7 +13112,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_061",
-   "slot": 39
+   "slot": 39,
+   "dup": "term:VB-6ケーニッヒモンスター（カナリア機）"
   },
   {
    "id": "eb:11bf18",
@@ -13059,7 +13250,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_070",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:YF-29デュランダル（アルト機）"
   },
   {
    "id": "eb:11c208",
@@ -13099,7 +13291,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_073",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:サヨナラノツバサ"
   },
   {
    "id": "eb:11c2bc",
@@ -13115,7 +13308,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_074",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:マクロス・アタック"
   },
   {
    "id": "eb:11c318",
@@ -13131,7 +13325,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_075",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:ライオン"
   },
   {
    "id": "eb:11c370",
@@ -13187,7 +13382,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_080",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:悲しみに暮れるクラン"
   },
   {
    "id": "eb:11c488",
@@ -13219,7 +13415,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_082",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:いつもの笑顔 クラン"
   },
   {
    "id": "eb:11c514",
@@ -13452,7 +13649,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_098",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:ギター狙撃"
   },
   {
    "id": "eb:11c998",
@@ -13460,7 +13658,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_099",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:奇跡の生還"
   },
   {
    "id": "eb:11c9a4",
@@ -13476,7 +13675,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_100",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:アルカトラズ慰問ライブ"
   },
   {
    "id": "eb:11c9ec",
@@ -13501,6 +13701,38 @@
    "box": "card.flavor",
    "cards": "NS_W04_103",
    "slot": 63
+  },
+  {
+   "id": "eb:11caa4",
+   "jp": "バリアジャケットなのは",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_28",
+   "slot": 23
+  },
+  {
+   "id": "eb:11cabc",
+   "jp": "ともだちに…なりたいんだ……",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_28",
+   "slot": 31
+  },
+  {
+   "id": "eb:11caf4",
+   "jp": "無謀な封印フェイト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_31",
+   "slot": 19
+  },
+  {
+   "id": "eb:11cb08",
+   "jp": "止まれ…止まれ…止まれ……っ",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_31",
+   "slot": 31
   },
   {
    "id": "eb:11cb40",
@@ -13781,7 +14013,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_023SP",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:黄金の別離"
   },
   {
    "id": "eb:11d130",
@@ -13797,7 +14030,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_048SP",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:桜、幸せ？"
   },
   {
    "id": "eb:11d180",
@@ -13813,7 +14047,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_075SP",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:いたずらな微笑み"
   },
   {
    "id": "eb:11d1c4",
@@ -13829,7 +14064,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_098SP",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:キャスターの望み"
   },
   {
    "id": "eb:11d234",
@@ -13845,7 +14081,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_002R FS_S03_002",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:騎士王セイバー"
   },
   {
    "id": "eb:11d298",
@@ -13950,7 +14187,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_029S",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:臨戦態勢ライダー"
   },
   {
    "id": "eb:11d48c",
@@ -14048,7 +14286,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_081S",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:宗一郎＆キャスター"
   },
   {
    "id": "eb:11d654",
@@ -14064,7 +14303,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_001",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:衛宮 士郎"
   },
   {
    "id": "eb:11d694",
@@ -14384,7 +14624,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_024",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:約束された勝利の剣"
   },
   {
    "id": "eb:11dd5c",
@@ -14400,7 +14641,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_025",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:無限の剣製"
   },
   {
    "id": "eb:11ddac",
@@ -14648,7 +14890,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_043",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ゴルゴンの末女ライダー"
   },
   {
    "id": "eb:11e314",
@@ -14728,7 +14971,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_049",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:騎英の手綱"
   },
   {
    "id": "eb:11e4c8",
@@ -14848,7 +15092,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_059",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:錬鉄の英霊アーチャー"
   },
   {
    "id": "eb:11e7a4",
@@ -14880,7 +15125,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_061",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:凛＆アーチャー"
   },
   {
    "id": "eb:11e838",
@@ -14992,7 +15238,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_068",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:黒き聖杯 桜"
   },
   {
    "id": "eb:11eaac",
@@ -15080,7 +15327,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_074",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:別れの言葉"
   },
   {
    "id": "eb:11eccc",
@@ -15304,7 +15552,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_091",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:佐々木 小次郎"
   },
   {
    "id": "eb:11f170",
@@ -15320,7 +15569,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_092",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:葛木 宗一郎"
   },
   {
    "id": "eb:11f1b8",
@@ -15416,7 +15666,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_099",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:冬の森"
   },
   {
    "id": "eb:11f368",
@@ -15432,7 +15683,8 @@
    "en": "",
    "box": "card.name",
    "cards": "FS_S03_100",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:冬の聖女ユスティーツァ"
   },
   {
    "id": "eb:11f3b4",
@@ -15488,7 +15740,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_WE09_14V1 SY_WE09_14",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:お花見 ハルヒ"
   },
   {
    "id": "eb:11f518",
@@ -15696,7 +15949,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_WE09_12",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:導く役目"
   },
   {
    "id": "eb:11f934",
@@ -15776,7 +16030,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_WE09_19A SY_WE09_19B SY_WE09_19C SY_WE09_19D SY_WE09_19E SY_WE09_19F SY_WE09_19G SY_WE09_19H",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:エンドレスエイト"
   },
   {
    "id": "eb:11fae8",
@@ -15848,7 +16103,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_WE09_20",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:私はここにいる"
   },
   {
    "id": "eb:11fcf8",
@@ -15864,7 +16120,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_WE09_21",
-   "slot": 11
+   "slot": 11,
+   "dup": "term:夏の終わり"
   },
   {
    "id": "eb:11fd2c",
@@ -15888,7 +16145,8 @@
    "en": "",
    "box": "card.flavor",
    "cards": "SY_WE09_22",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:元気"
   },
   {
    "id": "eb:11fd88",
@@ -15960,7 +16218,8 @@
    "en": "",
    "box": "card.name",
    "cards": "SY_WE09_27",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:残り二週間の夜"
   },
   {
    "id": "eb:11feb8",
@@ -15968,7 +16227,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_T07 MK_S11_062",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:けなげでひたむき シャロ"
   },
   {
    "id": "eb:11fed0",
@@ -16171,7 +16431,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_007",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ネコミミ ネロ"
   },
   {
    "id": "eb:1202e8",
@@ -16213,7 +16474,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_009",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:“スリーカード”ラット"
   },
   {
    "id": "eb:120350",
@@ -16327,7 +16589,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_015",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:“スリーカード”トゥエンティ"
   },
   {
    "id": "eb:120574",
@@ -16391,7 +16654,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_019",
-   "slot": 31
+   "slot": 31,
+   "dup": "term:“スリーカード”ストーンリバー"
   },
   {
    "id": "eb:1206e4",
@@ -16447,7 +16711,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_023",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:こっそりとトイズ"
   },
   {
    "id": "eb:1207e8",
@@ -16463,7 +16728,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_024",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ふたりっきりのデート"
   },
   {
    "id": "eb:120848",
@@ -16479,7 +16745,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_025",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:オペラとの出会い"
   },
   {
    "id": "eb:1208c8",
@@ -16511,7 +16778,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_027",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:恥ずかしがり屋 エリー"
   },
   {
    "id": "eb:120968",
@@ -16600,7 +16868,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_032",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ハロウィンナイト エリー"
   },
   {
    "id": "eb:120b44",
@@ -16616,7 +16885,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_033",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:神津 玲"
   },
   {
    "id": "eb:120b80",
@@ -16857,7 +17127,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_048",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:トライアセンド"
   },
   {
    "id": "eb:120f8c",
@@ -16873,7 +17144,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_049",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:ヌイグルミとエルキュール"
   },
   {
    "id": "eb:120fd4",
@@ -16889,7 +17161,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_050",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:メリーゴーランド"
   },
   {
    "id": "eb:121034",
@@ -16921,7 +17194,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_052",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ドジっ子探偵 シャロ"
   },
   {
    "id": "eb:121104",
@@ -17105,7 +17379,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_064",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:合同捜査 小衣＆シャロ"
   },
   {
    "id": "eb:121478",
@@ -17250,7 +17525,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_073",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:サイコキネシス"
   },
   {
    "id": "eb:121708",
@@ -17266,7 +17542,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_074",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:シャーロックの膝枕"
   },
   {
    "id": "eb:12176c",
@@ -17282,7 +17559,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_075",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ダイレクトハック"
   },
   {
    "id": "eb:1217e8",
@@ -17378,7 +17656,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_081",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:紅茶好き コーデリア"
   },
   {
    "id": "eb:121a2c",
@@ -17466,7 +17745,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_087",
-   "slot": 27
+   "slot": 27,
+   "dup": "term:頼れるお姉さん コーデリア"
   },
   {
    "id": "eb:121bec",
@@ -17546,7 +17826,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_092",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:怪盗 アルセーヌ"
   },
   {
    "id": "eb:121dc0",
@@ -17642,7 +17923,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_098",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:ハイパーセンシティブ"
   },
   {
    "id": "eb:121fa8",
@@ -17658,7 +17940,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_099",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:コーデリアの告白"
   },
   {
    "id": "eb:121ff0",
@@ -17674,7 +17957,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MK_S11_100",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:黒猫のしおり"
   },
   {
    "id": "eb:122054",
@@ -17683,6 +17967,429 @@
    "box": "card.flavor",
    "cards": "MK_S11_100",
    "slot": 19
+  },
+  {
+   "id": "eb:122084",
+   "jp": "代わりの人形フェイト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_01V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:12209c",
+   "jp": "母さんの捜し物……§ジュエルシードは、ここにある……",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_01V1",
+   "slot": 55
+  },
+  {
+   "id": "eb:1220f0",
+   "jp": "対等のパートナー アルフ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_02V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:122108",
+   "jp": "ま、いざとなったら、§あたしがそいつらブチのめしちゃる……！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_02V1",
+   "slot": 63
+  },
+  {
+   "id": "eb:122164",
+   "jp": "もうひとりの魔法少女フェイト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_03V1",
+   "slot": 31,
+   "dup": "term:もうひとりの魔法少女フェイト"
+  },
+  {
+   "id": "eb:122184",
+   "jp": "今度は、手加減できないかもしれない",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_03V1",
+   "slot": 35
+  },
+  {
+   "id": "eb:1221c4",
+   "jp": "失われた過去プレシア",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_04V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:1221dc",
+   "jp": "病気",
+   "en": "",
+   "box": "card.trait",
+   "cards": "N1_WE06_04V1 N1_WE06_05V1",
+   "dup": "term:病気",
+   "slot": 7
+  },
+  {
+   "id": "eb:1221e4",
+   "jp": "取り戻すの………§こんなはずじゃなかった、世界のすべてを…！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_04V1",
+   "slot": 63
+  },
+  {
+   "id": "eb:122240",
+   "jp": "プレシア・テスタロッサ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_05V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:122258",
+   "jp": "手に入れてきて…母さんのために",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_05V1",
+   "slot": 31
+  },
+  {
+   "id": "eb:122294",
+   "jp": "教育係リニス",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_06V1",
+   "slot": 15
+  },
+  {
+   "id": "eb:1222a4",
+   "jp": "お嬢様……お名前は？",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_06V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:1222d8",
+   "jp": "ひたすらに一途フェイト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_07V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:1222f0",
+   "jp": "だから…ほんとの自分をはじめるために……§いままでの自分を…終わらせよう！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_07V1",
+   "slot": 75
+  },
+  {
+   "id": "eb:122358",
+   "jp": "狼形態アルフ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_08V1",
+   "slot": 15,
+   "dup": "term:狼形態アルフ"
+  },
+  {
+   "id": "eb:122368",
+   "jp": "フェイトのジャマを……するなぁあああ！！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_08V1",
+   "slot": 43
+  },
+  {
+   "id": "eb:1223b0",
+   "jp": "母を想うフェイト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_09V1",
+   "slot": 19,
+   "dup": "term:母を想うフェイト"
+  },
+  {
+   "id": "eb:1223c4",
+   "jp": "勝つんだ……。§勝って、母さんのところに帰るんだ……！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_09V1",
+   "slot": 55
+  },
+  {
+   "id": "eb:122418",
+   "jp": "ファランクスシフト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_10V1",
+   "slot": 19,
+   "dup": "term:ファランクスシフト"
+  },
+  {
+   "id": "eb:12242c",
+   "jp": "打ち……砕けェェッッ！！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_10V1",
+   "slot": 27
+  },
+  {
+   "id": "eb:122464",
+   "jp": "意地っ張りアリサ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_11V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:122478",
+   "jp": "別にいいわよ……大事な用事なんでしょ？",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_11V1",
+   "slot": 39
+  },
+  {
+   "id": "eb:1224bc",
+   "jp": "自分の意思なのは",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_12V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:1224d0",
+   "jp": "レイジングハート、セット・アップ！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_12V1",
+   "slot": 35
+  },
+  {
+   "id": "eb:122510",
+   "jp": "月村 すずか",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_13V1",
+   "slot": 11
+  },
+  {
+   "id": "eb:12251c",
+   "jp": "……なのはちゃん、今日もだめなんだよね？",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_13V1",
+   "slot": 43
+  },
+  {
+   "id": "eb:122564",
+   "jp": "敏腕オペレータ エイミィ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_14V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:12257c",
+   "jp": "戦闘開始…かな",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_14V1",
+   "slot": 15
+  },
+  {
+   "id": "eb:1225a8",
+   "jp": "優しい少女すずか",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_15V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:1225bc",
+   "jp": "傷が痛むのかも…。§そっとしといてあげようか…？",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_15V1",
+   "slot": 51
+  },
+  {
+   "id": "eb:12260c",
+   "jp": "アリサ・バニングス",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_16V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:122620",
+   "jp": "遅いよ、なのは…！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_16V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:122650",
+   "jp": "時空管理局提督リンディ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_17V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:122668",
+   "jp": "終わりですよ……§次元震はわたしが押さえてます",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_17V1",
+   "slot": 47
+  },
+  {
+   "id": "eb:1226b4",
+   "jp": "アースラの切り札クロノ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_18V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:1226cc",
+   "jp": "どんな魔法を使っても……§過去を取り戻すことなんか、できやしない…！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_18V1",
+   "slot": 71
+  },
+  {
+   "id": "eb:122730",
+   "jp": "信じた思い なのは",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_19V1",
+   "slot": 19,
+   "dup": "term:信じた思い なのは"
+  },
+  {
+   "id": "eb:122744",
+   "jp": "二人でせーの、で、一気に封印！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_19V1",
+   "slot": 31
+  },
+  {
+   "id": "eb:122780",
+   "jp": "全力全開なのは",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_20V1",
+   "slot": 15
+  },
+  {
+   "id": "eb:122790",
+   "jp": "はじめよう……§最初で最後の、本気の勝負！！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_20V1",
+   "slot": 47
+  },
+  {
+   "id": "eb:1227dc",
+   "jp": "分け合う気持ち なのは＆フェイト",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_21V1",
+   "slot": 31,
+   "dup": "term:分け合う気持ち なのは＆フェイト"
+  },
+  {
+   "id": "eb:1227fc",
+   "jp": "フェイト・なのは「せーーーのっ！」",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_21V1",
+   "slot": 35
+  },
+  {
+   "id": "eb:12283c",
+   "jp": "制服のなのは",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_22V1",
+   "slot": 15
+  },
+  {
+   "id": "eb:122868",
+   "jp": "フェレット形態ユーノ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_23V1",
+   "slot": 23
+  },
+  {
+   "id": "eb:122880",
+   "jp": "それを手に……目を閉じて、心を澄ませて…",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_23V1",
+   "slot": 43
+  },
+  {
+   "id": "eb:1228c8",
+   "jp": "魔法の資質なのは",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_24V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:1228dc",
+   "jp": "私に教えて……魔法の、上手な使い方！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_24V1",
+   "slot": 39
+  },
+  {
+   "id": "eb:122920",
+   "jp": "結界魔導師ユーノ",
+   "en": "",
+   "box": "card.name",
+   "cards": "N1_WE06_25V1",
+   "slot": 19
+  },
+  {
+   "id": "eb:122934",
+   "jp": "なんで君たちはジュエルシードを集める！？§あれは危険なものなんだ！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_25V1",
+   "slot": 67
+  },
+  {
+   "id": "eb:122994",
+   "jp": "レイジングハート「Divine Buster」",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_26V1",
+   "slot": 35
+  },
+  {
+   "id": "eb:1229d4",
+   "jp": "受けてみて…これが私の、全力全開ッッッ！！",
+   "en": "",
+   "box": "card.flavor",
+   "cards": "N1_WE06_27V1",
+   "slot": 43
   },
   {
    "id": "eb:122a18",
@@ -17722,7 +18429,8 @@
    "en": "",
    "box": "card.name",
    "cards": "MF_S13_T14",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:アイモ"
   },
   {
    "id": "eb:122aa0",
@@ -18206,7 +18914,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_011",
-   "slot": 23
+   "slot": 23,
+   "dup": "term:テイルズ オブ ジ アビス"
   },
   {
    "id": "eb:123480",
@@ -18222,7 +18931,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_012",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:六神将"
   },
   {
    "id": "eb:1234b8",
@@ -18400,7 +19110,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_022",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:雨宮 リンドウ"
   },
   {
    "id": "eb:123830",
@@ -18440,7 +19151,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_025",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ゴッドイーター"
   },
   {
    "id": "eb:123918",
@@ -18609,7 +19321,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_035",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:ワンダーモモ"
   },
   {
    "id": "eb:123bcc",
@@ -18673,7 +19386,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_039",
-   "slot": 19
+   "slot": 19,
+   "dup": "term:ミスタードリラー"
   },
   {
    "id": "eb:123cf0",
@@ -18817,7 +19531,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_049",
-   "slot": 7
+   "slot": 7,
+   "dup": "term:ギル"
   },
   {
    "id": "eb:123fdc",
@@ -18890,7 +19605,8 @@
    "en": "",
    "box": "card.name",
    "cards": "BN_WSP_054",
-   "slot": 15
+   "slot": 15,
+   "dup": "term:エクスカリバー"
   },
   {
    "id": "eb:12418c",

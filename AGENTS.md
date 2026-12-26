@@ -5,6 +5,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone; pre-commit runs the check)
 - Build:    `python -X utf8 build.py` -> build/wsp2_en.iso (checks the dump against `rom.sha1` first)
+- Marker:   `python -X utf8 build.py --marker` -> build/wsp2_marker.iso, every string shows its tag (`work/marker.tsv`)
+- Width:    `python -X utf8 tools/textboxes.py check` (box and pixel gate; `list` = every box with its size; docs/re/text.md §Boxes)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/wsp2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen --jobs 4` (all scenes, `tools/debug/scenes.tsv`), `run SCENE`, `view ID|"text"`; needs `pip install lupa`; never ask the user to play to a scene (docs/re/scripts.md)

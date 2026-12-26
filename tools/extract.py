@@ -68,6 +68,7 @@ UNREACHED = (
 UNREACHED_HASHES = {0x7f0ab041: "unnamed copy of a deck list script", 0xd973d26a: "unnamed copy of a deck list script"}
 
 LUA_PATH = re.compile(rb"LUA/[A-Z0-9_/]+\.LUA")
+CHECK_BOX = "battlefield.245"          # the box name of table CHECKTEXTSTRING of BATTLEFIELDBASE
 MATCH_NOTE = "the game compares this string: same English everywhere, and names that contain it must keep it"
 
 
@@ -219,6 +220,19 @@ def extract_lua(scripts, terms):
     return sorted(seen.values(), key=lambda e: e["at"][0])
 
 
+def mark_compared(docs):
+    """Give every string the game compares, and every string equal to one, the same `dup`. The compared ones: noted by
+    extract_eboot and extract_lua, and the table CHECKTEXTSTRING, which the card effect engine reads its names from."""
+    entries = [e for doc in docs.values() for e in doc["entries"]]
+    for e in entries:
+        if e["box"] == CHECK_BOX:
+            e["note"] = MATCH_NOTE
+    compared = {e["jp"] for e in entries if "note" in e or "dup" in e}
+    for e in entries:
+        if e["jp"] in compared:
+            e["dup"] = term(e["jp"])
+
+
 def extract(iso=disc.ISO):
     """{script file name: document}, from the image alone."""
     d = disc.Disc(iso)
@@ -230,6 +244,7 @@ def extract(iso=disc.ISO):
             docs["bin_" + key] = {"bins": BINS[key], "entries": entries}
         docs["lua"] = {"entries": extract_lua(lua_scripts(d, elf_data), terms)}
         docs["disc"] = {"entries": [{"id": "sfo:TITLE", "jp": sfo_title(d.file(disc.SFO)), "en": "", "box": "sfo"}]}
+        mark_compared(docs)
         return docs
     finally:
         d.close()

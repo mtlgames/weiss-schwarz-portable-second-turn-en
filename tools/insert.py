@@ -1,13 +1,10 @@
-"""insert.py: script/*.json -> edited game files, for build.py.
-
-An entry with empty `en` keeps its Japanese. `marker(entry)` gives the text of the marker build: the entry's short tag
-and filler, so a screen shows which string it draws and where its box ends."""
+"""insert.py: script/*.json -> edited game files, for build.py. An entry with empty `en` keeps its Japanese."""
 import gzip
 import json
-import re
 import struct
 from pathlib import Path
 
+import bfont
 import bintbl
 import codec
 import disc
@@ -17,7 +14,6 @@ import luac
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
-FILLER = "The quick brown fox jumps over the lazy dog while seven wizards mix big potions. "
 
 
 def load(folder=SCRIPT):
@@ -25,61 +21,8 @@ def load(folder=SCRIPT):
     return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(folder.glob("*.json"))}
 
 
-def tags(docs):
-    """{entry id: tag}: a letter per file, then the entry's number in it. Entries with the same Japanese under one `dup`
-    share the first one's tag, as they must share their English."""
-    out, shared = {}, {}
-    for letter, (_, doc) in zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", sorted(docs.items())):
-        for n, e in enumerate(doc["entries"]):
-            tag = f"{letter}{n}"
-            out[e["id"]] = shared.setdefault(e["dup"], tag) if "dup" in e else tag
-    return out
-
-
-# Marker length per box: about the English a translation needs there, longer than the Japanese in every case.
-MARKER_FACTOR = {"card.ability": 2.4, "card.flavor": 2.4}
-
-
-def marker(entry, tag):
-    """Same line count and same icon tokens as the Japanese; single-line labels stay near label length."""
-    jp = entry["jp"]
-    if "\n" not in jp and "§" not in jp and "＃" not in jp and entry["box"] not in MARKER_FACTOR:
-        icons = "".join(f"[{t}]" for t in codec.TOKEN.findall(jp))
-        if icons:
-            parts = codec.TOKEN.split(jp)
-            return "".join(f"[{p}]" if k % 2 else (f"{tag} label" if p.strip("　 ") else p)
-                           for k, p in enumerate(parts))
-        return f"{tag} " + FILLER[:max(4, round(len(jp) * 1.6))].strip()
-    if entry["box"] in MARKER_FACTOR and "§" not in jp:
-        head = codec.TOKEN.match(jp)
-        return (head.group() + " " if head else "") + f"{tag} " + fill(round(len(jp) * MARKER_FACTOR[entry["box"]]))
-    out = []
-    for line in split(jp):
-        out.append(line if line in ("\n", "§", "＃") else fill(round(len(line) * 1.7)))
-    return f"{tag} " + "".join(out)
-
-
-def fill(n):
-    return (FILLER * (n // len(FILLER) + 1))[:n].strip()
-
-
-def split(text):
-    """The text cut at its line and page codes, codes kept."""
-    parts = [""]
-    for c in text:
-        if c in "\n§＃":
-            parts += [c, ""]
-        else:
-            parts[-1] += c
-    return parts
-
-
-def text_of(docs, marked=False):
-    """{id: str} of every entry that changes. marked: True, or the names of the only files to mark (to bisect)."""
-    if marked:
-        names = tags(docs)
-        return {e["id"]: marker(e, names[e["id"]]) for name, doc in docs.items() for e in doc["entries"]
-                if marked is True or name in marked}
+def english(docs):
+    """{id: str} of every translated entry."""
     return {e["id"]: e["en"] for doc in docs.values() for e in doc["entries"] if e.get("en")}
 
 
@@ -95,18 +38,23 @@ def bins(d, docs, texts):
             for (_, _, t, i), text in edits:
                 tables[int(t)][0][int(i)] = codec.encode(text)
             out[path] = bintbl.dump(tables)
-    for path in list(out):
-        listed = resize(d, path, len(out[path]))
-        if listed:
-            name, data = listed
-            if name in out:
-                raise ValueError(f"{name}: listing edited twice")
-            out[name] = data
     return out
 
 
-# A record of a listing with two values: the file name (string number) and the file's length
-LISTED = re.compile(rb"\xcc{4}.{4}\x02\0\0\0\x01\0\0\0.{4}.{4}", re.S)
+def add_listings(d, files):
+    """Add to files {path: bytes} the listings that give the length of one that changed it."""
+    for path in list(files):
+        listed = resize(d, path, len(files[path]))
+        if listed:
+            if listed[0] in files:
+                raise ValueError(f"{listed[0]}: listing edited twice")
+            files[listed[0]] = listed[1]
+    return files
+
+
+def fonts(d):
+    """The game's fonts with narrower Latin letters."""
+    return {path: bfont.latin(d.read(path), face) for path, face in bfont.FACES.items()}
 
 
 def resize(d, path, size):
@@ -122,10 +70,11 @@ def resize(d, path, size):
         if data.count(entry) != 1:
             raise ValueError(f"{name} does not list {path} with {old} bytes")
         return name, data.replace(entry, f"{path},{size}<".encode("ascii"))
-    files = list(LISTED.finditer(data))
-    if data.count(path.encode("ascii")) != 1 or not files:
-        raise ValueError(f"{name} does not list {path}")
-    at = files[-1].end() - 4             # the FRP comes first, the BXI last
+    (strings, records), = bintbl.load(data)
+    places = [at for *_, values, at in bintbl.fields(strings, records) if values[:1] == (path.encode("ascii"),)]
+    if len(places) != 1 or len(places[0]) != 2:
+        raise ValueError(f"{name} does not list {path} once")
+    at = struct.unpack_from("<I", data, 12)[0] + places[0][1]
     listed = struct.unpack_from("<I", data, at)[0]
     if listed == 0:                      # no length given: the game reads the whole file
         return None
@@ -169,6 +118,7 @@ def elf(data, docs, texts):
         for n in e["records"]:
             rules[n - 1] = codec.encode(texts.get(e["id"], e["jp"]))
     w.abilities(rules)
+    w.join_buffer()
     w.wrap_code()
     return w
 
@@ -190,11 +140,12 @@ def sfo(data, title):
     raise ValueError("PARAM.SFO has no TITLE")
 
 
-def edits(d, docs, marked=False):
-    """(loose files {path in the image: bytes}, FINAL entries {hash: bytes}, EBOOT writer)"""
-    texts = text_of(docs, marked)
+def edits(d, docs, texts):
+    """The build's changes for texts {entry id: str}: (loose files {path in the image: bytes}, FINAL entries
+    {hash: bytes}, EBOOT writer). An entry without a text keeps its Japanese."""
     loose, final = {}, {}
-    for path, data in {**bins(d, docs, texts), **scripts(d, docs, texts)}.items():
+    files = {**add_listings(d, {**bins(d, docs, texts), **fonts(d)}), **scripts(d, docs, texts)}
+    for path, data in files.items():
         if disc.FILES + path in d.files:
             packed = d.file(disc.FILES + path)[:2] == b"\x1f\x8b"      # the game hangs on a plain copy of a packed file
             loose[disc.FILES + path] = gzip.compress(data, 9, mtime=0) if packed else data

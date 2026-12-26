@@ -8,6 +8,9 @@ u16 code, u16 width, u32 width * height, u32 first pixel, u32 0; then one byte p
 """
 import struct
 import sys
+from pathlib import Path
+
+FONTS = Path(__file__).resolve().parents[1] / "fonts"
 
 
 def load(data):
@@ -21,6 +24,59 @@ def load(data):
         code, width, size, start, _ = struct.unpack_from("<2H3I", data, 16 + 16 * i)
         glyphs[code] = width, data[base + start:base + start + size]
     return height, glyphs
+
+
+def dump(data, glyphs):
+    """The font `data` with its glyphs replaced by {code: (width, pixels)}."""
+    height = load(data)[0]
+    count = len(glyphs)
+    out = bytearray(data[:16])
+    struct.pack_into("<H", out, 6, count)
+    struct.pack_into("<I", out, 12, 16 + 16 * count)
+    pixels = bytearray()
+    for code in sorted(glyphs):
+        width, pix = glyphs[code]
+        if len(pix) != width * height or (pix and max(pix) > 15):
+            raise ValueError(f"glyph {code:#06x}: {len(pix)} pixels for {width}x{height}, or a value over 15")
+        out += struct.pack("<2H3I", code, width, len(pix), len(pixels), 0)
+        pixels += pix
+    return bytes(out + pixels)
+
+
+LATIN = range(0x20, 0x7F)
+ALIASES = {0xA5: 0x5C, 0x203E: 0x7E}     # the game reads bytes 5C and 7E as the yen sign and overline, absent from its fonts
+BASELINE = 13                  # rows above it hold the capitals, as in the original glyphs
+# Latin faces (docs/fonts.md): path under fonts/, size, weight axis or None. FONTSTORY2 is drawn 1:1. FONTDEFAULT also
+# fills the card text canvas, which the screen shows at 0.59 of its width, so it stays wider.
+FACES = {"FONT/FONTSTORY2/FONTSTORY2.PGF": ("RobotoCondensed-wght.ttf", 15, 430),
+         "SYSTEM/FONTDEFAULT/FONTDEFAULT.PGF": ("MPLUS1p-Medium.ttf", 14, None)}
+
+
+def latin(data, face):
+    """The font with ASCII drawn from another face; everything else stays."""
+    from PIL import Image, ImageDraw, ImageFont
+    name, size, weight = face
+    font = ImageFont.truetype(str(FONTS / name), size)
+    if weight:
+        font.set_variation_by_axes([weight])
+    height, glyphs = load(data)
+    for code in LATIN:
+        c = chr(code)
+        left, _, right, _ = font.getbbox(c, anchor="ls")
+        advance = max(3, round(font.getlength(c)))
+        shift = max(0, -left)                      # nothing may hang over the cell's edges: the engine cuts there
+        width = max(advance, right + shift) if c != " " else max(4, advance)
+        im = Image.new("L", (width, height))
+        ImageDraw.Draw(im).text((shift, BASELINE), c, font=font, fill=255, anchor="ls")
+        glyphs[code] = width, bytes(round(v / 17) for v in im.tobytes())
+    for code, same in ALIASES.items():
+        glyphs[code] = glyphs[same]
+    return dump(data, glyphs)
+
+
+def widths(data):
+    """{character: advance in pixels}"""
+    return {chr(code): w for code, (w, _) in load(data)[1].items()}
 
 
 def main():

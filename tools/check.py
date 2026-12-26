@@ -23,7 +23,8 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(JOBS) as pool:
         for path, code, out in pool.map(run, files):
             lines = [x for x in out.splitlines() if x.strip() and "ecryption successful" not in x]
-            print(f"{'FAIL' if code else 'ok  '} {path.name}: " + ("\n" + "\n".join(lines) if code else lines[-1]))
+            summary = next((x for x in reversed(lines) if " passed" in x), lines[-1] if lines else "no output")
+            print(f"{'FAIL' if code else 'ok  '} {path.name}: " + ("\n" + "\n".join(lines) if code else summary))
             bad += bool(code)
     print("check:", "FAIL" if bad or not files else "ok")
     return 1 if bad or not files else 0

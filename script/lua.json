@@ -3104,7 +3104,9 @@
    "at": [
     "LUA/DECKEDIT.LUA 0 178",
     "LUA/NETWORKTRADE.LUA 0 167"
-   ]
+   ],
+   "dup": "term:病気",
+   "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
   },
   {
    "id": "lua:d1686295",

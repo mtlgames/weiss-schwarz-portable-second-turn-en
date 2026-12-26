@@ -79,7 +79,8 @@
    "id": "bin:limited_separate:102:15",
    "jp": "セイバー",
    "en": "",
-   "box": "limited_separate.102"
+   "box": "limited_separate.102",
+   "dup": "term:セイバー"
   },
   {
    "id": "bin:limited_separate:102:16",

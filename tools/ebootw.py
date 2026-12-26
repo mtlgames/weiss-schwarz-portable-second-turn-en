@@ -16,17 +16,30 @@ from pathlib import Path
 
 import eboot
 
-BLOB_MAX = 0x60000
+BLOB_MAX = 0x80000            # 0xA0000 of added memory was played without trouble (docs/re/text.md)
+JOIN, JOIN_SIZE = 0x270B20, 4096
 RECORDS, RECORD_COUNT, RECORD_SIZE = eboot.RECORDS, eboot.RECORD_COUNT, eboot.RECORD_SIZE
 TABLE = eboot.EFFECTS[0] + 0xCC          # 0x160CB4: the piece pointers behind the keywords, 1256 relocated words
 
 R_WORD, R_HI16, R_LO16 = 2, 5, 6
 
-WRAP = [      # address, old instruction, new instruction
+# Word wrap. The line breaker at 0x13470 keeps a run of digits together, but only when the character that did not fit is
+# closing punctuation. Here the run is any printable ASCII, checked every time; and a space never overflows, so no line
+# starts with one. A word wider than its box is drawn nowhere: the width gate (boxes.py) must refuse it.
+WRAP = [      # address, old instruction, new instruction (None: inside the composer, dead since ability_code)
+    (0x134C4, 0x52A00017, 0),            # beql s5, zero, 0x13524 -> nop
     (0x134D4, 0x28A60030, 0x28A60021),   # slti a2, char, '0' -> '!'
     (0x134DC, 0x28A5003A, 0x28A5007F),   # slti a1, char, '9' + 1 -> '~' + 1
     (0x134EC, 0x28A60030, 0x28A60021),   # the same two for the character before
     (0x134F4, 0x28A5003A, 0x28A5007F),
+    (0x1351C, 0x28A60030, 0x28A60021),   # and for the ones further back
+    (0x10E24, 0x16400012, 0x16402CC1),   # glyph does not fit: bnez s2, 0x10E70 -> 0x1C12C
+    (0x1C12C, None, 0x96840000),         # lhu a0, 0(s4)
+    (0x1C130, None, 0x34050020),         # ori a1, zero, ' '
+    (0x1C134, None, 0x1485D34E),         # bne a0, a1, 0x10E70    not a space: end the line
+    (0x1C138, None, 0x34050008),         # ori a1, zero, 8
+    (0x1C13C, None, 0x1000D33B),         # b 0x10E2C              a space: go on as if it fitted
+    (0x1C140, None, 0),
 ]
 
 
@@ -94,9 +107,9 @@ class Writer:
         for at in self.pointers.get(old, ()):
             base = self.elf.bases[at]
             self.word(at, new - base, "pointer")
-        for lui, lo, base in self.code.get(old, ()):
+        for luis, lo, base in self.code.get(old, ()):
             value = new - base
-            for at, half in ((lui, (value + 0x8000) >> 16), (lo, value & 0xFFFF)):
+            for at, half in (*((p, (value + 0x8000) >> 16) for p in luis), (lo, value & 0xFFFF)):
                 off = self.elf.offset(at)
                 w = struct.unpack_from("<I", self.orig, off)[0]
                 self.word(at, w & 0xFFFF0000 | half & 0xFFFF, "code reference")
@@ -166,9 +179,19 @@ class Writer:
                 raise ValueError(f"{at:#x} is relocated")
             self.word(at, w, "ability code")
 
+    def join_buffer(self):
+        """The game joins text (a card's abilities, among others) in 512 bytes at JOIN without checking the length. The
+        random number generator follows, then the hash table of all names: 600 bytes stop every script. Bigger buffer."""
+        self.blob += bytes(-len(self.blob) % 16)
+        at = self.blob_at + len(self.blob)
+        self.blob += bytes(JOIN_SIZE)
+        self.point(JOIN, at)
+
     def wrap_code(self):
         for at, old, new in WRAP:
-            self.put(at, struct.pack("<I", new), "word wrap", struct.pack("<I", old))
+            if at in self.elf.fixups:
+                raise ValueError(f"{at:#x} is relocated")
+            self.put(at, struct.pack("<I", new), "word wrap", None if old is None else struct.pack("<I", old))
 
     # ---- output ----
     def finish(self):
@@ -177,28 +200,50 @@ class Writer:
         return grow(bytes(self.data), self.blob_at, bytes(self.blob)) if self.blob else bytes(self.data)
 
 
-def code_references(elf):
-    """{target: [(lui address, addiu address, base) or None]}: strings the code loads with a lui/addiu pair. None: the
-    lui also serves another address, so the reference cannot move."""
+def code_pairs(elf):
+    """{address of a low-half instruction: (addresses of its luis, target, base)}. The relocation table lists the high
+    halves (several when code paths join) right before a low half; further low halves of the same lui come without one and
+    take the nearest lui of their register above them."""
+    groups, waiting, luis = {}, [], ()                # lui -> all luis of its group; low halves without a group
     pairs = {}
-    los = sorted(a for a, (kind, _) in elf.fixups.items() if kind == R_LO16)
-    for at in los:
-        w = elf.word(at)
-        rs = w >> 21 & 31
+
+    def pair(at, luis):
+        base, low = elf.fixups[at][1], elf.word(at) & 0xFFFF
+        targets = {((elf.word(p) & 0xFFFF) << 16) + low - (0x10000 if low & 0x8000 else 0) + base for p in luis}
+        if len(targets) != 1:
+            raise ValueError(f"{at:#x}: its high halves disagree")
+        pairs[at] = luis, targets.pop(), base
+
+    for at, (kind, _) in elf.fixups.items():
+        if kind == R_HI16:
+            luis += (at,)
+        elif kind == R_LO16 and luis:
+            groups.update((p, luis) for p in luis)
+            pair(at, luis)
+            luis = ()
+        elif kind == R_LO16:
+            waiting.append(at)
+    for at in waiting:
+        register = elf.word(at) >> 21 & 31
         for p in range(at - 4, max(at - 4000, 0), -4):
-            x = elf.word(p)
-            if x >> 26 == 0x0F and x >> 16 & 31 == rs and elf.fixups.get(p, (0,))[0] == R_HI16:
-                low = w & 0xFFFF
-                base = elf.fixups[at][1]
-                pairs[at] = p, ((x & 0xFFFF) << 16) + low - (0x10000 if low & 0x8000 else 0) + base, base
+            if p in groups and elf.word(p) >> 16 & 31 == register:
+                pair(at, groups[p])
                 break
+    return pairs
+
+
+def code_references(elf):
+    """{target: [(lui addresses, address of the low half, base) or None]}. None: a lui also serves another address, so
+    the reference cannot move."""
+    pairs = code_pairs(elf)
     targets = {}
-    for p, target, _ in pairs.values():
-        targets.setdefault(p, set()).add(target)
+    for luis, target, _ in pairs.values():
+        for p in luis:
+            targets.setdefault(p, set()).add(target)
     out = {}
-    for at, (p, target, base) in pairs.items():
-        is_addiu = elf.word(at) >> 26 == 0x09
-        out.setdefault(target, []).append((p, at, base) if len(targets[p]) == 1 and is_addiu else None)
+    for at, (luis, target, base) in pairs.items():
+        alone = all(len(targets[p]) == 1 for p in luis)
+        out.setdefault(target, []).append((luis, at, base) if alone else None)
     return out
 
 

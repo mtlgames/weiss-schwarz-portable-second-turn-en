@@ -11,15 +11,14 @@ import codec
 TEXT = (0x109940, 0x13EF40)       # every string of text sits in this range of .rodata
 EFFECTS = (0x160BE8, 0x162054)    # pointer table of the pieces card effect text is composed from
 KEYWORDS = (0x160BF8, 0x160CB4)   # the part of it that card searches compare (0x660D8): アンコール, 応援, 絆／「...」 ...
-CARDS, CARD_COUNT, CARD_SIZE = 0x149588, 1203, 60
+CARDS, CARD_COUNT, CARD_SIZE = 0x149588, 1232, 60      # the table ends where RECORDS starts
 RECORDS, RECORD_COUNT, RECORD_SIZE = 0x15B648, 1096, 20     # ability records; a card has four numbers (1 up) at 0x2C
 # Record field (offset, signed size), its part of the pointer table, in the order 0x1BDE8 joins them. The two parts
 # at 8 and 9 are the cost, put in brackets.
 RECORD_FIELDS = [(5, "b", 0x160BE8), (6, "b", 0x160BF4), (7, "b", 0x160BF8), (8, "b", 0x160CB4), (9, "b", 0x160CCC),
                  (10, "b", 0x160DC4), (11, "b", 0x160DD0), (12, "b", 0x160F78), (13, "b", 0x16105C),
                  (14, "<h", 0x161060), (16, "<h", 0x161358)]
-CARD_ID = re.compile(rb"[A-Z]{2}_[0-9A-Z]+_[0-9A-Z]+")
-CARD_NO = re.compile(rb"[A-Z]{2}/")
+CARD_ID = re.compile(rb"[A-Z][A-Z0-9]_[0-9A-Z]+_[0-9A-Z]+")
 # Pointer words of one card record: id, number, name, rarity, type, color, trait, trait, flavor (then 6 data words)
 CARD_FIELDS = {2: "card.name", 6: "card.trait", 7: "card.trait", 8: "card.flavor"}
 
@@ -116,13 +115,12 @@ def strings(elf):
 def cards(elf):
     """[(card id, {field index: string address})] in table order."""
     out = []
-    for at, target in sorted(elf.words.items()):
-        nxt = elf.words.get(at + 4)
-        if nxt is None or not (TEXT[0] <= target < TEXT[1] and TEXT[0] <= nxt < TEXT[1]):
-            continue
-        if CARD_ID.fullmatch(elf.raw(target)) and CARD_NO.match(elf.raw(nxt)):
-            out.append((elf.raw(target).decode("ascii"),
-                        {k: elf.words[at + 4 * k] for k in CARD_FIELDS if at + 4 * k in elf.words}))
+    for at in range(CARDS, CARDS + CARD_SIZE * CARD_COUNT, CARD_SIZE):
+        name = elf.raw(elf.words[at])
+        if not CARD_ID.fullmatch(name):
+            raise ValueError(f"card record {at:#x}: id {name!r}")
+        out.append((name.decode("ascii"),
+                    {k: elf.words[at + 4 * k] for k in CARD_FIELDS if at + 4 * k in elf.words}))
     return out
 
 

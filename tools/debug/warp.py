@@ -8,6 +8,8 @@ redirect, string viewer). It is never released. PPSSPP has no Lua hooks, so warp
     python -X utf8 tools/debug/warp.py regen [SCENE...] [--jobs 3] [--update]              # all scenes.tsv rows
     python -X utf8 tools/debug/warp.py view ID[:LINE] | "literal text" ...                 # string viewer
 
+A cfg with "decks" makes the menu's third item open the deck editor with eight filled decks (decks.lua).
+
 scenes.tsv: name, cfg (JSON for warp.lua), steps after the boot route (route-str syntax), proof (thumbnail of the
 final frame, written by --update and compared by regen). regen keeps a savestate per scene in work/states/.
 """
@@ -15,6 +17,7 @@ import argparse
 import concurrent.futures
 import hashlib
 import json
+import struct
 import subprocess
 import sys
 import threading
@@ -22,6 +25,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+import disc  # noqa: E402
+import ebootw  # noqa: E402
 import iso9660  # noqa: E402
 import luac  # noqa: E402
 
@@ -29,6 +34,11 @@ HERE = ROOT / "tools/debug"
 SCENES = HERE / "scenes.tsv"
 WORK = ROOT / "work/debug"
 TARGET = "PSP_GAME/USRDIR/FILES/LUA/LOGOLIMITED.LUA"
+EBOOT = "PSP_GAME/SYSDIR/EBOOT.BIN"
+THIRD_ITEM = "PSP_GAME/USRDIR/FILES/LUA/LIMITEDSEPARATE.LUA"     # a loose file; DECKEDIT.LUA itself is in the archive
+# (address, old instruction, new instruction). 0x1C514 runs before every native draw and starts the generator from the
+# clock the first time; here from a constant (docs/re/scripts.md). The jal before it is relocated: never replace that.
+SEEDS = ((0x1C540, 0x00402825, 0x34050000 | 20101),)     # move a1, v0 -> ori a1, zero, 20101
 BOOT = ROOT / "tools/routes/boot.txt"
 CHARAS = ("NA1 SY1 IDRG1 ABKW1 FS1 IM1 MK1 MF1 NA2 SY2 IDRG2 ABKW2 FS2 IM2 MK2 MF2").split()
 UNLOCK = dict({"LMITEDCHARAOPEN": 65535}, **{f"LIMITEDWINCOUNT{c}": 1 for c in CHARAS})
@@ -80,8 +90,34 @@ def read_file(iso, path):
     raise SystemExit(f"{iso}: no {path}")
 
 
-def build(base, cfg, out):
-    iso9660.patch(str(base), str(out), {TARGET: patch_menu(read_file(base, TARGET), cfg)})
+def fixed_draws(eboot):
+    """The EBOOT with the random generator started from a constant: shuffles, first player and opponents repeat."""
+    plain = bytearray(disc.decrypt(eboot))
+    for address, old, new in SEEDS:
+        at = address + 0xC0
+        found = struct.unpack_from("<I", plain, at)[0]
+        if found != old:
+            raise SystemExit(f"EBOOT {address:#x}: {found:#010x}, not the seed code this patch replaces")
+        struct.pack_into("<I", plain, at, new)
+    return ebootw.sign(bytes(plain))
+
+
+def editor_with_decks(base):
+    """DECKEDIT.LUA of the build with decks.lua in front."""
+    d = disc.Disc(base)
+    try:
+        p = luac.load(d.read("LUA/DECKEDIT.LUA"))
+    finally:
+        d.close()
+    luac.prepend_call(p, luac.compile_source((HERE / "decks.lua").read_bytes()))
+    return luac.dump(p)
+
+
+def build(base, cfg, out, eboot):
+    files = {TARGET: patch_menu(read_file(base, TARGET), cfg), EBOOT: eboot}
+    if cfg.get("decks"):
+        files[THIRD_ITEM] = editor_with_decks(base)
+    iso9660.patch(str(base), str(out), files)
 
 
 def route(steps):
@@ -120,6 +156,7 @@ class Images:
 
     def __init__(self, base):
         self.base, self.made, self.lock = base, {}, threading.Lock()
+        self.eboot = fixed_draws(read_file(base, EBOOT))
 
     def __enter__(self):
         return self
@@ -130,7 +167,7 @@ class Images:
             if key not in self.made:
                 WORK.mkdir(parents=True, exist_ok=True)
                 iso = WORK / f"debug-{key}.iso"
-                build(self.base, cfg, iso)
+                build(self.base, cfg, iso, self.eboot)
                 self.made[key] = iso
             return self.made[key]
 
@@ -203,7 +240,7 @@ def cmd_regen(a):
     if a.update:
         head = [x for x in SCENES.read_text(encoding="utf-8").splitlines() if x.startswith("#")]
         body = ["\t".join((n, json.dumps(c, separators=(",", ":")), s, p)) for n, c, s, p in rows]
-        SCENES.write_text("\n".join(head + body) + "\n", encoding="utf-8")
+        SCENES.write_text("\n".join(head + body) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(want) - bad}/{len(want)} scenes reached from a cold boot")
     return 1 if bad or not want else 0
 
