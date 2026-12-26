@@ -34,6 +34,11 @@ def eboot():
     return path.read_bytes()
 
 
+def safe(rel):
+    """True for a plain relative path: names come from strings on the disc, so none may leave the output folder."""
+    return all(part not in ("", ".", "..") for part in rel.split("/"))
+
+
 def name_index(hashes, blobs):
     """{hash: path} for every candidate path found in the blobs whose hash is in the archive."""
     tokens = set()
@@ -43,7 +48,7 @@ def name_index(hashes, blobs):
 
     def add(t):
         h = brp.name_hash(t)
-        if h in hashes:
+        if h in hashes and safe(t.decode("ascii")):
             names[h] = t.decode("ascii")
 
     for t in tokens:
