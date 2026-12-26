@@ -11,6 +11,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/wsp2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen --jobs 4` (all scenes, `tools/debug/scenes.tsv`), `run SCENE`, `view ID|"text"`; needs `pip install lupa`; never ask the user to play to a scene (docs/re/scripts.md)
 - Extract:  `python -X utf8 tools/extract.py` -> `script/*.json` (keeps English; ids and `dup` in its docstring, docs/re/text.md)
+- Reach:    `python -X utf8 tools/reach.py check` (every message the limited modes can show has English; `list`)
+- Review:   `python -X utf8 tools/review.py run` (codex reads every batch changed since its last review; `list`, `check`), `tools/samewords.py` (same rule, different words)
+- Graphics: `python -X utf8 tools/gfx.py view|draw|check` (`gfx/*.tsv`), `tools/cardart.py sheet OUT.png CARD...` (cards), `tools/pmf.py sheet OUT.png` (climax movies); docs/re/graphics.md
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9, not written yet; never publish without the user)
 - Archives: `python -X utf8 tools/brp.py x work/iso/PSP_GAME/USRDIR/FILES work/final` (after `tools/skill.py iso9660.py x rom/wsp2.iso work/iso`)
 - Formats:  `tools/unpack.py` (-> `work/unpacked/`), `luac.py`, `bintbl.py`, `bfont.py`, `gfxsheet.py`

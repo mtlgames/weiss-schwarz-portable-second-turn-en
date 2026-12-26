@@ -33,3 +33,10 @@
 - platform-psp.md: PMF movies can be edited in place: encode only the changed GOPs (x264, Main@2.1, no B frames, AUD, HRD),
   refill the same packs, rewrite the 0xBF index packet (`tools/pmf.py`; first written for seitokai-no-ichizon-lv-2).
 - emulator-qa.md: two warp runs at once need their own `--work` folder.
+- graphics.md §Edit: a GMO may name a texture whose picture stands in another model of the file or loose behind it, and the
+  text meshes may hang on a second copy: collect the cuts by texture name (`tools/gmo.py`), or per-character banners tear.
+- graphics.md §Checks: a before/after sheet can't show torn banners; see each skin's banners move in the emulator once.
+- pipeline.md §Extract: a hand-made "never shown" list needs a proof (`tools/reach.py` walks the scripts' branches with the
+  reachable modes); one of 130 entries was wrong and only a faded frame showed it.
+- graphics.md §Edit: a sprite's box hides slanted and stepped edges: rasterise the model's triangles before widening a label
+  ("Hand" lost its d in most skins and left a stray letter in the neighbouring mesh).

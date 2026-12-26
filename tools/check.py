@@ -1,6 +1,7 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it).
 
-Runs every test file under tests/, the text lint (`batches.py check`), the width gate (`textboxes.py check`), the review
+Runs every test file under tests/, the text lint (`batches.py check`), the English
+of every message the limited modes can show (`reach.py check`), the width gate (`textboxes.py check`), the review
 gate (`review.py check`: every batch reviewed, no finding open), the graphics gate (`gfx.py check`: every row of the survey
 drawn or ruled out in gfx/scope.tsv), the fit of the card pictures (`cardart.py check`) and the layout of the climax
 movies (`pmf.py check`), each in its own process and side by side (they only read the ROM and the repo). Exit non-zero on any failure."""
@@ -13,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 JOBS = 6
 
 
-TEXT = [ROOT / f"tools/{x}.py" for x in ("batches", "textboxes", "review", "gfx", "cardart", "pmf")]
+TEXT = [ROOT / f"tools/{x}.py" for x in ("batches", "reach", "textboxes", "review", "gfx", "cardart", "pmf")]
 
 
 def run(path):

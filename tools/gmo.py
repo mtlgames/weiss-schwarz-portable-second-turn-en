@@ -39,8 +39,41 @@ def vertices(d, p, head, size):
 
 
 def sprites(d):
-    """{GIM offset: [(u0, v0, u1, v1)]} in texture units (0..1) over the whole file."""
-    out, i = {}, d.find(MAGIC)
+    """{GIM offset: [(u0, v0, u1, v1)]}: the box around each strip of `strips`."""
+    return {at: [(min(u for u, _ in s), min(v for _, v in s), max(u for u, _ in s), max(v for _, v in s)) for s in found]
+            for at, found in strips(d).items()}
+
+
+def strips(d):
+    """{GIM offset: [((u, v), ...)]}, triangle strips in texture units (0..1) over the whole file.
+
+    A model may name a texture whose picture another model of the file holds, or a loose GIM behind it, and the same
+    picture may be embedded several times with other meshes on each: every copy gets the strips of all of them."""
+    out, names = by_reference(d)
+    held = {at for places in names.values() for at in places}
+    loose = [at for at in find_all(d, b"MIG.00.1PSP") if at not in held]
+    result = {}
+    for (name, at, model), rects in out.items():
+        if at >= 0:
+            picture = d[at:at + struct.unpack_from("<I", d, at + 20)[0] + 16]
+            places = [x for x in names[name] if d.startswith(picture, x)]
+        else:
+            places = names.get(name) or [x for x in loose if x > model][:1]
+        for x in places:
+            result.setdefault(x, []).extend(rects)
+    return result
+
+
+def find_all(d, what):
+    i = d.find(what)
+    while i >= 0:
+        yield i
+        i = d.find(what, i + 1)
+
+
+def by_reference(d):
+    """({(texture name, offset of its picture or -1, offset of the model): strips}, {name: offsets of pictures})."""
+    out, names, i = {}, {}, d.find(MAGIC)
     while i >= 0:
         end = d.find(MAGIC, i + 16)
         everything = list(deep(d, i + 16, end if end > 0 else len(d)))
@@ -50,7 +83,10 @@ def sprites(d):
             textures, materials, parts = [], [], []
             for p, k, head, size, inner in chunks(d, *inside):
                 if k == 0xA:
-                    textures.append(d.find(b"MIG.00.1PSP", p, p + size))
+                    name, at = d[p + 16:p + head].rstrip(b"\0"), d.find(b"MIG.00.1PSP", p, p + size)
+                    textures.append((name, at, m))
+                    if at >= 0:
+                        names.setdefault(name, []).append(at)
                 elif k == 8:
                     refs = [struct.unpack_from("<I", d, q + 8)[0] & 0xFFF for q, t, *_ in deep(d, *inner) if t == 0x8091]
                     materials.append(refs)
@@ -77,11 +113,10 @@ def sprites(d):
                                 break
                             uv = [points[x] for x in struct.unpack_from(f"<{count}H", d, at) if x < len(points)]
                             if uv:
-                                us, vs = zip(*uv)
                                 for look in looks:
-                                    out.setdefault(textures[look], []).append((min(us), min(vs), max(us), max(vs)))
+                                    out.setdefault(textures[look], []).append(tuple(uv))
         i = end
-    return out
+    return out, names
 
 
 def main():

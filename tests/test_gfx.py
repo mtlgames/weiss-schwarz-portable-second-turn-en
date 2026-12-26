@@ -58,6 +58,24 @@ class Pictures(unittest.TestCase):
         img = gimw.read(old)[0]
         np.testing.assert_array_equal(gimw._palette(new, img), gimw._palette(old, img))
 
+    def test_word_across_character_sprites_is_torn(self):
+        # MAIN PHASE of this skin is seven sprites; PHASE belongs to the first row's
+        source, offset = "BATTLESKIN/BATTLESKINRG1/INTEGRATE.FRP", "47B88"
+        data = self.disc.read(source)
+        rows = next(rows for s, o, rows in gfx.group("skinRG") if (s, o) == (source, offset))
+        self.assertEqual(gfx.torn(data, int(offset, 16), rows), [])
+        one = dict(rows[0], box="143,96,225,32", text="Main Phase", words=rows[0]["words"])
+        self.assertEqual(gfx.torn(data, int(offset, 16), [one]), ["Main Phase"])
+
+    def test_hand_label_ends_with_its_mesh(self):
+        # the battle display is two meshes that both stop at x = 64 beside "Hand"; ink past it is cut off in one half
+        # and turns up as a stray letter in the other
+        labels = [(name, gfx.rect(r["box"])) for name in gfx.groups() if name.startswith("skin")
+                  for _, _, rows in gfx.group(name) for r in rows if r["text"] == "Hand"]
+        self.assertEqual(len(labels), 24)
+        for name, (x, _, w, _) in labels:
+            self.assertLessEqual(x + w, 64, name)
+
     def test_menu_pictures_change_only_in_their_boxes(self):
         for name in ("limited", "status"):
             for source, offset, rows in gfx.group(name):

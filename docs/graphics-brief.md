@@ -14,7 +14,10 @@ the table, at build time and for your checks. Work only on the images named in y
    when mirrored) at which the text reads normally. It prints the ink patches with their colours, and the sprites the 3D
    models cut out of the image (magenta frames). **English that crosses a sprite's edge is cut off or torn apart in the
    game**, so each text stays inside the sprite that held its Japanese. Often one sprite is one Japanese character (勝 | 利 | !):
-   then give each sprite its own word or part (YOU | WIN | !!). No sprites printed = stay within 2 px of the Japanese ink.
+   then give each sprite its own word or part (YOU | WIN | !!). Two or more
+   cells side by side under one word = one cell per character: spread the letters over them (ST | A | N | D), as
+   `gfx/skinRG.tsv` does (`gfx.py check` calls the word "torn" otherwise). No sprites printed = stay within 2 px of the
+   Japanese ink.
 2. Write the rows: `clear` takes the Japanese away, `box` + `text` + `style` draws the English. Keep the anchor: text that a
    number or another sprite follows stays at the same edge (`align=l` or `r`).
 3. `python -X utf8 tools/gfx.py draw <group>`, Read `work/gfx/<group>.png` (original above, English below; crop and enlarge

@@ -47,6 +47,10 @@ All game text is Shift-JIS (cp932). No pointer tables to patch in data files: bo
   name). For every match term T and name or trait N, `T_en in N_en` must hold exactly when `T_jp in N_jp` does. Terms:
   Lua constants (`EXTRACTION`, `ADDDISTINCTION`, `ADDCARDNAME`, `searchtable`), EBOOT strings from 0x13E130 and
   0x13E7C0, and BIN battlefield table 245 (`CHECKTEXTSTRING`). Entries that must stay equal share a `dup`.
+- When an English name holds a search term its Japanese does not, the build swaps one letter of it for a twin: a
+  half-width kana slot of the font that is drawn as the same Latin letter (`bfont.TWINS`, `cardlint.guard`). It reads the
+  same and no longer matches. Five traits too wide for their plate use a condensed alphabet in other such slots
+  (`bfont.CONDENSED`), in every copy, so they still match each other.
 
 ## Scope of `script/` (decisions.md D10)
 `tools/extract.py` lists it: the BIN files of the limited menus, battle, deck edit, network and system; the Lua
@@ -80,5 +84,7 @@ FRP, GIM, GMO and AT3 files hold no text strings (kana byte runs in them are pix
 - The side panel in battle shows the first 7 lines of the rules text and cuts the rest, as the original does; triangle
   opens all of it (9 lines of 479 px, climax cards 11 of 383 px).
 - One string can serve several message ids and boxes; the narrowest counts.
-- `textboxes.UNUSED` are strings no player of this disc sees (main game, network). The partner's request text (message
+- `textboxes.UNUSED` are strings no player of this disc sees (main game, network). `tools/reach.py check` proves it for
+  every message a script asks for by number, by walking the scripts' branches with modes 6-8 (its GUARDED names the few
+  guards it can't follow); 869 準備完了！ had been ruled "network" by hand and was on screen before every battle. The partner's request text (message
   358) is set in every battle, but the limited modes only ever show the rival's portrait there, without text.

@@ -535,6 +535,7 @@ MENU/TUTORIALSELECT/INTEGRATE.FRP	209C0	1	256x512	menu-label	第1講座 ヴァ�
 MENU/TUTORIALSELECT/INTEGRATE.FRP	40EC0	1	256x512	menu-label	6.1 基本用語編 / 6.2 その他のファイト領域編 / 6.3 山札のリフレッシュ編 / 6.4 永続能力編 / 6.5 起動能力編 / 6.6 自動能力編 / 6.7 キャラのパワー不足編 / 6.8 トリガーアイコン編 / 6.9 キャラの特徴編 / 6.10 デッキ構築のルール編 / 6.11 デッキ構築のヒント編 / 6.12 勝利への近道編その1 / 6.13 勝利への近道編その2 / 6.14 勝利への近道編その3 / 6.15 コンフィグ編	tutorial submenu
 MENU/TUTORIALSELECT/INTEGRATE.FRP	661D0	1	64x256	title	チュートリアル	stored rotated
 NOWLOADINGDATA/NOWLOADING0/INTEGRATE.FRP	98B4	1	512x512	help-text	ご注意 ゲームソフトを権利者の許諾なく、... ダメ!!!違法コピー!!!	anti-piracy screen, about 170 chars
+NOWLOADINGDATA/NOWLOADING1/INTEGRATE.FRP	11184	8	128x256	title	ヴァイスシュヴァルツ / ポータブル	kana under the logo of the loading screen; found in the emulator
 NOWLOADINGDATA/NOWLOADINGDATE/INTEGRATE.FRP	53000	1	128x256	menu-label	4月-3月 / 1週 2週 3週 4週 / 前半 後半	calendar date glyphs
 NOWLOADINGDATA/NOWLOADINGDATE/INTEGRATE.FRP	5B554	1	128x512	menu-label	ゴールデンウィーク / 修学旅行 / 夏休み開始日 / 猛暑の特異日 / 体育祭 / 文化祭 / クリスマス / 正月 / 卒業式 / バレンタインデー / ホワイトデー / 学連 / トーナメント	calendar events
 SHEET/SHEET2PLAYER/INTEGRATE.FRP	575C	2	256x512	menu-label	ストック / レベル0-3 / クライマックス / 前列 / 後列 / クロック / 控え室 / 山札 / 思い出 / スタンドフェイズ ドローフェイズ クロックフェイズ メインフェイズ クライマックスフェイズ アタックフェイズ エンドフェイズ	default playmat, rotated; phase names are dim, partly unclear

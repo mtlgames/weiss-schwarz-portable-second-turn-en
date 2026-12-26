@@ -264,11 +264,46 @@ def redraw(picture, rows, problems=None):
             if problems is None:
                 raise ValueError(message)
             problems.append(message)
-        lh, lw = layer.shape[:2]
-        px = x + {"l": 0, "c": (w - lw) // 2, "r": w - lw}[o.get("align", "c")]
-        py = y + {"t": 0, "m": (h - lh) // 2, "b": h - lh}[o.get("valign", "m")]
-        paint(a, layer, px, py)
+        paint(a, layer, *corner((x, y, w, h), layer, o))
     return picture
+
+
+def corner(box, layer, o):
+    """Where the lettering's top left corner goes in its box."""
+    (x, y, w, h), (lh, lw) = box, layer.shape[:2]
+    return (x + {"l": 0, "c": (w - lw) // 2, "r": w - lw}[o.get("align", "c")],
+            y + {"t": 0, "m": (h - lh) // 2, "b": h - lh}[o.get("valign", "m")])
+
+
+def torn(data, at, rows):
+    """The texts of an image's rows that its models tear apart. Some skins cut a banner into one sprite per Japanese
+    character and move each on its own: there every text must stand whole inside one such cell."""
+    h, w = gimw.read(data, at)[1].shape[:2]
+    bad = []
+    for r in rows:
+        if r["text"] == "-":
+            continue
+        parts = cuts(data, at, r["turn"], w, h)
+        cells = [c for c in parts if 20 < c[2] < 60 and 20 < c[3] < 40]
+        if not cells:
+            continue
+        box = rect(r["box"])
+        layer, _, o = lettering(r["text"], r["words"], box[2:])
+        px, py = corner(box, layer, o)
+        ys, xs = np.nonzero(layer[..., 3] > 150)
+        x0, y0, x1, y1 = px + xs.min(), py + ys.min(), px + xs.max() + 1, py + ys.max() + 1
+
+        def inside(c, slack=3):
+            return (c[0] - slack <= x0 and c[1] - slack <= y0
+                    and x1 <= c[0] + c[2] + slack and y1 <= c[1] + c[3] + slack)
+
+        touched = [c for c in cells if x0 + 3 < c[0] + c[2] and c[0] < x1 - 3 and y0 + 3 < c[1] + c[3] and c[1] < y1 - 3]
+        # side by side in one row; tiles above each other or far apart are pieces of one flat mesh and show the text whole
+        row = any(abs(a[1] - b[1]) < 3 and abs(a[3] - b[3]) < 3 and abs(a[0] + a[2] - b[0]) < 6
+                  for a in touched for b in touched)
+        if row and len({c[1] // 3 for c in touched}) < 3 and not any(inside(c) for c in parts):
+            bad.append(r["text"])
+    return bad
 
 
 def path_of(source):
@@ -456,7 +491,11 @@ def survey():
 def check():
     d, problems = disc.Disc(), []
     edits(d, problems=problems)
-    drawn = {(s, o) for name in groups() for s, o, _ in group(name)}
+    images = [image for name in groups() for image in group(name)]
+    for source, offset, rows in images:
+        problems += [f"torn: {source} {offset}: {text!r} is not inside one sprite"
+                     for text in torn(d.read(path_of(source)), int(offset, 16), rows)]
+    drawn = {(s, o) for s, o, _ in images}
     scope = [(re.compile(r["pattern"]), r["verdict"]) for r in table(GFX / "scope.tsv")]
     count, copies = {}, {}
     for r in table(GFX / "copies.tsv"):
