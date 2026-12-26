@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import bfont  # noqa: E402
 import bintbl  # noqa: E402
+import cardlint  # noqa: E402
 import codec  # noqa: E402
 import disc  # noqa: E402
 import eboot  # noqa: E402
@@ -132,8 +133,9 @@ class Insert(unittest.TestCase):
         for e in self.docs["lua"]["entries"]:
             for at in e["at"]:
                 path, proto, index = at.rsplit(" ", 2)
+                name, where = cardlint.AS_NAME.get(e["jp"], ("", ()))      # 愛 the character, not the trait
                 self.assertEqual(dict(luac.walk(luac.load(built[path])))[proto].consts[int(index)],
-                                 codec.encode(self.texts[e["id"]]))
+                                 codec.encode(name if path in where else self.texts[e["id"]]))
 
 
 @unittest.skipUnless(disc.ISO.is_file(), "no ROM")

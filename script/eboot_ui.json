@@ -397,7 +397,7 @@
   {
    "id": "eb:13e130",
    "jp": "ちょっぴり不思議 絵理",
-   "en": "",
+   "en": "Slightly Mysterious, Eri",
    "box": "eboot.ui",
    "dup": "term:ちょっぴり不思議 絵理",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -406,7 +406,7 @@
   {
    "id": "eb:13e148",
    "jp": "フェイト",
-   "en": "",
+   "en": "Fate",
    "box": "eboot.ui",
    "dup": "term:フェイト",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -415,7 +415,7 @@
   {
    "id": "eb:13e154",
    "jp": "本",
-   "en": "",
+   "en": "Book",
    "box": "eboot.ui",
    "dup": "term:本",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -424,7 +424,7 @@
   {
    "id": "eb:13e158",
    "jp": "魔法",
-   "en": "",
+   "en": "Magic",
    "box": "eboot.ui",
    "dup": "term:魔法",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -433,7 +433,7 @@
   {
    "id": "eb:13e160",
    "jp": "音楽",
-   "en": "",
+   "en": "Music",
    "box": "eboot.ui",
    "dup": "term:音楽",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -442,7 +442,7 @@
   {
    "id": "eb:13e168",
    "jp": "サーヴァント",
-   "en": "",
+   "en": "Servant",
    "box": "eboot.ui",
    "dup": "term:サーヴァント",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -451,7 +451,7 @@
   {
    "id": "eb:13e178",
    "jp": "SOS団",
-   "en": "",
+   "en": "SOS Brigade",
    "box": "eboot.ui",
    "dup": "term:SOS団",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -460,7 +460,7 @@
   {
    "id": "eb:13e180",
    "jp": "探偵",
-   "en": "",
+   "en": "Detective",
    "box": "eboot.ui",
    "dup": "term:探偵",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -469,7 +469,7 @@
   {
    "id": "eb:13e188",
    "jp": "動物",
-   "en": "",
+   "en": "Animal",
    "box": "eboot.ui",
    "dup": "term:動物",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -478,7 +478,7 @@
   {
    "id": "eb:13e190",
    "jp": "バジュラ",
-   "en": "",
+   "en": "Vajra",
    "box": "eboot.ui",
    "dup": "term:バジュラ",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -487,7 +487,7 @@
   {
    "id": "eb:13e19c",
    "jp": "“歌は祈命”シェリル",
-   "en": "",
+   "en": "“Songs Are a Prayer of Life” Sheryl",
    "box": "eboot.ui",
    "dup": "term:“歌は祈命”シェリル",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -496,7 +496,7 @@
   {
    "id": "eb:13e1b4",
    "jp": "シェリル",
-   "en": "",
+   "en": "Sheryl",
    "box": "eboot.ui",
    "dup": "term:シェリル",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -505,7 +505,7 @@
   {
    "id": "eb:13e1c0",
    "jp": "ランカ",
-   "en": "",
+   "en": "Ranka",
    "box": "eboot.ui",
    "dup": "term:ランカ",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -514,7 +514,7 @@
   {
    "id": "eb:13e7c0",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "eboot.ui",
    "dup": "term:なし",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -523,21 +523,21 @@
   {
    "id": "eb:13e7d4",
    "jp": "☆射",
-   "en": "",
+   "en": "☆Shot",
    "box": "eboot.ui",
    "slot": 7
   },
   {
    "id": "eb:13e7dc",
    "jp": "☆戻",
-   "en": "",
+   "en": "☆Return",
    "box": "eboot.ui",
    "slot": 7
   },
   {
    "id": "eb:13e7e4",
    "jp": "溜",
-   "en": "",
+   "en": "Pool",
    "box": "eboot.ui",
    "dup": "term:溜",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -546,14 +546,14 @@
   {
    "id": "eb:13e7e8",
    "jp": "拾",
-   "en": "",
+   "en": "Salvage",
    "box": "eboot.ui",
    "slot": 3
   },
   {
    "id": "eb:13e7ec",
    "jp": "引",
-   "en": "",
+   "en": "Draw",
    "box": "eboot.ui",
    "dup": "term:引",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
@@ -562,7 +562,7 @@
   {
    "id": "eb:13e7f0",
    "jp": "宝",
-   "en": "",
+   "en": "Treasure",
    "box": "eboot.ui",
    "dup": "term:宝",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",

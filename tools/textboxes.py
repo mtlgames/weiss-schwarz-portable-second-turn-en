@@ -45,6 +45,7 @@ class Box(NamedTuple):
     layouts: tuple             # (file, INFONAME) of each place the text is drawn
     width: int = 0             # less than the layout's width: another text shares the line, or the art is narrower
     cut: int = 0               # up to this many pixels are drawn, but one of the places cuts them at `width`: a warning
+    font: str = ""             # the font of the narrowest place, when the build changes it
 
 
 BOXES = {
@@ -71,7 +72,7 @@ BOXES = {
                       (SKIN, "CARDABILITYCARDNAME1"), (BATTLE, "CARDINFONAME")),
                      213, 255),    # the battle side panel runs off the screen (20 Japanese names do); the others do not
     "card.trait": Box(((SELECT, "EDITSELECTCARDFEATURE1"), (SKIN, "SUBFEATURE1"), (BATTLE, "CARDINFOFEATURE1")),
-                      88),         # the plate in the battle side panel
+                      88, font=STORY),       # the plate in the battle side panel (insert.narrow_traits); others: 127
     "card.flavor": Box(((BATTLE, "CARDINFOFLAVOR"),), 484),          # the panel's edges fade out
     "card.flavor_cx": Box(((BATTLE, "CARDINFOFLAVORCX"),), 404),
     "card.rules": Box(((BATTLE, "CARDINFOTEXT"),)),
@@ -275,7 +276,7 @@ def shapes():
             raise ValueError(f"{group}: some of its layouts wrap and some do not")
         width = min(s.width for s in found)
         # the default font is the wider of the two
-        font = DEFAULT if any(s.font == DEFAULT for s in found) else STORY
+        font = box.font or (DEFAULT if any(s.font == DEFAULT for s in found) else STORY)
         # a glyph that ends on the box's last pixel is already refused
         out[group] = Shape(min(width - 1, box.width or width), min(s.lines for s in found), found[0].wrap, font)
     d.close()

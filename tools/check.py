@@ -1,7 +1,7 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it).
 
-Runs every test file under tests/, each in its own process and side by side (they only read the ROM and the repo).
-Text lint (`batches.py lint`) joins in phase 6. Exit non-zero on any failure."""
+Runs every test file under tests/, the text lint (`batches.py check`) and the width gate (`textboxes.py check`), each in
+its own process and side by side (they only read the ROM and the repo). Exit non-zero on any failure."""
 import concurrent.futures
 import subprocess
 import sys
@@ -11,14 +11,18 @@ ROOT = Path(__file__).resolve().parents[1]
 JOBS = 6
 
 
+TEXT = [ROOT / "tools/batches.py", ROOT / "tools/textboxes.py"]
+
+
 def run(path):
-    r = subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(path)], cwd=ROOT,
+    args = [str(path), "check"] if path in TEXT else ["-m", "pytest", "-q", str(path)]
+    r = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT,
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     return path, r.returncode, r.stdout + r.stderr
 
 
 def main():
-    files = sorted((ROOT / "tests").glob("test_*.py"))
+    files = sorted((ROOT / "tests").glob("test_*.py")) + TEXT
     bad = 0
     with concurrent.futures.ThreadPoolExecutor(JOBS) as pool:
         for path, code, out in pool.map(run, files):

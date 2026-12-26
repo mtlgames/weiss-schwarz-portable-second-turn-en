@@ -3,7 +3,7 @@
   {
    "id": "lua:bd9fb01f",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "lua",
    "at": [
     "LUA/BATTLEFIELD/COMPONENTS/CARDINFOWINDOW.LUA 0 51",
@@ -70,7 +70,7 @@
   {
    "id": "lua:90c45630",
    "jp": "パイロット",
-   "en": "",
+   "en": "Pilot",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/COSTCHALLENGE/COSTCHALLENGE0001.LUA 0 153",
@@ -91,7 +91,7 @@
   {
    "id": "lua:62bfed4e",
    "jp": "アルカンシェル",
-   "en": "",
+   "en": "Arc-en-Ciel",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0009.LUA 0 29"
@@ -102,7 +102,7 @@
   {
    "id": "lua:359bbdf9",
    "jp": "動物",
-   "en": "",
+   "en": "Animal",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0010.LUA 0 31",
@@ -126,7 +126,7 @@
   {
    "id": "lua:e8e2a5f0",
    "jp": "応援",
-   "en": "",
+   "en": "ASSIST",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0015.LUA 0 29"
@@ -137,7 +137,7 @@
   {
    "id": "lua:210488b5",
    "jp": "衣装変更",
-   "en": "",
+   "en": "Costume Change",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0016.LUA 0 29",
@@ -149,7 +149,7 @@
   {
    "id": "lua:65f3f567",
    "jp": "音楽",
-   "en": "",
+   "en": "Music",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0019.LUA 0 31",
@@ -188,7 +188,7 @@
   {
    "id": "lua:a19fa10e",
    "jp": "プレゼント",
-   "en": "",
+   "en": "Present",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0021.LUA 0 29",
@@ -200,7 +200,7 @@
   {
    "id": "lua:9828359b",
    "jp": "ある日の風景",
-   "en": "",
+   "en": "Scene from a Certain Day",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0022.LUA 0 150",
@@ -213,7 +213,7 @@
   {
    "id": "lua:67093134",
    "jp": "魔法",
-   "en": "",
+   "en": "Magic",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0030.LUA 0 31",
@@ -242,7 +242,7 @@
   {
    "id": "lua:b4eb66ef",
    "jp": "メカ",
-   "en": "",
+   "en": "Mecha",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0031.LUA 0 31",
@@ -264,7 +264,7 @@
   {
    "id": "lua:37904b18",
    "jp": "武器",
-   "en": "",
+   "en": "Weapon",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0033.LUA 0 29",
@@ -291,7 +291,7 @@
   {
    "id": "lua:272140c4",
    "jp": "風紀委員",
-   "en": "",
+   "en": "Judgment",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0036.LUA 0 31",
@@ -307,7 +307,7 @@
   {
    "id": "lua:106ef172",
    "jp": "聖ジョージの聖域",
-   "en": "",
+   "en": "St. George's Sanctuary",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0037.LUA 0 29"
@@ -318,7 +318,7 @@
   {
    "id": "lua:783f0323",
    "jp": "明るい親子 愛＆舞",
-   "en": "",
+   "en": "Bright Mother & Daughter, Ai & Mai",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0038.LUA 0 149",
@@ -330,7 +330,7 @@
   {
    "id": "lua:f5a5e126",
    "jp": "団長",
-   "en": "",
+   "en": "Brigade Chief",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0041.LUA 0 31",
@@ -345,7 +345,7 @@
   {
    "id": "lua:df7503fc",
    "jp": "時間",
-   "en": "",
+   "en": "Time",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0042.LUA 0 31",
@@ -367,7 +367,7 @@
   {
    "id": "lua:54a4d021",
    "jp": "フェイト",
-   "en": "",
+   "en": "Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0044.LUA 0 31",
@@ -387,7 +387,7 @@
   {
    "id": "lua:461c7958",
    "jp": "サーヴァント",
-   "en": "",
+   "en": "Servant",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0046.LUA 0 29",
@@ -402,7 +402,7 @@
   {
    "id": "lua:0817e83e",
    "jp": "マスター",
-   "en": "",
+   "en": "Master",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0048.LUA 0 31",
@@ -421,7 +421,7 @@
   {
    "id": "lua:bc629bd2",
    "jp": "探偵",
-   "en": "",
+   "en": "Detective",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0051.LUA 0 31",
@@ -453,7 +453,7 @@
   {
    "id": "lua:e82add2e",
    "jp": "SOS団",
-   "en": "",
+   "en": "SOS Brigade",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0053.LUA 0 31",
@@ -481,7 +481,7 @@
   {
    "id": "lua:3daa568b",
    "jp": "凛",
-   "en": "",
+   "en": "Rin",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0054.LUA 0 31",
@@ -497,7 +497,7 @@
   {
    "id": "lua:e72265c2",
    "jp": "士郎",
-   "en": "",
+   "en": "Shirou",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0056.LUA 0 31",
@@ -510,7 +510,7 @@
   {
    "id": "lua:842da7de",
    "jp": "ノーザンクロス",
-   "en": "",
+   "en": "Northern Cross",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0058.LUA 0 29"
@@ -521,7 +521,7 @@
   {
    "id": "lua:0aba631b",
    "jp": "カエル",
-   "en": "",
+   "en": "Frog",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0059.LUA 0 31",
@@ -537,7 +537,7 @@
   {
    "id": "lua:5c69ed05",
    "jp": "死",
-   "en": "",
+   "en": "Death",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0060.LUA 0 31",
@@ -560,7 +560,7 @@
   {
    "id": "lua:be97104d",
    "jp": "王族",
-   "en": "",
+   "en": "Royalty",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/PAYCOST/PAYCOST0061.LUA 0 31",
@@ -574,7 +574,7 @@
   {
    "id": "lua:3f47431f",
    "jp": "八神",
-   "en": "",
+   "en": "Yagami",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0007.LUA 0 28",
@@ -586,7 +586,7 @@
   {
    "id": "lua:85e31bbd",
    "jp": "ソニックフォーム フェイト",
-   "en": "",
+   "en": "Sonic Form, Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0008.LUA 0 36"
@@ -597,7 +597,7 @@
   {
    "id": "lua:7efcb070",
    "jp": "“八神家”シグナム",
-   "en": "",
+   "en": "“Yagami Family” Signum",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0008.LUA 0 38",
@@ -609,7 +609,7 @@
   {
    "id": "lua:5ee12e31",
    "jp": "“八神家”はやて",
-   "en": "",
+   "en": "“Yagami Family” Hayate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0015.LUA 0 29",
@@ -621,7 +621,7 @@
   {
    "id": "lua:1667c1f2",
    "jp": "使い魔",
-   "en": "",
+   "en": "Familiar",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0016.LUA 0 29",
@@ -635,7 +635,7 @@
   {
    "id": "lua:d6893444",
    "jp": "クローン",
-   "en": "",
+   "en": "Clone",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0022.LUA 0 29",
@@ -651,7 +651,7 @@
   {
    "id": "lua:7852bce2",
    "jp": "“雷光”フェイト",
-   "en": "",
+   "en": "“Lightning” Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0023.LUA 0 36",
@@ -663,7 +663,7 @@
   {
    "id": "lua:2a73df25",
    "jp": "戯れるフェイト＆アルフ",
-   "en": "",
+   "en": "Fate & Arf at Play",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0027.LUA 0 36"
@@ -674,7 +674,7 @@
   {
    "id": "lua:f2214ea6",
    "jp": "祝福するなのは",
-   "en": "",
+   "en": "Nanoha's Blessing",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0032.LUA 0 29"
@@ -685,7 +685,7 @@
   {
    "id": "lua:bc31697f",
    "jp": "なのは",
-   "en": "",
+   "en": "Nanoha",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0038.LUA 0 28",
@@ -704,7 +704,7 @@
   {
    "id": "lua:08f21729",
    "jp": "“強敵”シグナム",
-   "en": "",
+   "en": "“Great Rival” Signum",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0041.LUA 0 28"
@@ -715,7 +715,7 @@
   {
    "id": "lua:903022b3",
    "jp": "本",
-   "en": "",
+   "en": "Book",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0047.LUA 0 29",
@@ -732,7 +732,7 @@
   {
    "id": "lua:c8556b00",
    "jp": "“友達”アリサ",
-   "en": "",
+   "en": "“Friend” Arisa",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0049.LUA 0 28",
@@ -744,7 +744,7 @@
   {
    "id": "lua:3f81c25a",
    "jp": "未来を変える力 クロノ",
-   "en": "",
+   "en": "Power to Change the Future, Chrono",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0059.LUA 0 29"
@@ -755,7 +755,7 @@
   {
    "id": "lua:8c99c878",
    "jp": "仲良し四人組",
-   "en": "",
+   "en": "Four Good Friends",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0062.LUA 0 36"
@@ -766,7 +766,7 @@
   {
    "id": "lua:605256fd",
    "jp": "“揺るぎ無い意志”なのは",
-   "en": "",
+   "en": "“Unwavering Will” Nanoha",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0077.LUA 0 36"
@@ -777,7 +777,7 @@
   {
    "id": "lua:e5406387",
    "jp": "ヴィータ",
-   "en": "",
+   "en": "Vita",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0091.LUA 0 29",
@@ -789,7 +789,7 @@
   {
    "id": "lua:dc1fa054",
    "jp": "シグナム",
-   "en": "",
+   "en": "Signum",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0099.LUA 0 28"
@@ -800,7 +800,7 @@
   {
    "id": "lua:6673e853",
    "jp": "マスター はやて",
-   "en": "",
+   "en": "Master, Hayate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0103.LUA 0 36"
@@ -811,7 +811,7 @@
   {
    "id": "lua:e45a0ba9",
    "jp": "はやて",
-   "en": "",
+   "en": "Hayate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0106.LUA 0 32",
@@ -825,7 +825,7 @@
   {
    "id": "lua:922618f4",
    "jp": "仮面の戦士",
-   "en": "",
+   "en": "Masked Warrior",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0112.LUA 0 36"
@@ -836,7 +836,7 @@
   {
    "id": "lua:dc183bb1",
    "jp": "一生懸命な雪歩",
-   "en": "",
+   "en": "Yukiho Doing Her Best",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0116.LUA 0 36"
@@ -847,7 +847,7 @@
   {
    "id": "lua:0a99ec3c",
    "jp": "お茶",
-   "en": "",
+   "en": "Tea",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0117.LUA 0 114",
@@ -861,7 +861,7 @@
   {
    "id": "lua:c8060e65",
    "jp": "双海 真美",
-   "en": "",
+   "en": "Mami Futami",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0118.LUA 0 36",
@@ -873,7 +873,7 @@
   {
    "id": "lua:03614277",
    "jp": "双海 亜美",
-   "en": "",
+   "en": "Ami Futami",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0120.LUA 0 36",
@@ -885,7 +885,7 @@
   {
    "id": "lua:9d97b606",
    "jp": "じゃじゃ馬お嬢様 伊織",
-   "en": "",
+   "en": "Unruly Young Lady, Iori",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0121.LUA 0 36"
@@ -896,7 +896,7 @@
   {
    "id": "lua:4dcd27a5",
    "jp": "誘い上手な美希",
-   "en": "",
+   "en": "Alluring Miki",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0123.LUA 0 36"
@@ -907,7 +907,7 @@
   {
    "id": "lua:a6ea8efa",
    "jp": "お姫様 貴音",
-   "en": "",
+   "en": "Princess, Takane",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0124.LUA 0 36"
@@ -918,7 +918,7 @@
   {
    "id": "lua:4b5ceedb",
    "jp": "オールマイティ律子",
-   "en": "",
+   "en": "All-Rounder Ritsuko",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0130.LUA 0 36"
@@ -929,7 +929,7 @@
   {
    "id": "lua:652612f3",
    "jp": "マイペースあずさ",
-   "en": "",
+   "en": "My-Pace Azusa",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0132.LUA 0 36"
@@ -940,7 +940,7 @@
   {
    "id": "lua:f7dee8f4",
    "jp": "ハイタッチやよい",
-   "en": "",
+   "en": "High Five Yayoi",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0133.LUA 0 28"
@@ -951,7 +951,7 @@
   {
    "id": "lua:6470cb6d",
    "jp": "双子",
-   "en": "",
+   "en": "Twins",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0138.LUA 0 29",
@@ -964,7 +964,7 @@
   {
    "id": "lua:e1dd3533",
    "jp": "寄り道",
-   "en": "",
+   "en": "Detour",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0153.LUA 0 29",
@@ -976,7 +976,7 @@
   {
    "id": "lua:9b10a4b7",
    "jp": "動物大好き響",
-   "en": "",
+   "en": "Animal-Crazy Hibiki",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0155.LUA 0 36"
@@ -987,7 +987,7 @@
   {
    "id": "lua:fde96bbb",
    "jp": "愛",
-   "en": "",
+   "en": "Love",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0160.LUA 0 50",
@@ -1006,7 +1006,7 @@
   {
    "id": "lua:e3566442",
    "jp": "パワー全開やよい",
-   "en": "",
+   "en": "Full Power Yayoi",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0164.LUA 0 29"
@@ -1017,7 +1017,7 @@
   {
    "id": "lua:6b86b058",
    "jp": "200％元気！やよい",
-   "en": "",
+   "en": "Energy at 200%! Yayoi",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0167.LUA 0 36"
@@ -1028,7 +1028,7 @@
   {
    "id": "lua:01ccced7",
    "jp": "パワフルガール真",
-   "en": "",
+   "en": "Powerful Girl Makoto",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0171.LUA 0 36"
@@ -1039,7 +1039,7 @@
   {
    "id": "lua:e21b7bd8",
    "jp": "歌への情熱 春香",
-   "en": "",
+   "en": "Passion for Song, Haruka",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0172.LUA 0 36"
@@ -1050,7 +1050,7 @@
   {
    "id": "lua:f66ca8ec",
    "jp": "水瀬 伊織",
-   "en": "",
+   "en": "Iori Minase",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0173.LUA 0 28"
@@ -1061,7 +1061,7 @@
   {
    "id": "lua:2d4a13a9",
    "jp": "歌の女神 千早",
-   "en": "",
+   "en": "Goddess of Song, Chihaya",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0183.LUA 0 36"
@@ -1072,7 +1072,7 @@
   {
    "id": "lua:e8055ce6",
    "jp": "科学",
-   "en": "",
+   "en": "Science",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0203.LUA 0 29",
@@ -1089,7 +1089,7 @@
   {
    "id": "lua:01105cec",
    "jp": "この世界からの卒業 ゆり",
-   "en": "",
+   "en": "Graduation from This World, Yuri",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0208.LUA 0 36"
@@ -1100,7 +1100,7 @@
   {
    "id": "lua:5b0e7207",
    "jp": "戦う理由 かなで",
-   "en": "",
+   "en": "Reason to Fight, Kanade",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0225.LUA 0 32",
@@ -1126,7 +1126,7 @@
   {
    "id": "lua:51748f32",
    "jp": "麦わら帽子のかなで",
-   "en": "",
+   "en": "Straw Hat Kanade",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0231.LUA 0 29"
@@ -1137,7 +1137,7 @@
   {
    "id": "lua:06a207f8",
    "jp": "クド",
-   "en": "",
+   "en": "Kud",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0238.LUA 0 28",
@@ -1150,7 +1150,7 @@
   {
    "id": "lua:1016b5a7",
    "jp": "果てしない高さへの一歩 クド",
-   "en": "",
+   "en": "A Step Toward Endless Heights, Kud",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0239.LUA 0 29",
@@ -1162,7 +1162,7 @@
   {
    "id": "lua:baacd65c",
    "jp": "椎菜",
-   "en": "",
+   "en": "Shiina",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0245.LUA 0 29"
@@ -1173,7 +1173,7 @@
   {
    "id": "lua:bab91fe3",
    "jp": "過去を求める音無",
-   "en": "",
+   "en": "Otonashi Seeking His Past",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0257.LUA 0 29"
@@ -1184,7 +1184,7 @@
   {
    "id": "lua:737c2e12",
    "jp": "『星屑』 氷室",
-   "en": "",
+   "en": "'Stardust' Himuro",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0266.LUA 0 29"
@@ -1195,7 +1195,7 @@
   {
    "id": "lua:b1d58036",
    "jp": "ご隠居 あーちゃん先輩",
-   "en": "",
+   "en": "Retired Elder, A-chan-sempai",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0268.LUA 0 36"
@@ -1206,7 +1206,7 @@
   {
    "id": "lua:54d628f0",
    "jp": "スポーツ",
-   "en": "",
+   "en": "Sports",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0278.LUA 0 31",
@@ -1219,7 +1219,7 @@
   {
    "id": "lua:8d0e8366",
    "jp": "怪盗",
-   "en": "",
+   "en": "Phantom Thief",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0279.LUA 0 29",
@@ -1233,7 +1233,7 @@
   {
    "id": "lua:e0529bbd",
    "jp": "エリオ・モンディアル",
-   "en": "",
+   "en": "Erio Mondial",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0287.LUA 0 28"
@@ -1244,7 +1244,7 @@
   {
    "id": "lua:4fc6dd12",
    "jp": "スバル",
-   "en": "",
+   "en": "Subaru",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0289.LUA 0 45"
@@ -1255,7 +1255,7 @@
   {
    "id": "lua:6f8cd339",
    "jp": "“エース・オブ・エース”なのは",
-   "en": "",
+   "en": "“Ace of Aces” Nanoha",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0291.LUA 0 28"
@@ -1266,7 +1266,7 @@
   {
    "id": "lua:4bb19aa9",
    "jp": "“真ソニックフォーム”フェイト",
-   "en": "",
+   "en": "“True Sonic Form” Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0291.LUA 0 30"
@@ -1277,7 +1277,7 @@
   {
    "id": "lua:d7aba399",
    "jp": "ユニゾン",
-   "en": "",
+   "en": "Unison",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0292.LUA 0 127",
@@ -1291,7 +1291,7 @@
   {
    "id": "lua:7f99e33b",
    "jp": "竜",
-   "en": "",
+   "en": "Dragon",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0294.LUA 0 29",
@@ -1305,7 +1305,7 @@
   {
    "id": "lua:b79e5670",
    "jp": "エリオ＆キャロ",
-   "en": "",
+   "en": "Erio & Caro",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0295.LUA 0 29"
@@ -1316,7 +1316,7 @@
   {
    "id": "lua:85226129",
    "jp": "エリオ",
-   "en": "",
+   "en": "Erio",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0296.LUA 0 28",
@@ -1328,7 +1328,7 @@
   {
    "id": "lua:b34c712d",
    "jp": "なのは＆フェイト",
-   "en": "",
+   "en": "Nanoha & Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0305.LUA 0 29"
@@ -1339,7 +1339,7 @@
   {
    "id": "lua:1d076e8b",
    "jp": "ギンガ・ナカジマ",
-   "en": "",
+   "en": "Ginga Nakajima",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0315.LUA 0 29"
@@ -1350,7 +1350,7 @@
   {
    "id": "lua:2bd59b44",
    "jp": "ゼスト・グランガイツ",
-   "en": "",
+   "en": "Zest Grangaitz",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0330.LUA 0 29"
@@ -1361,7 +1361,7 @@
   {
    "id": "lua:37c2424a",
    "jp": "“最後の夜天の主”はやて",
-   "en": "",
+   "en": "“Last Lord of the Night Sky” Hayate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0345.LUA 0 29"
@@ -1372,7 +1372,7 @@
   {
    "id": "lua:412aae50",
    "jp": "超能力",
-   "en": "",
+   "en": "Psychic",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0363.LUA 0 29",
@@ -1398,7 +1398,7 @@
   {
    "id": "lua:e98df81d",
    "jp": "“幻想殺し”当麻",
-   "en": "",
+   "en": "“Imagine Breaker” Toma",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0374.LUA 0 36",
@@ -1410,7 +1410,7 @@
   {
    "id": "lua:7c6c0fe2",
    "jp": "妹達",
-   "en": "",
+   "en": "The Sisters",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0377.LUA 0 29"
@@ -1421,7 +1421,7 @@
   {
    "id": "lua:473f9458",
    "jp": "佐天",
-   "en": "",
+   "en": "Saten",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0387.LUA 0 157"
@@ -1432,7 +1432,7 @@
   {
    "id": "lua:44b77cb6",
    "jp": "“風紀委員”初春",
-   "en": "",
+   "en": "“Judgment” Uiharu",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0392.LUA 0 29"
@@ -1443,7 +1443,7 @@
   {
    "id": "lua:aa834d35",
    "jp": "記憶",
-   "en": "",
+   "en": "RECOLLECTION",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0394.LUA 0 29",
@@ -1455,7 +1455,7 @@
   {
    "id": "lua:58136fa4",
    "jp": "水着の初春",
-   "en": "",
+   "en": "Uiharu in a Swimsuit",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0395.LUA 0 36"
@@ -1466,7 +1466,7 @@
   {
    "id": "lua:b220ce51",
    "jp": "まゆげ",
-   "en": "",
+   "en": "Eyebrows",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0399.LUA 0 114",
@@ -1479,7 +1479,7 @@
   {
    "id": "lua:96df976a",
    "jp": "“超能力者”美琴",
-   "en": "",
+   "en": "“Level 5” Mikoto",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0407.LUA 0 36",
@@ -1491,7 +1491,7 @@
   {
    "id": "lua:55d92a6b",
    "jp": "“聖人”神裂",
-   "en": "",
+   "en": "“Saint” Kanzaki",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0425.LUA 0 36"
@@ -1502,7 +1502,7 @@
   {
    "id": "lua:66b7af0c",
    "jp": "氷華＆インデックス",
-   "en": "",
+   "en": "Hyoka & Index",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0427.LUA 0 29"
@@ -1513,7 +1513,7 @@
   {
    "id": "lua:be0368bf",
    "jp": "涼",
-   "en": "",
+   "en": "Ryo",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0439.LUA 0 28",
@@ -1525,7 +1525,7 @@
   {
    "id": "lua:32015c42",
    "jp": "アイドルとしての才能 愛",
-   "en": "",
+   "en": "Talent as an Idol, Ai",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0441.LUA 0 127",
@@ -1537,7 +1537,7 @@
   {
    "id": "lua:0117dc1c",
    "jp": "舞",
-   "en": "",
+   "en": "Mai",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0445.LUA 0 30"
@@ -1548,7 +1548,7 @@
   {
    "id": "lua:a4e3efdf",
    "jp": "“とつげき豆タンク”愛",
-   "en": "",
+   "en": "“Charging Mini Tank” Ai",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0447.LUA 0 36"
@@ -1559,7 +1559,7 @@
   {
    "id": "lua:b42bacf3",
    "jp": "受け継いだ夢 絵理",
-   "en": "",
+   "en": "Inherited Dream, Eri",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0455.LUA 0 36"
@@ -1570,7 +1570,7 @@
   {
    "id": "lua:59046023",
    "jp": "マルチアーティスト絵理",
-   "en": "",
+   "en": "Multi-Artist Eri",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0458.LUA 0 29"
@@ -1581,7 +1581,7 @@
   {
    "id": "lua:2c776864",
    "jp": "トラブルガール ハルヒ",
-   "en": "",
+   "en": "Trouble Girl, Haruhi",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0461.LUA 0 36"
@@ -1592,7 +1592,7 @@
   {
    "id": "lua:88d0b620",
    "jp": "水着のハルヒ＆長門",
-   "en": "",
+   "en": "Haruhi & Nagato in Swimsuits",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0464.LUA 0 36"
@@ -1603,7 +1603,7 @@
   {
    "id": "lua:924a2a9a",
    "jp": "宇宙人",
-   "en": "",
+   "en": "Alien",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0469.LUA 0 29",
@@ -1625,7 +1625,7 @@
   {
    "id": "lua:76b0e408",
    "jp": "“いつも”のハルヒ",
-   "en": "",
+   "en": "“Usual” Haruhi",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0471.LUA 0 149",
@@ -1637,7 +1637,7 @@
   {
    "id": "lua:c2eaba59",
    "jp": "異時間同位体 みくる＆みくる（大）",
-   "en": "",
+   "en": "Time Selves, Mikuru & Mikuru (Adult)",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0476.LUA 0 36"
@@ -1648,7 +1648,7 @@
   {
    "id": "lua:9d27cab6",
    "jp": "“いつも”のキョン",
-   "en": "",
+   "en": "“Usual” Kyon",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0481.LUA 0 29",
@@ -1660,7 +1660,7 @@
   {
    "id": "lua:57dc5395",
    "jp": "キョン",
-   "en": "",
+   "en": "Kyon",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0482.LUA 0 147"
@@ -1671,7 +1671,7 @@
   {
    "id": "lua:d2030819",
    "jp": "浴衣のキョン",
-   "en": "",
+   "en": "Kyon in a Yukata",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0484.LUA 0 29"
@@ -1682,7 +1682,7 @@
   {
    "id": "lua:13b32995",
    "jp": "和服",
-   "en": "",
+   "en": "Kimono",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0485.LUA 0 29",
@@ -1695,7 +1695,7 @@
   {
    "id": "lua:99747f87",
    "jp": "見えざる信頼関係 ハルヒ＆キョン",
-   "en": "",
+   "en": "Unseen Bond of Trust, Haruhi & Kyon",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0490.LUA 0 149"
@@ -1706,7 +1706,7 @@
   {
    "id": "lua:1400ec85",
    "jp": "メイド",
-   "en": "",
+   "en": "Maid",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0492.LUA 0 29",
@@ -1721,7 +1721,7 @@
   {
    "id": "lua:1e822d8a",
    "jp": "ネコミミ みくる",
-   "en": "",
+   "en": "Cat Ears, Mikuru",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0510.LUA 0 29"
@@ -1732,7 +1732,7 @@
   {
    "id": "lua:665afb91",
    "jp": "未来から来たみくる",
-   "en": "",
+   "en": "Mikuru from the Future",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0516.LUA 0 36"
@@ -1743,7 +1743,7 @@
   {
    "id": "lua:6c40824c",
    "jp": "ウェイトレスみくる",
-   "en": "",
+   "en": "Waitress Mikuru",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0517.LUA 0 36"
@@ -1754,7 +1754,7 @@
   {
    "id": "lua:f5e5684a",
    "jp": "チャイナドレスの長門",
-   "en": "",
+   "en": "Nagato in a China Dress",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0534.LUA 0 36"
@@ -1765,7 +1765,7 @@
   {
    "id": "lua:074948bf",
    "jp": "“スリーカード”トゥエンティ",
-   "en": "",
+   "en": "“Three of a Kind” Twenty",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 28"
@@ -1776,7 +1776,7 @@
   {
    "id": "lua:df8a64aa",
    "jp": "“スリーカード”ストーンリバー",
-   "en": "",
+   "en": "“Three of a Kind” Stone River",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 30"
@@ -1787,7 +1787,7 @@
   {
    "id": "lua:64dd758b",
    "jp": "“スリーカード”ラット",
-   "en": "",
+   "en": "“Three of a Kind” Rat",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0536.LUA 0 31"
@@ -1798,7 +1798,7 @@
   {
    "id": "lua:85d0ec88",
    "jp": "母を想うフェイト",
-   "en": "",
+   "en": "Fate, Thinking of Her Mother",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0542.LUA 0 29",
@@ -1811,7 +1811,7 @@
   {
    "id": "lua:240c9da1",
    "jp": "狼形態アルフ",
-   "en": "",
+   "en": "Wolf Form, Arf",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0543.LUA 0 36"
@@ -1822,7 +1822,7 @@
   {
    "id": "lua:ec551eb8",
    "jp": "もうひとりの魔法少女フェイト",
-   "en": "",
+   "en": "Another Magical Girl, Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0549.LUA 0 32"
@@ -1833,7 +1833,7 @@
   {
    "id": "lua:778e7e10",
    "jp": "紅茶好き コーデリア",
-   "en": "",
+   "en": "Black Tea Lover, Cordelia",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0558.LUA 0 29"
@@ -1844,7 +1844,7 @@
   {
    "id": "lua:1754cfe8",
    "jp": "分け合う気持ち なのは＆フェイト",
-   "en": "",
+   "en": "Shared Feelings, Nanoha & Fate",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0559.LUA 0 28"
@@ -1855,7 +1855,7 @@
   {
    "id": "lua:209be42e",
    "jp": "信じた思い なのは",
-   "en": "",
+   "en": "Feelings She Believed In, Nanoha",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0562.LUA 0 36"
@@ -1866,7 +1866,7 @@
   {
    "id": "lua:7e60ed01",
    "jp": "衛宮 士郎",
-   "en": "",
+   "en": "Shirou Emiya",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0570.LUA 0 50"
@@ -1877,7 +1877,7 @@
   {
    "id": "lua:ac60ab94",
    "jp": "水辺の王様セイバー",
-   "en": "",
+   "en": "Waterside King Saber",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0573.LUA 0 36"
@@ -1888,7 +1888,7 @@
   {
    "id": "lua:bcac210c",
    "jp": "ライダー",
-   "en": "",
+   "en": "Rider",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0576.LUA 0 28",
@@ -1900,7 +1900,7 @@
   {
    "id": "lua:1e764706",
    "jp": "水着の凛",
-   "en": "",
+   "en": "Swimsuit Rin",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0584.LUA 0 29"
@@ -1911,7 +1911,7 @@
   {
    "id": "lua:f29d9d66",
    "jp": "水着のライダー",
-   "en": "",
+   "en": "Swimsuit Rider",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0585.LUA 0 29"
@@ -1922,7 +1922,7 @@
   {
    "id": "lua:55b16806",
    "jp": "セイバー",
-   "en": "",
+   "en": "Saber",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0590.LUA 0 29",
@@ -1936,7 +1936,7 @@
   {
    "id": "lua:4d2140b0",
    "jp": "月下の紅 凛＆アーチャー",
-   "en": "",
+   "en": "Moonlit Crimson, Rin & Archer",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0593.LUA 0 29"
@@ -1947,7 +1947,7 @@
   {
    "id": "lua:48c3a02d",
    "jp": "破城槌 イリヤ＆バーサーカー",
-   "en": "",
+   "en": "Battering Ram, Illya & Berserker",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0597.LUA 0 29"
@@ -1958,7 +1958,7 @@
   {
    "id": "lua:672f090c",
    "jp": "臨戦態勢ライダー",
-   "en": "",
+   "en": "Battle-Ready Rider",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0606.LUA 0 29"
@@ -1969,7 +1969,7 @@
   {
    "id": "lua:3aaa0f2f",
    "jp": "桜",
-   "en": "",
+   "en": "Sakura",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0609.LUA 0 28",
@@ -1981,7 +1981,7 @@
   {
    "id": "lua:2d9b142d",
    "jp": "アーチャー",
-   "en": "",
+   "en": "Archer",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0611.LUA 0 28"
@@ -1992,7 +1992,7 @@
   {
    "id": "lua:f63a0348",
    "jp": "騎士王セイバー",
-   "en": "",
+   "en": "King of Knights, Saber",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0613.LUA 0 29"
@@ -2003,7 +2003,7 @@
   {
    "id": "lua:ee924dad",
    "jp": "ゴルゴンの末女ライダー",
-   "en": "",
+   "en": "Youngest Gorgon Sister, Rider",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0626.LUA 0 144"
@@ -2014,7 +2014,7 @@
   {
    "id": "lua:bed83619",
    "jp": "黒き聖杯 桜",
-   "en": "",
+   "en": "Black Holy Grail, Sakura",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0640.LUA 0 29"
@@ -2025,7 +2025,7 @@
   {
    "id": "lua:8c8e069f",
    "jp": "錬鉄の英霊アーチャー",
-   "en": "",
+   "en": "Wrought Iron Heroic Spirit, Archer",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0645.LUA 0 29"
@@ -2036,7 +2036,7 @@
   {
    "id": "lua:1de4bc07",
    "jp": "凛＆アーチャー",
-   "en": "",
+   "en": "Rin & Archer",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0647.LUA 0 29"
@@ -2047,7 +2047,7 @@
   {
    "id": "lua:23745304",
    "jp": "バーサーカー",
-   "en": "",
+   "en": "Berserker",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0652.LUA 0 29"
@@ -2058,7 +2058,7 @@
   {
    "id": "lua:2a687ee7",
    "jp": "先生",
-   "en": "",
+   "en": "Teacher",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0654.LUA 0 29",
@@ -2071,7 +2071,7 @@
   {
    "id": "lua:fa3ed1b0",
    "jp": "小次郎",
-   "en": "",
+   "en": "Kojiro",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0655.LUA 0 29"
@@ -2082,7 +2082,7 @@
   {
    "id": "lua:eb72552c",
    "jp": "佐々木 小次郎",
-   "en": "",
+   "en": "Kojiro Sasaki",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0656.LUA 0 32"
@@ -2093,7 +2093,7 @@
   {
    "id": "lua:34cf8583",
    "jp": "葛木 宗一郎",
-   "en": "",
+   "en": "Souichirou Kuzuki",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0660.LUA 0 29"
@@ -2104,7 +2104,7 @@
   {
    "id": "lua:b9b560ad",
    "jp": "宗一郎＆キャスター",
-   "en": "",
+   "en": "Souichirou & Caster",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0662.LUA 0 32"
@@ -2115,7 +2115,7 @@
   {
    "id": "lua:430aad16",
    "jp": "オデコ",
-   "en": "",
+   "en": "Forehead",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0677.LUA 0 30",
@@ -2128,7 +2128,7 @@
   {
    "id": "lua:aa23f111",
    "jp": "お花見 ハルヒ",
-   "en": "",
+   "en": "Cherry Blossom Viewing, Haruhi",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0680.LUA 0 36"
@@ -2139,7 +2139,7 @@
   {
    "id": "lua:9e194265",
    "jp": "エンドレスエイト",
-   "en": "",
+   "en": "Endless Eight",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0682.LUA 0 29"
@@ -2150,7 +2150,7 @@
   {
    "id": "lua:2ba25b55",
    "jp": "けなげでひたむき シャロ",
-   "en": "",
+   "en": "Brave and Earnest, Sharo",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0686.LUA 0 29"
@@ -2161,7 +2161,7 @@
   {
    "id": "lua:9df539cd",
    "jp": "ハロウィンナイト エリー",
-   "en": "",
+   "en": "Halloween Night, Elly",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0698.LUA 0 36"
@@ -2172,7 +2172,7 @@
   {
    "id": "lua:9e34a98b",
    "jp": "警察",
-   "en": "",
+   "en": "Police",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0700.LUA 0 154",
@@ -2189,7 +2189,7 @@
   {
    "id": "lua:b474d5cf",
    "jp": "ドジっ子探偵 シャロ",
-   "en": "",
+   "en": "Clumsy Detective, Sharo",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0702.LUA 0 36"
@@ -2200,7 +2200,7 @@
   {
    "id": "lua:d4ee77ac",
    "jp": "怪盗 アルセーヌ",
-   "en": "",
+   "en": "Phantom Thief, Arsene",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0704.LUA 0 36"
@@ -2211,7 +2211,7 @@
   {
    "id": "lua:034397a2",
    "jp": "ネコミミ ネロ",
-   "en": "",
+   "en": "Cat Ears, Nero",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0712.LUA 0 36",
@@ -2223,7 +2223,7 @@
   {
    "id": "lua:07f91154",
    "jp": "恥ずかしがり屋 エリー",
-   "en": "",
+   "en": "Bashful, Elly",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0721.LUA 0 29"
@@ -2234,7 +2234,7 @@
   {
    "id": "lua:e6afed34",
    "jp": "シャロ",
-   "en": "",
+   "en": "Sharo",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0731.LUA 0 31"
@@ -2245,7 +2245,7 @@
   {
    "id": "lua:f3f2dec0",
    "jp": "頼れるお姉さん コーデリア",
-   "en": "",
+   "en": "Reliable Big Sister, Cordelia",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0734.LUA 0 36"
@@ -2256,7 +2256,7 @@
   {
    "id": "lua:b70201f3",
    "jp": "バジュラ",
-   "en": "",
+   "en": "Vajra",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0738.LUA 0 30",
@@ -2271,7 +2271,7 @@
   {
    "id": "lua:6103735a",
    "jp": "“歌は祈命”シェリル",
-   "en": "",
+   "en": "“Songs Are a Prayer of Life” Sheryl",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0744.LUA 0 36"
@@ -2282,7 +2282,7 @@
   {
    "id": "lua:6334dd0a",
    "jp": "シェリル",
-   "en": "",
+   "en": "Sheryl",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0745.LUA 0 28",
@@ -2295,7 +2295,7 @@
   {
    "id": "lua:4c06bf87",
    "jp": "銀河の妖精 シェリル・ノーム",
-   "en": "",
+   "en": "Galactic Fairy, Sheryl Nome",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0750.LUA 0 29"
@@ -2306,7 +2306,7 @@
   {
    "id": "lua:f4818d14",
    "jp": "はじめてのCMソング ランカ",
-   "en": "",
+   "en": "First Commercial Song, Ranka",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0761.LUA 0 28"
@@ -2317,7 +2317,7 @@
   {
    "id": "lua:b5a696f9",
    "jp": "開拓重機 ランカ",
-   "en": "",
+   "en": "Pioneer Heavy Machinery, Ranka",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0761.LUA 0 30",
@@ -2329,7 +2329,7 @@
   {
    "id": "lua:3be28981",
    "jp": "バジュラ（大）",
-   "en": "",
+   "en": "Vajra (Large)",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0762.LUA 0 29"
@@ -2340,7 +2340,7 @@
   {
    "id": "lua:8dbeb1a6",
    "jp": "“歌は魔法”ランカ",
-   "en": "",
+   "en": "“Songs Are Magic” Ranka",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0766.LUA 0 36"
@@ -2351,7 +2351,7 @@
   {
    "id": "lua:5e5dd0e2",
    "jp": "超時空シンデレラ ランカ・リー",
-   "en": "",
+   "en": "Superdimension Cinderella Ranka Lee",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0768.LUA 0 29"
@@ -2362,7 +2362,7 @@
   {
    "id": "lua:944eea54",
    "jp": "ランカ",
-   "en": "",
+   "en": "Ranka",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0772.LUA 0 30",
@@ -2374,7 +2374,7 @@
   {
    "id": "lua:cbd5f409",
    "jp": "バジュラから逃げるアルト＆シェリル",
-   "en": "",
+   "en": "Alto & Sheryl Fleeing the Vajra",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0774.LUA 0 28"
@@ -2385,7 +2385,7 @@
   {
    "id": "lua:be5816e1",
    "jp": "至近距離 アルト＆ランカ",
-   "en": "",
+   "en": "Point-Blank Range, Alto & Ranka",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0775.LUA 0 28"
@@ -2396,7 +2396,7 @@
   {
    "id": "lua:81245d1b",
    "jp": "三角関係 アルト",
-   "en": "",
+   "en": "Love Triangle, Alto",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0777.LUA 0 139",
@@ -2408,7 +2408,7 @@
   {
    "id": "lua:d770c6f4",
    "jp": "VB-6ケーニッヒモンスター（カナリア機）",
-   "en": "",
+   "en": "VB-6 Konig Monster (Canaria's Unit)",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0779.LUA 0 28"
@@ -2419,7 +2419,7 @@
   {
    "id": "lua:df609d1e",
    "jp": "いつもの笑顔 クラン",
-   "en": "",
+   "en": "Her Usual Smile, Klan",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0791.LUA 0 36"
@@ -2430,7 +2430,7 @@
   {
    "id": "lua:4571d0aa",
    "jp": "悲しみに暮れるクラン",
-   "en": "",
+   "en": "Grief-Stricken Klan",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0793.LUA 0 28",
@@ -2442,7 +2442,7 @@
   {
    "id": "lua:10b2341a",
    "jp": "オズマ",
-   "en": "",
+   "en": "Ozma",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0799.LUA 0 28"
@@ -2453,7 +2453,7 @@
   {
    "id": "lua:cc9df0b5",
    "jp": "経験",
-   "en": "",
+   "en": "EXPERIENCE",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0801.LUA 0 29"
@@ -2464,7 +2464,7 @@
   {
    "id": "lua:cfa7cff5",
    "jp": "YF-29デュランダル（アルト機）",
-   "en": "",
+   "en": "YF-29 Durandal (Alto's Unit)",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0806.LUA 0 29"
@@ -2475,7 +2475,7 @@
   {
    "id": "lua:10aa62c7",
    "jp": "元気",
-   "en": "",
+   "en": "Energy",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0815.LUA 0 99"
@@ -2486,7 +2486,7 @@
   {
    "id": "lua:c63e2b42",
    "jp": "譜術",
-   "en": "",
+   "en": "Fonic Artes",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0817.LUA 0 29",
@@ -2500,7 +2500,7 @@
   {
    "id": "lua:1b653bc8",
    "jp": "フォミクリー",
-   "en": "",
+   "en": "Fomicry",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0821.LUA 0 29",
@@ -2513,7 +2513,7 @@
   {
    "id": "lua:5504a075",
    "jp": "雨宮 リンドウ",
-   "en": "",
+   "en": "Lindow Amamiya",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0823.LUA 0 29"
@@ -2524,7 +2524,7 @@
   {
    "id": "lua:2cd03977",
    "jp": "神機",
-   "en": "",
+   "en": "God Arc",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0824.LUA 0 29",
@@ -2537,7 +2537,7 @@
   {
    "id": "lua:cdf1f663",
    "jp": "ワンダーモモ",
-   "en": "",
+   "en": "Wonder Momo",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0826.LUA 0 36"
@@ -2548,7 +2548,7 @@
   {
    "id": "lua:dd77f012",
    "jp": "ギル",
-   "en": "",
+   "en": "Gil",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0829.LUA 0 36"
@@ -2559,7 +2559,7 @@
   {
    "id": "lua:be1256d8",
    "jp": "アラガミ",
-   "en": "",
+   "en": "Aragami",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 101",
@@ -2571,7 +2571,7 @@
   {
    "id": "lua:ce1c48e5",
    "jp": "ウェイトレス",
-   "en": "",
+   "en": "Waitress",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 102",
@@ -2583,7 +2583,7 @@
   {
    "id": "lua:f13e2e88",
    "jp": "オカマ",
-   "en": "",
+   "en": "Okama",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 103",
@@ -2595,7 +2595,7 @@
   {
    "id": "lua:e7432f7e",
    "jp": "オタク",
-   "en": "",
+   "en": "Otaku",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 104",
@@ -2607,7 +2607,7 @@
   {
    "id": "lua:8cec4d99",
    "jp": "オッドアイ",
-   "en": "",
+   "en": "Odd Eyes",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 105",
@@ -2619,7 +2619,7 @@
   {
    "id": "lua:efd9f0ee",
    "jp": "お菓子",
-   "en": "",
+   "en": "Sweets",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 107",
@@ -2631,7 +2631,7 @@
   {
    "id": "lua:a4de1c27",
    "jp": "お弁当",
-   "en": "",
+   "en": "Lunchbox",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 109",
@@ -2643,7 +2643,7 @@
   {
    "id": "lua:3aab8ec9",
    "jp": "カードゲーム",
-   "en": "",
+   "en": "Card Game",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 110",
@@ -2655,7 +2655,7 @@
   {
    "id": "lua:eede4079",
    "jp": "カメラ",
-   "en": "",
+   "en": "Camera",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 112",
@@ -2667,7 +2667,7 @@
   {
    "id": "lua:8fd2adfa",
    "jp": "コック",
-   "en": "",
+   "en": "Chef",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 114",
@@ -2679,7 +2679,7 @@
   {
    "id": "lua:ffac6665",
    "jp": "スイカ",
-   "en": "",
+   "en": "Watermelon",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 116",
@@ -2691,7 +2691,7 @@
   {
    "id": "lua:4b803ecd",
    "jp": "タバコ",
-   "en": "",
+   "en": "Cigarette",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 118",
@@ -2703,7 +2703,7 @@
   {
    "id": "lua:16c73e47",
    "jp": "テレビ",
-   "en": "",
+   "en": "Television",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 119",
@@ -2715,7 +2715,7 @@
   {
    "id": "lua:060eb7c0",
    "jp": "ドリル",
-   "en": "",
+   "en": "Drill",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 120",
@@ -2727,7 +2727,7 @@
   {
    "id": "lua:f6dc72cc",
    "jp": "ドレス",
-   "en": "",
+   "en": "Dress",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 121",
@@ -2739,7 +2739,7 @@
   {
    "id": "lua:dcc40e4a",
    "jp": "ナルシスト",
-   "en": "",
+   "en": "Narcissist",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 122",
@@ -2751,7 +2751,7 @@
   {
    "id": "lua:e3259677",
    "jp": "ネット",
-   "en": "",
+   "en": "Internet",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 123",
@@ -2763,7 +2763,7 @@
   {
    "id": "lua:fd778abc",
    "jp": "パジャマ",
-   "en": "",
+   "en": "Pajamas",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 125",
@@ -2775,7 +2775,7 @@
   {
    "id": "lua:7fd3a002",
    "jp": "ヘッドフォン",
-   "en": "",
+   "en": "Headphones",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 128",
@@ -2787,7 +2787,7 @@
   {
    "id": "lua:31342775",
    "jp": "ホムンクルス",
-   "en": "",
+   "en": "Homunculus",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 129",
@@ -2799,7 +2799,7 @@
   {
    "id": "lua:6e6c9e68",
    "jp": "マネージャー",
-   "en": "",
+   "en": "Manager",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 131",
@@ -2811,7 +2811,7 @@
   {
    "id": "lua:8af66d8c",
    "jp": "メガネ",
-   "en": "",
+   "en": "Glasses",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 135",
@@ -2823,7 +2823,7 @@
   {
    "id": "lua:49cffd57",
    "jp": "ラーメン",
-   "en": "",
+   "en": "Ramen",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 137",
@@ -2835,7 +2835,7 @@
   {
    "id": "lua:209506e4",
    "jp": "悪魔",
-   "en": "",
+   "en": "Demon",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 139",
@@ -2847,7 +2847,7 @@
   {
    "id": "lua:fc77955d",
    "jp": "影",
-   "en": "",
+   "en": "Shadow",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 141",
@@ -2859,7 +2859,7 @@
   {
    "id": "lua:28af521a",
    "jp": "炎",
-   "en": "",
+   "en": "Flame",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 142",
@@ -2871,7 +2871,7 @@
   {
    "id": "lua:cb30d4dd",
    "jp": "仮面",
-   "en": "",
+   "en": "Mask",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 145",
@@ -2883,7 +2883,7 @@
   {
    "id": "lua:35e9b06d",
    "jp": "改造",
-   "en": "",
+   "en": "Modified",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 148",
@@ -2895,7 +2895,7 @@
   {
    "id": "lua:ecd0d33b",
    "jp": "眼帯",
-   "en": "",
+   "en": "Eyepatch",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 149",
@@ -2907,7 +2907,7 @@
   {
    "id": "lua:cc553d30",
    "jp": "虚無",
-   "en": "",
+   "en": "Void",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 150",
@@ -2919,7 +2919,7 @@
   {
    "id": "lua:1df122d2",
    "jp": "傘",
-   "en": "",
+   "en": "Umbrella",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 152",
@@ -2931,7 +2931,7 @@
   {
    "id": "lua:520e651c",
    "jp": "執事",
-   "en": "",
+   "en": "Butler",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 156",
@@ -2943,7 +2943,7 @@
   {
    "id": "lua:35e520cb",
    "jp": "酒",
-   "en": "",
+   "en": "Alcohol",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 157",
@@ -2955,7 +2955,7 @@
   {
    "id": "lua:e11869a3",
    "jp": "盾",
-   "en": "",
+   "en": "Shield",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 158",
@@ -2967,7 +2967,7 @@
   {
    "id": "lua:17e8a9ba",
    "jp": "女装",
-   "en": "",
+   "en": "Womenswear",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 159",
@@ -2979,7 +2979,7 @@
   {
    "id": "lua:9ccfc54b",
    "jp": "神",
-   "en": "",
+   "en": "God",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 160",
@@ -2991,7 +2991,7 @@
   {
    "id": "lua:60ba56e6",
    "jp": "人形",
-   "en": "",
+   "en": "Doll",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 162",
@@ -3003,7 +3003,7 @@
   {
    "id": "lua:f103ef68",
    "jp": "水着",
-   "en": "",
+   "en": "Swimsuit",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 163",
@@ -3015,7 +3015,7 @@
   {
    "id": "lua:75c6e23f",
    "jp": "扇子",
-   "en": "",
+   "en": "Folding Fan",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 166",
@@ -3027,7 +3027,7 @@
   {
    "id": "lua:55f3dc38",
    "jp": "男装",
-   "en": "",
+   "en": "Men's Wear",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 170",
@@ -3039,7 +3039,7 @@
   {
    "id": "lua:cc902f16",
    "jp": "虫",
-   "en": "",
+   "en": "Insect",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 171",
@@ -3051,7 +3051,7 @@
   {
    "id": "lua:f1dc5c99",
    "jp": "天使",
-   "en": "",
+   "en": "Angel",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 173",
@@ -3063,7 +3063,7 @@
   {
    "id": "lua:d92113ac",
    "jp": "八重歯",
-   "en": "",
+   "en": "Snaggletooth",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 175",
@@ -3075,7 +3075,7 @@
   {
    "id": "lua:09228f8b",
    "jp": "鉢巻",
-   "en": "",
+   "en": "Headband",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 176",
@@ -3087,7 +3087,7 @@
   {
    "id": "lua:d866f93e",
    "jp": "秘書",
-   "en": "",
+   "en": "Secretary",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 177",
@@ -3099,7 +3099,7 @@
   {
    "id": "lua:c3f2e40a",
    "jp": "病気",
-   "en": "",
+   "en": "Illness",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 178",
@@ -3111,7 +3111,7 @@
   {
    "id": "lua:d1686295",
    "jp": "宝石",
-   "en": "",
+   "en": "Jewel",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 182",
@@ -3123,7 +3123,7 @@
   {
    "id": "lua:c6043efa",
    "jp": "錬金術",
-   "en": "",
+   "en": "Alchemy",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 186",
@@ -3135,7 +3135,7 @@
   {
    "id": "lua:fd91ba61",
    "jp": "巫女",
-   "en": "",
+   "en": "Shrine Maiden",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 188",
@@ -3147,7 +3147,7 @@
   {
    "id": "lua:eb739d55",
    "jp": "☆射",
-   "en": "",
+   "en": "☆Shot",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 94",
@@ -3157,7 +3157,7 @@
   {
    "id": "lua:dfa3f1ae",
    "jp": "☆戻",
-   "en": "",
+   "en": "☆Return",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 95",
@@ -3167,7 +3167,7 @@
   {
    "id": "lua:7015f8f8",
    "jp": "引",
-   "en": "",
+   "en": "Draw",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 96",
@@ -3179,7 +3179,7 @@
   {
    "id": "lua:175e6d02",
    "jp": "拾",
-   "en": "",
+   "en": "Salvage",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 97",
@@ -3189,7 +3189,7 @@
   {
    "id": "lua:8ce20318",
    "jp": "宝",
-   "en": "",
+   "en": "Treasure",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 98",
@@ -3201,7 +3201,7 @@
   {
    "id": "lua:e5b2e2e1",
    "jp": "溜",
-   "en": "",
+   "en": "Pool",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 99",

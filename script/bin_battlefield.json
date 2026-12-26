@@ -6,7 +6,7 @@
   {
    "id": "bin:battlefield:245:4",
    "jp": "アルカンシェル",
-   "en": "",
+   "en": "Arc-en-Ciel",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:アルカンシェル"
@@ -14,7 +14,7 @@
   {
    "id": "bin:battlefield:245:5",
    "jp": "動物",
-   "en": "",
+   "en": "Animal",
    "box": "battlefield.245",
    "dup": "term:動物",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -22,7 +22,7 @@
   {
    "id": "bin:battlefield:245:7",
    "jp": "応援",
-   "en": "",
+   "en": "ASSIST",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:応援"
@@ -30,7 +30,7 @@
   {
    "id": "bin:battlefield:245:8",
    "jp": "衣装変更",
-   "en": "",
+   "en": "Costume Change",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:衣装変更"
@@ -38,7 +38,7 @@
   {
    "id": "bin:battlefield:245:9",
    "jp": "音楽",
-   "en": "",
+   "en": "Music",
    "box": "battlefield.245",
    "dup": "term:音楽",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -46,7 +46,7 @@
   {
    "id": "bin:battlefield:245:10",
    "jp": "プレゼント",
-   "en": "",
+   "en": "Present",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:プレゼント"
@@ -54,7 +54,7 @@
   {
    "id": "bin:battlefield:245:11",
    "jp": "ある日の風景",
-   "en": "",
+   "en": "Scene from a Certain Day",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ある日の風景"
@@ -62,7 +62,7 @@
   {
    "id": "bin:battlefield:245:12",
    "jp": "魔法",
-   "en": "",
+   "en": "Magic",
    "box": "battlefield.245",
    "dup": "term:魔法",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -70,7 +70,7 @@
   {
    "id": "bin:battlefield:245:13",
    "jp": "メカ",
-   "en": "",
+   "en": "Mecha",
    "box": "battlefield.245",
    "dup": "term:メカ",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -78,7 +78,7 @@
   {
    "id": "bin:battlefield:245:14",
    "jp": "武器",
-   "en": "",
+   "en": "Weapon",
    "box": "battlefield.245",
    "dup": "term:武器",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -86,7 +86,7 @@
   {
    "id": "bin:battlefield:245:15",
    "jp": "風紀委員",
-   "en": "",
+   "en": "Judgment",
    "box": "battlefield.245",
    "dup": "term:風紀委員",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -94,7 +94,7 @@
   {
    "id": "bin:battlefield:245:16",
    "jp": "聖ジョージの聖域",
-   "en": "",
+   "en": "St. George's Sanctuary",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:聖ジョージの聖域"
@@ -102,7 +102,7 @@
   {
    "id": "bin:battlefield:245:17",
    "jp": "明るい親子 愛＆舞",
-   "en": "",
+   "en": "Bright Mother & Daughter, Ai & Mai",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:明るい親子 愛＆舞"
@@ -110,7 +110,7 @@
   {
    "id": "bin:battlefield:245:18",
    "jp": "団長",
-   "en": "",
+   "en": "Brigade Chief",
    "box": "battlefield.245",
    "dup": "term:団長",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -118,7 +118,7 @@
   {
    "id": "bin:battlefield:245:19",
    "jp": "時間",
-   "en": "",
+   "en": "Time",
    "box": "battlefield.245",
    "dup": "term:時間",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -126,7 +126,7 @@
   {
    "id": "bin:battlefield:245:20",
    "jp": "フェイト",
-   "en": "",
+   "en": "Fate",
    "box": "battlefield.245",
    "dup": "term:フェイト",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -134,7 +134,7 @@
   {
    "id": "bin:battlefield:245:21",
    "jp": "サーヴァント",
-   "en": "",
+   "en": "Servant",
    "box": "battlefield.245",
    "dup": "term:サーヴァント",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -142,7 +142,7 @@
   {
    "id": "bin:battlefield:245:22",
    "jp": "マスター",
-   "en": "",
+   "en": "Master",
    "box": "battlefield.245",
    "dup": "term:マスター",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -150,7 +150,7 @@
   {
    "id": "bin:battlefield:245:23",
    "jp": "探偵",
-   "en": "",
+   "en": "Detective",
    "box": "battlefield.245",
    "dup": "term:探偵",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -158,7 +158,7 @@
   {
    "id": "bin:battlefield:245:24",
    "jp": "SOS団",
-   "en": "",
+   "en": "SOS Brigade",
    "box": "battlefield.245",
    "dup": "term:SOS団",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -166,7 +166,7 @@
   {
    "id": "bin:battlefield:245:25",
    "jp": "凛",
-   "en": "",
+   "en": "Rin",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:凛"
@@ -174,7 +174,7 @@
   {
    "id": "bin:battlefield:245:26",
    "jp": "士郎",
-   "en": "",
+   "en": "Shirou",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:士郎"
@@ -182,7 +182,7 @@
   {
    "id": "bin:battlefield:245:27",
    "jp": "ノーザンクロス",
-   "en": "",
+   "en": "Northern Cross",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ノーザンクロス"
@@ -190,7 +190,7 @@
   {
    "id": "bin:battlefield:245:28",
    "jp": "カエル",
-   "en": "",
+   "en": "Frog",
    "box": "battlefield.245",
    "dup": "term:カエル",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -198,7 +198,7 @@
   {
    "id": "bin:battlefield:245:29",
    "jp": "死",
-   "en": "",
+   "en": "Death",
    "box": "battlefield.245",
    "dup": "term:死",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -206,7 +206,7 @@
   {
    "id": "bin:battlefield:245:30",
    "jp": "王族",
-   "en": "",
+   "en": "Royalty",
    "box": "battlefield.245",
    "dup": "term:王族",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -214,7 +214,7 @@
   {
    "id": "bin:battlefield:245:31",
    "jp": "理想との決別",
-   "en": "",
+   "en": "Farewell to the Ideal",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:理想との決別"
@@ -222,7 +222,7 @@
   {
    "id": "bin:battlefield:245:32",
    "jp": "早く良くなってね[ea4f]",
-   "en": "",
+   "en": "Get Well Soon[ea4f]",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:早く良くなってね[ea4f]"
@@ -230,7 +230,7 @@
   {
    "id": "bin:battlefield:245:33",
    "jp": "お茶",
-   "en": "",
+   "en": "Tea",
    "box": "battlefield.245",
    "dup": "term:お茶",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -238,7 +238,7 @@
   {
    "id": "bin:battlefield:245:34",
    "jp": "エクセリオンバスター",
-   "en": "",
+   "en": "Exelion Buster",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:エクセリオンバスター"
@@ -246,7 +246,7 @@
   {
    "id": "bin:battlefield:245:35",
    "jp": "癒しの力",
-   "en": "",
+   "en": "Healing Power",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:癒しの力"
@@ -254,7 +254,7 @@
   {
    "id": "bin:battlefield:245:36",
    "jp": "覚醒の時",
-   "en": "",
+   "en": "Time of Awakening",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:覚醒の時"
@@ -262,7 +262,7 @@
   {
    "id": "bin:battlefield:245:37",
    "jp": "愛する者の為に",
-   "en": "",
+   "en": "For the One I Love",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:愛する者の為に"
@@ -270,7 +270,7 @@
   {
    "id": "bin:battlefield:245:38",
    "jp": "フタリの記憶",
-   "en": "",
+   "en": "Futari no Kioku",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:フタリの記憶"
@@ -278,7 +278,7 @@
   {
    "id": "bin:battlefield:245:40",
    "jp": "守るための力",
-   "en": "",
+   "en": "Power to Protect",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:守るための力"
@@ -286,7 +286,7 @@
   {
    "id": "bin:battlefield:245:41",
    "jp": "死んだ世界戦線",
-   "en": "",
+   "en": "Afterlife Battlefront",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:死んだ世界戦線"
@@ -294,7 +294,7 @@
   {
    "id": "bin:battlefield:245:42",
    "jp": "助けに来ました！",
-   "en": "",
+   "en": "Here to Save You!",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:助けに来ました！"
@@ -302,7 +302,7 @@
   {
    "id": "bin:battlefield:245:43",
    "jp": "龍騎招来",
-   "en": "",
+   "en": "Dragon Steed Summoning",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:龍騎招来"
@@ -310,7 +310,7 @@
   {
    "id": "bin:battlefield:245:44",
    "jp": "能力とちから",
-   "en": "",
+   "en": "Abilities and Strength",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:能力とちから"
@@ -318,7 +318,7 @@
   {
    "id": "bin:battlefield:245:45",
    "jp": "学園都市最強の敵",
-   "en": "",
+   "en": "Academy City's Strongest Enemy",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:学園都市最強の敵"
@@ -326,7 +326,7 @@
   {
    "id": "bin:battlefield:245:46",
    "jp": "せんせいの執念",
-   "en": "",
+   "en": "A Teacher's Tenacity",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:せんせいの執念"
@@ -334,7 +334,7 @@
   {
    "id": "bin:battlefield:245:47",
    "jp": "インデックスの得意技",
-   "en": "",
+   "en": "Index's Specialty",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:インデックスの得意技"
@@ -342,7 +342,7 @@
   {
    "id": "bin:battlefield:245:49",
    "jp": "プリコグ",
-   "en": "",
+   "en": "Precog",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:プリコグ"
@@ -350,7 +350,7 @@
   {
    "id": "bin:battlefield:245:50",
    "jp": "SOS団誕生！",
-   "en": "",
+   "en": "The SOS Brigade Is Born!",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:SOS団誕生！"
@@ -358,7 +358,7 @@
   {
    "id": "bin:battlefield:245:51",
    "jp": "ミミック遠坂",
-   "en": "",
+   "en": "Mimic Tohsaka",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ミミック遠坂"
@@ -366,7 +366,7 @@
   {
    "id": "bin:battlefield:245:52",
    "jp": "決戦！　デッドブリッジ",
-   "en": "",
+   "en": "Decisive Battle! Dead Bridge",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:決戦！　デッドブリッジ"
@@ -374,7 +374,7 @@
   {
    "id": "bin:battlefield:245:53",
    "jp": "天地乖離す開闢の星",
-   "en": "",
+   "en": "World-Splitting Star of Creation",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:天地乖離す開闢の星"
@@ -382,7 +382,7 @@
   {
    "id": "bin:battlefield:245:54",
    "jp": "斬り抉る戦神の剣",
-   "en": "",
+   "en": "Gouging Sword of the War God",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:斬り抉る戦神の剣"
@@ -390,7 +390,7 @@
   {
    "id": "bin:battlefield:245:55",
    "jp": "おやすみの夜",
-   "en": "",
+   "en": "Night of Goodnights",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:おやすみの夜"
@@ -398,7 +398,7 @@
   {
    "id": "bin:battlefield:245:56",
    "jp": "夏の終わり",
-   "en": "",
+   "en": "The End of Summer",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:夏の終わり"
@@ -406,7 +406,7 @@
   {
    "id": "bin:battlefield:245:57",
    "jp": "コーデリアの告白",
-   "en": "",
+   "en": "Cordelia's Confession",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:コーデリアの告白"
@@ -414,7 +414,7 @@
   {
    "id": "bin:battlefield:245:58",
    "jp": "騎英の手綱",
-   "en": "",
+   "en": "Bridle of Chivalry",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:騎英の手綱"
@@ -422,7 +422,7 @@
   {
    "id": "bin:battlefield:245:59",
    "jp": "桜、幸せ？",
-   "en": "",
+   "en": "Sakura, Are You Happy?",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:桜、幸せ？"
@@ -430,7 +430,7 @@
   {
    "id": "bin:battlefield:245:60",
    "jp": "冬の聖女ユスティーツァ",
-   "en": "",
+   "en": "Winter Saint Justeaze",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:冬の聖女ユスティーツァ"
@@ -438,7 +438,7 @@
   {
    "id": "bin:battlefield:245:63",
    "jp": "虹いろ[ea68]クマクマ",
-   "en": "",
+   "en": "Niji-iro[ea68]Kuma Kuma",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:虹いろ[ea68]クマクマ"
@@ -446,7 +446,7 @@
   {
    "id": "bin:battlefield:245:64",
    "jp": "放課後オーバーフロウ",
-   "en": "",
+   "en": "Hokago Overflow",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:放課後オーバーフロウ"
@@ -454,7 +454,7 @@
   {
    "id": "bin:battlefield:245:65",
    "jp": "テイルズ オブ ジ アビス",
-   "en": "",
+   "en": "Tales of the Abyss",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:テイルズ オブ ジ アビス"
@@ -462,7 +462,7 @@
   {
    "id": "bin:battlefield:245:66",
    "jp": "ゴッドイーター",
-   "en": "",
+   "en": "God Eater",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ゴッドイーター"
@@ -470,7 +470,7 @@
   {
    "id": "bin:battlefield:245:67",
    "jp": "フラワーガール",
-   "en": "",
+   "en": "Flower Girl",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:フラワーガール"
@@ -478,7 +478,7 @@
   {
    "id": "bin:battlefield:245:69",
    "jp": "迷走Mind",
-   "en": "",
+   "en": "Meisou Mind",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:迷走Mind"
@@ -486,7 +486,7 @@
   {
    "id": "bin:battlefield:245:70",
    "jp": "隣に…",
-   "en": "",
+   "en": "Tonari ni...",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:隣に…"
@@ -494,7 +494,7 @@
   {
    "id": "bin:battlefield:245:71",
    "jp": "いっぱいいっぱい",
-   "en": "",
+   "en": "Ippai Ippai",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:いっぱいいっぱい"
@@ -502,7 +502,7 @@
   {
    "id": "bin:battlefield:245:72",
    "jp": "女の最高の幸せ",
-   "en": "",
+   "en": "A Woman's Greatest Happiness",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:女の最高の幸せ"
@@ -510,7 +510,7 @@
   {
    "id": "bin:battlefield:245:73",
    "jp": "えきぞちっくな誓い",
-   "en": "",
+   "en": "An Exotic Vow",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:えきぞちっくな誓い"
@@ -518,7 +518,7 @@
   {
    "id": "bin:battlefield:245:74",
    "jp": "天体観測",
-   "en": "",
+   "en": "Stargazing",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:天体観測"
@@ -526,7 +526,7 @@
   {
    "id": "bin:battlefield:245:75",
    "jp": "報われた気持ち",
-   "en": "",
+   "en": "Rewarded Feelings",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:報われた気持ち"
@@ -534,7 +534,7 @@
   {
    "id": "bin:battlefield:245:76",
    "jp": "プールサイドの遭遇",
-   "en": "",
+   "en": "Poolside Encounter",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:プールサイドの遭遇"
@@ -542,7 +542,7 @@
   {
    "id": "bin:battlefield:245:77",
    "jp": "飛べないアルビナの願い",
-   "en": "",
+   "en": "Wish of the Flightless Albina",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:飛べないアルビナの願い"
@@ -550,7 +550,7 @@
   {
    "id": "bin:battlefield:245:78",
    "jp": "スターライトブレイカー",
-   "en": "",
+   "en": "Starlight Breaker",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:スターライトブレイカー"
@@ -558,7 +558,7 @@
   {
    "id": "bin:battlefield:245:79",
    "jp": "フレースヴェルグ",
-   "en": "",
+   "en": "Hraesvelgr",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:フレースヴェルグ"
@@ -566,7 +566,7 @@
   {
    "id": "bin:battlefield:245:80",
    "jp": "迷いが晴れた時",
-   "en": "",
+   "en": "When the Doubts Clear",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:迷いが晴れた時"
@@ -574,7 +574,7 @@
   {
    "id": "bin:battlefield:245:81",
    "jp": "ぶち抜けー！",
-   "en": "",
+   "en": "Smash Through!",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ぶち抜けー！"
@@ -582,7 +582,7 @@
   {
    "id": "bin:battlefield:245:82",
    "jp": "火龍・一閃！！",
-   "en": "",
+   "en": "Fire Dragon Flash!!",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:火龍・一閃！！"
@@ -590,7 +590,7 @@
   {
    "id": "bin:battlefield:245:83",
    "jp": "すべてを打ち消す力",
-   "en": "",
+   "en": "Power That Negates Everything",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:すべてを打ち消す力"
@@ -598,7 +598,7 @@
   {
    "id": "bin:battlefield:245:84",
    "jp": "必要悪の教会の魔術師",
-   "en": "",
+   "en": "Necessarius Sorcerer",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:必要悪の教会の魔術師"
@@ -606,7 +606,7 @@
   {
    "id": "bin:battlefield:245:85",
    "jp": "風紀委員の覚悟",
-   "en": "",
+   "en": "Judgment's Resolve",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:風紀委員の覚悟"
@@ -614,7 +614,7 @@
   {
    "id": "bin:battlefield:245:86",
    "jp": "超電磁砲",
-   "en": "",
+   "en": "Railgun",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:超電磁砲"
@@ -622,7 +622,7 @@
   {
    "id": "bin:battlefield:245:88",
    "jp": "涼宮ハルヒの日常",
-   "en": "",
+   "en": "The Daily Life of Haruhi Suzumiya",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:涼宮ハルヒの日常"
@@ -630,7 +630,7 @@
   {
    "id": "bin:battlefield:245:89",
    "jp": "ファランクスシフト",
-   "en": "",
+   "en": "Phalanx Shift",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ファランクスシフト"
@@ -638,7 +638,7 @@
   {
    "id": "bin:battlefield:245:90",
    "jp": "魔女の鉄槌",
-   "en": "",
+   "en": "Witch's Hammer",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:魔女の鉄槌"
@@ -646,7 +646,7 @@
   {
    "id": "bin:battlefield:245:91",
    "jp": "スパイラル・ラダー",
-   "en": "",
+   "en": "Spiral Ladder",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:スパイラル・ラダー"
@@ -654,7 +654,7 @@
   {
    "id": "bin:battlefield:245:92",
    "jp": "キャスターの望み",
-   "en": "",
+   "en": "Caster's Wish",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:キャスターの望み"
@@ -662,7 +662,7 @@
   {
    "id": "bin:battlefield:245:93",
    "jp": "黄金の別離",
-   "en": "",
+   "en": "Golden Farewell",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:黄金の別離"
@@ -670,7 +670,7 @@
   {
    "id": "bin:battlefield:245:94",
    "jp": "約束された勝利の剣",
-   "en": "",
+   "en": "Sword of Promised Victory",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:約束された勝利の剣"
@@ -678,7 +678,7 @@
   {
    "id": "bin:battlefield:245:95",
    "jp": "いたずらな微笑み",
-   "en": "",
+   "en": "Mischievous Smile",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:いたずらな微笑み"
@@ -686,7 +686,7 @@
   {
    "id": "bin:battlefield:245:96",
    "jp": "合同捜査 小衣＆シャロ",
-   "en": "",
+   "en": "Joint Investigation, Kokoro & Sharo",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:合同捜査 小衣＆シャロ"
@@ -694,7 +694,7 @@
   {
    "id": "bin:battlefield:245:97",
    "jp": "黒猫のしおり",
-   "en": "",
+   "en": "Black Cat Bookmark",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:黒猫のしおり"
@@ -702,7 +702,7 @@
   {
    "id": "bin:battlefield:245:98",
    "jp": "ダイレクトハック",
-   "en": "",
+   "en": "Direct Hack",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ダイレクトハック"
@@ -710,7 +710,7 @@
   {
    "id": "bin:battlefield:245:99",
    "jp": "サイコキネシス",
-   "en": "",
+   "en": "Psychokinesis",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:サイコキネシス"
@@ -718,7 +718,7 @@
   {
    "id": "bin:battlefield:245:100",
    "jp": "ふたりっきりのデート",
-   "en": "",
+   "en": "A Date for Just the Two of Us",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ふたりっきりのデート"
@@ -726,7 +726,7 @@
   {
    "id": "bin:battlefield:245:101",
    "jp": "無限の剣製",
-   "en": "",
+   "en": "Unlimited Blade Works",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:無限の剣製"
@@ -734,7 +734,7 @@
   {
    "id": "bin:battlefield:245:102",
    "jp": "アイモ",
-   "en": "",
+   "en": "Aimo",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:アイモ"
@@ -742,7 +742,7 @@
   {
    "id": "bin:battlefield:245:103",
    "jp": "オベリスク",
-   "en": "",
+   "en": "Obelisk",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:オベリスク"
@@ -750,7 +750,7 @@
   {
    "id": "bin:battlefield:245:104",
    "jp": "ライオン",
-   "en": "",
+   "en": "Lion",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ライオン"
@@ -758,7 +758,7 @@
   {
    "id": "bin:battlefield:245:105",
    "jp": "マクロス・アタック",
-   "en": "",
+   "en": "Macross Attack",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:マクロス・アタック"
@@ -766,7 +766,7 @@
   {
    "id": "bin:battlefield:245:106",
    "jp": "サヨナラノツバサ",
-   "en": "",
+   "en": "Sayonara no Tsubasa",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:サヨナラノツバサ"
@@ -774,7 +774,7 @@
   {
    "id": "bin:battlefield:245:107",
    "jp": "アルカトラズ慰問ライブ",
-   "en": "",
+   "en": "Alcatraz Charity Concert",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:アルカトラズ慰問ライブ"
@@ -782,7 +782,7 @@
   {
    "id": "bin:battlefield:245:108",
    "jp": "ギター狙撃",
-   "en": "",
+   "en": "Guitar Sniping",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ギター狙撃"
@@ -790,7 +790,7 @@
   {
    "id": "bin:battlefield:245:109",
    "jp": "六神将",
-   "en": "",
+   "en": "Six God-Generals",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:六神将"
@@ -798,7 +798,7 @@
   {
    "id": "bin:battlefield:245:110",
    "jp": "エクスカリバー",
-   "en": "",
+   "en": "Excalibur",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:エクスカリバー"
@@ -806,7 +806,7 @@
   {
    "id": "bin:battlefield:245:111",
    "jp": "スタンバイ・レディ",
-   "en": "",
+   "en": "Standby Ready",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:スタンバイ・レディ"
@@ -814,7 +814,7 @@
   {
    "id": "bin:battlefield:245:112",
    "jp": "本",
-   "en": "",
+   "en": "Book",
    "box": "battlefield.245",
    "dup": "term:本",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -822,7 +822,7 @@
   {
    "id": "bin:battlefield:245:113",
    "jp": "シュツルムファルケン",
-   "en": "",
+   "en": "Sturmfalken",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:シュツルムファルケン"
@@ -830,7 +830,7 @@
   {
    "id": "bin:battlefield:245:114",
    "jp": "雷光一閃",
-   "en": "",
+   "en": "Lightning Flash",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:雷光一閃"
@@ -838,7 +838,7 @@
   {
    "id": "bin:battlefield:245:115",
    "jp": "なのは",
-   "en": "",
+   "en": "Nanoha",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:なのは"
@@ -846,7 +846,7 @@
   {
    "id": "bin:battlefield:245:116",
    "jp": "エターナルコフィン",
-   "en": "",
+   "en": "Eternal Coffin",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:エターナルコフィン"
@@ -854,7 +854,7 @@
   {
    "id": "bin:battlefield:245:117",
    "jp": "轟天爆砕",
-   "en": "",
+   "en": "Heaven-Shaking Smash",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:轟天爆砕"
@@ -862,7 +862,7 @@
   {
    "id": "bin:battlefield:245:118",
    "jp": "寄り道",
-   "en": "",
+   "en": "Detour",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:寄り道"
@@ -870,7 +870,7 @@
   {
    "id": "bin:battlefield:245:119",
    "jp": "癒し系あずさ",
-   "en": "",
+   "en": "Soothing Azusa",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:癒し系あずさ"
@@ -878,7 +878,7 @@
   {
    "id": "bin:battlefield:245:121",
    "jp": "スタ→トスタ→",
-   "en": "",
+   "en": "Start→Star→",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:スタ→トスタ→"
@@ -886,7 +886,7 @@
   {
    "id": "bin:battlefield:245:122",
    "jp": "ふるふるフューチャー☆",
-   "en": "",
+   "en": "Furu Furu Future☆",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ふるふるフューチャー☆"
@@ -894,7 +894,7 @@
   {
    "id": "bin:battlefield:245:123",
    "jp": "高槻 やよい",
-   "en": "",
+   "en": "Yayoi Takatsuki",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:高槻 やよい"
@@ -902,7 +902,7 @@
   {
    "id": "bin:battlefield:245:124",
    "jp": "キラメキラリ",
-   "en": "",
+   "en": "Kirame Kirari",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:キラメキラリ"
@@ -910,7 +910,7 @@
   {
    "id": "bin:battlefield:245:125",
    "jp": "ハイタッチやよい",
-   "en": "",
+   "en": "High Five Yayoi",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ハイタッチやよい"
@@ -918,7 +918,7 @@
   {
    "id": "bin:battlefield:245:126",
    "jp": "目が逢う瞬間",
-   "en": "",
+   "en": "Me ga Au Toki",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:目が逢う瞬間"
@@ -926,7 +926,7 @@
   {
    "id": "bin:battlefield:245:127",
    "jp": "暴発事故",
-   "en": "",
+   "en": "Accidental Misfire",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:暴発事故"
@@ -934,7 +934,7 @@
   {
    "id": "bin:battlefield:245:128",
    "jp": "生前の記憶",
-   "en": "",
+   "en": "Memories of Life",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:生前の記憶"
@@ -942,7 +942,7 @@
   {
    "id": "bin:battlefield:245:129",
    "jp": "ロード・トゥ・マイルハイ",
-   "en": "",
+   "en": "Road to Mile High",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ロード・トゥ・マイルハイ"
@@ -950,7 +950,7 @@
   {
    "id": "bin:battlefield:245:130",
    "jp": "舞い降りる天使",
-   "en": "",
+   "en": "Descending Angel",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:舞い降りる天使"
@@ -958,7 +958,7 @@
   {
    "id": "bin:battlefield:245:131",
    "jp": "科学",
-   "en": "",
+   "en": "Science",
    "box": "battlefield.245",
    "dup": "term:科学",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -966,7 +966,7 @@
   {
    "id": "bin:battlefield:245:132",
    "jp": "守護騎士シャマル＆守護獣ザフィーラ",
-   "en": "",
+   "en": "Guardians Shamal & Zafira",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:守護騎士シャマル＆守護獣ザフィーラ"
@@ -974,7 +974,7 @@
   {
    "id": "bin:battlefield:245:133",
    "jp": "カリム・グラシア",
-   "en": "",
+   "en": "Carim Gracia",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:カリム・グラシア"
@@ -982,7 +982,7 @@
   {
    "id": "bin:battlefield:245:134",
    "jp": "最後の模擬戦",
-   "en": "",
+   "en": "The Final Mock Battle",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:最後の模擬戦"
@@ -990,7 +990,7 @@
   {
    "id": "bin:battlefield:245:135",
    "jp": "砕けないものなんて",
-   "en": "",
+   "en": "Nothing We Can't Smash",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:砕けないものなんて"
@@ -998,7 +998,7 @@
   {
    "id": "bin:battlefield:245:136",
    "jp": "烈火の将シグナム",
-   "en": "",
+   "en": "General of Raging Fire, Signum",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:烈火の将シグナム"
@@ -1006,7 +1006,7 @@
   {
    "id": "bin:battlefield:245:137",
    "jp": "猛き守護獣ザフィーラ",
-   "en": "",
+   "en": "Fierce Guardian Beast Zafira",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:猛き守護獣ザフィーラ"
@@ -1014,7 +1014,7 @@
   {
    "id": "bin:battlefield:245:138",
    "jp": "鉄槌の騎士ヴィータ",
-   "en": "",
+   "en": "Knight of the Iron Hammer, Vita",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:鉄槌の騎士ヴィータ"
@@ -1022,7 +1022,7 @@
   {
    "id": "bin:battlefield:245:139",
    "jp": "風の癒し手シャマル",
-   "en": "",
+   "en": "Healer of the Wind Shamal",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:風の癒し手シャマル"
@@ -1030,7 +1030,7 @@
   {
    "id": "bin:battlefield:245:140",
    "jp": "金の閃光 フェイト",
-   "en": "",
+   "en": "Golden Flash, Fate",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:金の閃光 フェイト"
@@ -1038,7 +1038,7 @@
   {
    "id": "bin:battlefield:245:141",
    "jp": "エリオ＆キャロ",
-   "en": "",
+   "en": "Erio & Caro",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:エリオ＆キャロ"
@@ -1046,7 +1046,7 @@
   {
    "id": "bin:battlefield:245:142",
    "jp": "ティアナ・ランスター",
-   "en": "",
+   "en": "Teana Lanster",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ティアナ・ランスター"
@@ -1054,7 +1054,7 @@
   {
    "id": "bin:battlefield:245:143",
    "jp": "次元犯罪者スカリエッティ",
-   "en": "",
+   "en": "Dimensional Criminal Scaglietti",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:次元犯罪者スカリエッティ"
@@ -1062,7 +1062,7 @@
   {
    "id": "bin:battlefield:245:144",
    "jp": "幻惑の使い手クアットロ",
-   "en": "",
+   "en": "Quattro, Mistress of Illusion",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:幻惑の使い手クアットロ"
@@ -1070,7 +1070,7 @@
   {
    "id": "bin:battlefield:245:145",
    "jp": "ディバインバスター",
-   "en": "",
+   "en": "Divine Buster",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ディバインバスター"
@@ -1078,7 +1078,7 @@
   {
    "id": "bin:battlefield:245:146",
    "jp": "スカリエッティの秘書ウーノ",
-   "en": "",
+   "en": "Scaglietti's Secretary, Uno",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:スカリエッティの秘書ウーノ"
@@ -1086,7 +1086,7 @@
   {
    "id": "bin:battlefield:245:147",
    "jp": "センターガード ティアナ",
-   "en": "",
+   "en": "Center Guard, Teana",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:センターガード ティアナ"
@@ -1094,7 +1094,7 @@
   {
    "id": "bin:battlefield:245:148",
    "jp": "キャリバーズ スバル＆ギンガ",
-   "en": "",
+   "en": "Calibers, Subaru & Ginga",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:キャリバーズ スバル＆ギンガ"
@@ -1102,7 +1102,7 @@
   {
    "id": "bin:battlefield:245:149",
    "jp": "ママと約束ね",
-   "en": "",
+   "en": "It's a Promise with Mama",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ママと約束ね"
@@ -1110,7 +1110,7 @@
   {
    "id": "bin:battlefield:245:150",
    "jp": "限定解除",
-   "en": "",
+   "en": "Limit Release",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:限定解除"
@@ -1118,7 +1118,7 @@
   {
    "id": "bin:battlefield:245:151",
    "jp": "ヴィヴィオ",
-   "en": "",
+   "en": "Vivio",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ヴィヴィオ"
@@ -1126,7 +1126,7 @@
   {
    "id": "bin:battlefield:245:152",
    "jp": "風紀委員のお仕事",
-   "en": "",
+   "en": "Judgment's Work",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:風紀委員のお仕事"
@@ -1134,7 +1134,7 @@
   {
    "id": "bin:battlefield:245:153",
    "jp": "超能力",
-   "en": "",
+   "en": "Psychic",
    "box": "battlefield.245",
    "dup": "term:超能力",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1142,7 +1142,7 @@
   {
    "id": "bin:battlefield:245:154",
    "jp": "ミサカネットワーク",
-   "en": "",
+   "en": "Misaka Network",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ミサカネットワーク"
@@ -1150,7 +1150,7 @@
   {
    "id": "bin:battlefield:245:155",
    "jp": "御坂妹",
-   "en": "",
+   "en": "Misaka Imouto",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:御坂妹"
@@ -1158,7 +1158,7 @@
   {
    "id": "bin:battlefield:245:156",
    "jp": "妹達",
-   "en": "",
+   "en": "The Sisters",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:妹達"
@@ -1166,7 +1166,7 @@
   {
    "id": "bin:battlefield:245:157",
    "jp": "“無能力者”佐天",
-   "en": "",
+   "en": "“Level 0” Saten",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:“無能力者”佐天"
@@ -1174,7 +1174,7 @@
   {
    "id": "bin:battlefield:245:158",
    "jp": "最高の友達",
-   "en": "",
+   "en": "The Best Friend Ever",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:最高の友達"
@@ -1182,7 +1182,7 @@
   {
    "id": "bin:battlefield:245:159",
    "jp": "修道女 インデックス",
-   "en": "",
+   "en": "Nun, Index",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:修道女 インデックス"
@@ -1190,7 +1190,7 @@
   {
    "id": "bin:battlefield:245:160",
    "jp": "サムデイ イン ザ レイン",
-   "en": "",
+   "en": "Someday in the Rain",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:サムデイ イン ザ レイン"
@@ -1198,7 +1198,7 @@
   {
    "id": "bin:battlefield:245:161",
    "jp": "禁則事項です",
-   "en": "",
+   "en": "That's classified",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:禁則事項です"
@@ -1206,7 +1206,7 @@
   {
    "id": "bin:battlefield:245:162",
    "jp": "和服",
-   "en": "",
+   "en": "Kimono",
    "box": "battlefield.245",
    "dup": "term:和服",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1214,7 +1214,7 @@
   {
    "id": "bin:battlefield:245:163",
    "jp": "情報制御空間の死闘",
-   "en": "",
+   "en": "Death Match in Data-Control Space",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:情報制御空間の死闘"
@@ -1222,7 +1222,7 @@
   {
    "id": "bin:battlefield:245:164",
    "jp": "涼宮ハルヒの朗報",
-   "en": "",
+   "en": "The Good News of Haruhi Suzumiya",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:涼宮ハルヒの朗報"
@@ -1230,7 +1230,7 @@
   {
    "id": "bin:battlefield:245:166",
    "jp": "閉鎖空間",
-   "en": "",
+   "en": "Closed Space",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:閉鎖空間"
@@ -1238,7 +1238,7 @@
   {
    "id": "bin:battlefield:245:167",
    "jp": "もうボロ儲けだよっ！",
-   "en": "",
+   "en": "We're Makin' a Killing!",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:もうボロ儲けだよっ！"
@@ -1246,7 +1246,7 @@
   {
    "id": "bin:battlefield:245:169",
    "jp": "うん、それ無理",
-   "en": "",
+   "en": "Yeah, That's Not Possible",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:うん、それ無理"
@@ -1254,7 +1254,7 @@
   {
    "id": "bin:battlefield:245:170",
    "jp": "宇宙人",
-   "en": "",
+   "en": "Alien",
    "box": "battlefield.245",
    "dup": "term:宇宙人",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1262,7 +1262,7 @@
   {
    "id": "bin:battlefield:245:171",
    "jp": "使い魔",
-   "en": "",
+   "en": "Familiar",
    "box": "battlefield.245",
    "dup": "term:使い魔",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1270,7 +1270,7 @@
   {
    "id": "bin:battlefield:245:172",
    "jp": "ステンノ＆エウリュアレ",
-   "en": "",
+   "en": "Stheno & Euryale",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ステンノ＆エウリュアレ"
@@ -1278,7 +1278,7 @@
   {
    "id": "bin:battlefield:245:173",
    "jp": "大切な場所",
-   "en": "",
+   "en": "A Precious Place",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:大切な場所"
@@ -1286,7 +1286,7 @@
   {
    "id": "bin:battlefield:245:174",
    "jp": "お気に入りの空間",
-   "en": "",
+   "en": "A Favorite Space",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:お気に入りの空間"
@@ -1294,7 +1294,7 @@
   {
    "id": "bin:battlefield:245:175",
    "jp": "エスコート",
-   "en": "",
+   "en": "Escort",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:エスコート"
@@ -1302,7 +1302,7 @@
   {
    "id": "bin:battlefield:245:176",
    "jp": "遠坂神社の巫女 凛",
-   "en": "",
+   "en": "Miko of Tohsaka Shrine, Rin",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:遠坂神社の巫女 凛"
@@ -1310,7 +1310,7 @@
   {
    "id": "bin:battlefield:245:177",
    "jp": "悪魔",
-   "en": "",
+   "en": "Demon",
    "box": "battlefield.245",
    "dup": "term:悪魔",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1318,7 +1318,7 @@
   {
    "id": "bin:battlefield:245:178",
    "jp": "オペラとの出会い",
-   "en": "",
+   "en": "Meeting Opera",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:オペラとの出会い"
@@ -1326,7 +1326,7 @@
   {
    "id": "bin:battlefield:245:179",
    "jp": "トライアセンド",
-   "en": "",
+   "en": "Tri-Ascend",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:トライアセンド"
@@ -1334,7 +1334,7 @@
   {
    "id": "bin:battlefield:245:180",
    "jp": "ヌイグルミとエルキュール",
-   "en": "",
+   "en": "Hercule and a Stuffed Animal",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ヌイグルミとエルキュール"
@@ -1342,7 +1342,7 @@
   {
    "id": "bin:battlefield:245:181",
    "jp": "メリーゴーランド",
-   "en": "",
+   "en": "Merry-Go-Round",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:メリーゴーランド"
@@ -1350,7 +1350,7 @@
   {
    "id": "bin:battlefield:245:182",
    "jp": "神津 玲",
-   "en": "",
+   "en": "Rei Kamitsu",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:神津 玲"
@@ -1358,7 +1358,7 @@
   {
    "id": "bin:battlefield:245:183",
    "jp": "警察",
-   "en": "",
+   "en": "Police",
    "box": "battlefield.245",
    "dup": "term:警察",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1366,7 +1366,7 @@
   {
    "id": "bin:battlefield:245:184",
    "jp": "ハイパーセンシティブ",
-   "en": "",
+   "en": "Hyper Sensitive",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ハイパーセンシティブ"
@@ -1374,7 +1374,7 @@
   {
    "id": "bin:battlefield:245:185",
    "jp": "衛宮 士郎",
-   "en": "",
+   "en": "Shirou Emiya",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:衛宮 士郎"
@@ -1382,7 +1382,7 @@
   {
    "id": "bin:battlefield:245:186",
    "jp": "先生",
-   "en": "",
+   "en": "Teacher",
    "box": "battlefield.245",
    "dup": "term:先生",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1390,7 +1390,7 @@
   {
    "id": "bin:battlefield:245:187",
    "jp": "別れの言葉",
-   "en": "",
+   "en": "Words of Farewell",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:別れの言葉"
@@ -1398,7 +1398,7 @@
   {
    "id": "bin:battlefield:245:188",
    "jp": "冬の森",
-   "en": "",
+   "en": "Winter Forest",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:冬の森"
@@ -1406,7 +1406,7 @@
   {
    "id": "bin:battlefield:245:189",
    "jp": "私のこと、あなたに教えておく",
-   "en": "",
+   "en": "I Will Tell You About Myself",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:私のこと、あなたに教えておく"
@@ -1414,7 +1414,7 @@
   {
    "id": "bin:battlefield:245:190",
    "jp": "私はここにいる",
-   "en": "",
+   "en": "I Am Here",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:私はここにいる"
@@ -1422,7 +1422,7 @@
   {
    "id": "bin:battlefield:245:191",
    "jp": "導く役目",
-   "en": "",
+   "en": "The Duty to Guide",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:導く役目"
@@ -1430,7 +1430,7 @@
   {
    "id": "bin:battlefield:245:192",
    "jp": "残り二週間の夜",
-   "en": "",
+   "en": "A Night with Two Weeks Left",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:残り二週間の夜"
@@ -1438,7 +1438,7 @@
   {
    "id": "bin:battlefield:245:193",
    "jp": "こっそりとトイズ",
-   "en": "",
+   "en": "Secretly Using Toys",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:こっそりとトイズ"
@@ -1446,7 +1446,7 @@
   {
    "id": "bin:battlefield:245:194",
    "jp": "シャーロックの膝枕",
-   "en": "",
+   "en": "Sherlock's Lap Pillow",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:シャーロックの膝枕"
@@ -1454,7 +1454,7 @@
   {
    "id": "bin:battlefield:245:195",
    "jp": "パイロット",
-   "en": "",
+   "en": "Pilot",
    "box": "battlefield.245",
    "dup": "term:パイロット",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1462,7 +1462,7 @@
   {
    "id": "bin:battlefield:245:196",
    "jp": "ユニバーサル・バニー",
-   "en": "",
+   "en": "Universal Bunny",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ユニバーサル・バニー"
@@ -1470,7 +1470,7 @@
   {
    "id": "bin:battlefield:245:197",
    "jp": "バジュラ",
-   "en": "",
+   "en": "Vajra",
    "box": "battlefield.245",
    "dup": "term:バジュラ",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1478,7 +1478,7 @@
   {
    "id": "bin:battlefield:245:198",
    "jp": "奇跡の生還",
-   "en": "",
+   "en": "Miraculous Return",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:奇跡の生還"
@@ -1486,7 +1486,7 @@
   {
    "id": "bin:battlefield:245:199",
    "jp": "当麻",
-   "en": "",
+   "en": "Toma",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:当麻"
@@ -1494,7 +1494,7 @@
   {
    "id": "bin:battlefield:245:200",
    "jp": "神機",
-   "en": "",
+   "en": "God Arc",
    "box": "battlefield.245",
    "dup": "term:神機",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it"
@@ -1502,7 +1502,7 @@
   {
    "id": "bin:battlefield:245:201",
    "jp": "ミスタードリラー",
-   "en": "",
+   "en": "Mr. Driller",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:ミスタードリラー"

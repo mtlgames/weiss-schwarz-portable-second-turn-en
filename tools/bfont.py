@@ -44,7 +44,10 @@ def dump(data, glyphs):
 
 
 LATIN = range(0x20, 0x7F)
-ALIASES = {0xA5: 0x5C, 0x203E: 0x7E}     # the game reads bytes 5C and 7E as the yen sign and overline, absent from its fonts
+# The game reads bytes 5C and 7E as the yen sign and overline, absent from its fonts. Halfwidth kana are absent too: five
+# of them draw as vowels, so that a word can look like a name the card effects search for without matching it (cardlint).
+TWINS = {"a": "ｱ", "i": "ｲ", "u": "ｳ", "e": "ｴ", "o": "ｵ"}
+ALIASES = {0xA5: 0x5C, 0x203E: 0x7E, **{ord(kana): ord(vowel) for vowel, kana in TWINS.items()}}
 BASELINE = 13                  # rows above it hold the capitals, as in the original glyphs
 # Latin faces (docs/fonts.md): path under fonts/, size, weight axis or None. FONTSTORY2 is drawn 1:1. FONTDEFAULT also
 # fills the card text canvas, which the screen shows at 0.59 of its width, so it stays wider.
