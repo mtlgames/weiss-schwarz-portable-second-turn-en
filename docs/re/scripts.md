@@ -19,6 +19,11 @@
   set RAM flags, redirect the next stage, or show any message id / text in the title's message box.
 - `scenes.tsv` + `warp.py regen`: cold boot per scene, savestate in `work/states/`, proof = a 16x9 grey thumbnail of
   the last frame. After a change that should alter a screen, look at `work/debug/<scene>/final.png`, then `--update`.
+- **Known limit:** a run is repeatable per build, but the game's random draws (opponent order, hands, first player)
+  follow load timing: when changed files load faster or slower, battle and character scenes show other cards and a
+  route can end on the opponent's turn (8 of 29 did with a recompressed archive). Check the shot, then `--update`; if
+  routes drift, fix the draws in the debug image (scripts call `be.com('SYSTEM','RANDOM',a,b)`, which `warp.lua` can
+  answer; the battle engine's shuffle is native, seed not found yet).
 - Menu buttons: triangle = card detail, square = end selection, START = pause (with Give Up) in battle.
 - Not covered yet: later battle phases (main, attack, level up, refresh) and the reward windows. Add scenes when
   phase 5/8 needs their boxes.

@@ -25,9 +25,15 @@ Japanese characters), school map, my room. See docs/decisions.md D10.
   offset in `__X.BRP` (multiple of 2048), size, fourth word. FINAL 11396 entries, VOICE 3060.
 - **verified** (tests; 7367 FINAL entries named): name hash = CRC-32 MSB-first, poly 04C11DB7, init 0, inverted, over
   the upper-case path (`brp.name_hash`, EBOOT 0001a738). Unnamed entries are mostly story scripts.
-- Fourth word: meaning unknown. **verified** that it is not checked for CORESTART: a shorter replacement with the old
-  word loaded and ran.
+- Fourth word: meaning unknown. It is no checksum of the content (identical entries have different words), and
+  **verified** that the game loads changed entries with the old word (CORESTART; the recompression test below).
 - 3236 entries are one gzip member each (FRP containers, GIM, OMG models, some BIN). `tools/unpack.py` gunzips them.
+  The disc's deflate is .NET's (stream starts `ed bd 07 60`), so zlib cannot give the same bytes back.
+- The filler between entries is not zeros, and VOICE ends with 743 MiB of a counting byte pattern.
+- **verified** (`tests/test_identity.py`): `brp.rebuild` keeps stored bytes and filler for every unchanged entry, so no
+  edits rebuild BRH, BRP and the image byte for byte.
+- **verified** (PPSSPP, all 29 debug scenes rendered): with all 3236 gzip entries of FINAL recompressed by zlib -9 and
+  every offset moved (BRP 289.7 -> 237.1 MB), the game loads and draws them. An edited entry needs nothing special.
 - FINAL also holds 2040 Lua and 109 WAV; VOICE 3045 WAV and 15 PMF movies. BXI files are BIN tables listing files.
 
 ## Free space

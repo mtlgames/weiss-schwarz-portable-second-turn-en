@@ -1,4 +1,4 @@
-"""brp.py: read the game's BRH/BRP archives (_FINAL.BRH + __FINAL.BRP, _VOICE.BRH + __VOICE.BRP).
+"""brp.py: read and rebuild the game's BRH/BRP archives (_FINAL.BRH + __FINAL.BRP, _VOICE.BRH + __VOICE.BRP).
 
 BRH = u32 n, u32 n, then four u32[n] arrays: name hash (sorted), byte offset in the BRP, size, fourth word (see
 docs/re/README.md).
@@ -7,6 +7,7 @@ docs/re/README.md).
     python -X utf8 tools/brp.py x FILES_DIR OUTDIR [FINAL|VOICE]    # every entry as <hash>.<guessed ext>
 """
 import collections
+import gzip
 import struct
 import sys
 from pathlib import Path
@@ -39,6 +40,82 @@ def name_hash(name):
     for b in name:
         c = ((c << 8) & 0xFFFFFFFF) ^ _CRC[(c >> 24) ^ b]
     return c ^ 0xFFFFFFFF
+
+
+def plain(data):
+    """An entry as the game sees it: gzip members (one per entry) decompressed."""
+    return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data
+
+
+class Window:
+    """Bytes start..start+size of a binary file as a file of its own: an archive read straight from the disc image."""
+
+    def __init__(self, f, start, size):
+        self.f, self.start, self.size, self.pos = f, start, size, 0
+
+    def seek(self, pos):
+        self.pos = pos
+
+    def read(self, n=-1):
+        n = max(0, self.size - self.pos) if n < 0 else max(0, min(n, self.size - self.pos))
+        self.f.seek(self.start + self.pos)
+        data = self.f.read(n)
+        self.pos += len(data)
+        return data
+
+
+def rebuild(brh, src, dst, repl):
+    """Write the archive `src` (BRH bytes `brh`) to `dst` with the entries of repl {hash: plain bytes}; return the new
+    BRH. An entry whose plain content did not change keeps its stored bytes and the filler up to the next entry (the
+    disc's gzip is .NET's, which zlib cannot reproduce), so no edits give the original files back byte for byte. A
+    changed gzip entry is recompressed. The index's fourth word is copied as it is."""
+    ents = index(brh)
+    unknown = set(repl) - {e[0] for e in ents}
+    if unknown:
+        raise KeyError(f"not in the archive: {', '.join(f'{h:08x}' for h in sorted(unknown))}")
+    order = sorted(ents, key=lambda e: e[1])
+    pos = 0
+
+    def copy(start, end):
+        nonlocal pos
+        src.seek(start)
+        while end is None or start < end:
+            chunk = src.read(1 << 20 if end is None else min(1 << 20, end - start))
+            if not chunk:
+                if end is None:
+                    return
+                raise ValueError(f"archive ends at {start}, expected {end}")
+            dst.write(chunk)
+            start += len(chunk)
+            pos += len(chunk)
+
+    def align(n):
+        return (n + 2047) // 2048 * 2048
+
+    copy(0, order[0][1])
+    placed = {}
+    for i, (h, off, size, _) in enumerate(order):
+        slot_end = order[i + 1][1] if i + 1 < len(order) else align(off + size)
+        new = repl.get(h)
+        if new is not None:
+            src.seek(off)
+            stored = src.read(size)
+            if new == plain(stored):
+                new = None
+            elif stored[:2] == b"\x1f\x8b":
+                new = gzip.compress(new, 9, mtime=0)
+        if new is None:
+            placed[h] = (pos, size)
+            copy(off, slot_end)
+        else:
+            placed[h] = (pos, len(new))
+            new = new.ljust(align(len(new)), b"\0")
+            dst.write(new)
+            pos += len(new)
+    copy(align(order[-1][1] + order[-1][2]), None)      # VOICE ends in 743 MiB of filler
+    n = len(ents)
+    words = [e[0] for e in ents] + [placed[e[0]][0] for e in ents] + [placed[e[0]][1] for e in ents] + [e[3] for e in ents]
+    return struct.pack(f"<{4 * n + 2}I", n, n, *words)
 
 
 def ext(data):
