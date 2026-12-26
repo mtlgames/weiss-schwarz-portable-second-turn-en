@@ -67,6 +67,21 @@ class Pictures(unittest.TestCase):
         one = dict(rows[0], box="143,96,225,32", text="Main Phase", words=rows[0]["words"])
         self.assertEqual(gfx.torn(data, int(offset, 16), [one]), ["Main Phase"])
 
+    def test_banner_letters_make_whole_words(self):
+        # Haruhi's GAME START! is spread over eight sprites; one of them once read T instead of TA
+        rows = next(rows for _, offset, rows in gfx.group("skinSY") if offset == "3EE7C")
+        self.assertIsNone(gfx.misspelled(rows))
+        self.assertEqual(gfx.misspelled([dict(r, text="T") if r["text"] == "TA" else r for r in rows]), "GAMESTRT")
+
+    def test_audit_sees_crumbs_and_damage(self):
+        old = np.zeros((40, 80, 4), np.uint8)
+        old[10:20, 10:40] = 255
+        row = dict(turn="0", clear="8,8,40,20", how="clear", box="-", text="-", style="-")
+        self.assertEqual(gfx.audit(("X", "0", [row], old)), [])
+        short = gfx.audit(("X", "0", [dict(row, clear="8,8,30,20")], old))      # two columns of the ink stay
+        self.assertEqual(len(short), 1)
+        self.assertIn("left of the Japanese", short[0])
+
     def test_hand_label_ends_with_its_mesh(self):
         # the battle display is two meshes that both stop at x = 64 beside "Hand"; ink past it is cut off in one half
         # and turns up as a stray letter in the other

@@ -1,0 +1,2 @@
+Important	BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP 2824	Visible orange and blue rectangular smears obscure the coin artwork behind FIRST and SECOND.	Restore the coin patterns around both English labels.	bfb8530fffc5
+Minor	BATTLESKIN/BATTLESKINID1/INTEGRATE.FRP E1D4	View Waiting Room extends past both ends of the dark plate into the green bars.	Fit the entire label inside the dark plate.	5d3a8253dead

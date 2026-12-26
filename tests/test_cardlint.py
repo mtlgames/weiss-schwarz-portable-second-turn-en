@@ -1,4 +1,5 @@
 """The rules that keep the card effects finding their cards (tools/cardlint.py), on small made-up cards."""
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -27,6 +28,21 @@ class CardLint(unittest.TestCase):
         self.assertEqual(len(hidden), len("Rin in a Maid Outfit"))
         self.assertNotIn("Rin", c.guard("ワンダーリング", "Wonder Ring"))
         self.assertEqual(c.guard("舞", "Mai"), "Mai")
+
+    def test_fitted_keeps_searched_names(self):
+        for text, keep in cardlint.CONDENSED.items():
+            with self.subTest(text):
+                stored = cardlint.fitted(text)
+                self.assertNotEqual(stored, text)
+                self.assertEqual(len(stored), len(text))
+                self.assertIn(keep, stored)
+                self.assertIn(keep, text)
+        self.assertEqual(cardlint.fitted("Rin"), "Rin")
+
+    def test_condensed_texts_are_in_the_script(self):
+        script = Path(__file__).resolve().parents[1] / "script"
+        used = {e["en"] for p in script.glob("*.json") for e in json.loads(p.read_text(encoding="utf-8"))["entries"]}
+        self.assertEqual(set(cardlint.CONDENSED) - used, set())
 
     def test_missing_searched_name(self):
         c = cards()

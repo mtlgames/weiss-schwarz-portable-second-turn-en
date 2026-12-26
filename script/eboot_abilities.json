@@ -3359,7 +3359,7 @@
   {
    "id": "ab:0339",
    "jp": "[ea41] 他のあなたの、「守護騎士シャマル＆守護獣ザフィーラ」と「カリム・グラシア」がいるなら、 このカードのパワーを＋2000。",
-   "en": "[ea41] If you have another \"Guardians Shamal & Zafira\" and another \"Carim Gracia\", this card gets +2000 power.",
+   "en": "[ea41] If you have another \"Guardian Knight & Beast, Shamal & Zafira\" and another \"Carim Gracia\", this card gets +2000 power.",
    "box": "card.ability",
    "records": [
     339
@@ -5732,7 +5732,7 @@
   {
    "id": "ab:0578",
    "jp": "[ea40] チェンジ ［① このカードをクロック置場に置く］ あなたのアンコールステップの始めに、 このカードが[ea46]しているなら、あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「異時間同位体 みくる＆みくる（大）」を1枚選び、このカードがいた枠に置く。",
-   "en": "[ea40] CHANGE [① Put this card into your clock] At the beginning of your encore step, if this card is [ea46], you may pay the cost. If you do, choose 1 \"Time Twins, Mikuru & Mikuru (Adult)\" in your waiting room, and put it in the position this card was in.",
+   "en": "[ea40] CHANGE [① Put this card into your clock] At the beginning of your encore step, if this card is [ea46], you may pay the cost. If you do, choose 1 \"Time Variants, Mikuru & Mikuru (Adult)\" in your waiting room, and put it in the position this card was in.",
    "box": "card.ability",
    "records": [
     578
@@ -8902,7 +8902,7 @@
   {
    "id": "ab:0896",
    "jp": "[ea40] 絆／「錬鉄の英霊アーチャー」 ［①］ （このカードがプレイされて舞台に置かれた時、 あなたはコストを払ってよい。 そうしたら、あなたは自分の控え室の「錬鉄の英霊アーチャー」を1枚選び、手札に戻す）",
-   "en": "[ea40] BOND/\"Wrought Iron Heroic Spirit, Archer\" [①] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Wrought Iron Heroic Spirit, Archer\" in your waiting room, and return it to your hand)",
+   "en": "[ea40] BOND/\"Heroic Spirit of Wrought Iron, Archer\" [①] (When this card is played and placed on the stage, you may pay the cost. If you do, choose 1 \"Heroic Spirit of Wrought Iron, Archer\" in your waiting room, and return it to your hand)",
    "box": "card.ability",
    "records": [
     896
@@ -10645,7 +10645,7 @@
   {
    "id": "ab:1075",
    "jp": "[ea40] このカードがアタックした時、 クライマックス置場に「テイルズ オブ ジ アビス」があるなら、 そのターン中、このカードのパワーを＋3000し、相手は『[ea40] アンコール』を使えない。（ルールによる『[ea40] アンコール ［③］』も使えない）",
-   "en": "[ea40] When this card attacks, if \"Tales of the Abyss\" is in your climax area, this card gets +3000 power, and your opponent can't use '[ea40] ENCORE' until end of turn. ('[ea40] ENCORE [③]' provided by the rules can't be used either)",
+   "en": "[ea40] When this card attacks, if \"Tales of the Abyss\" is in your climax area, until end of turn, this card gets +3000 power and your opponent can't use '[ea40] ENCORE'. ('[ea40] ENCORE [③]' provided by the rules can't be used either)",
    "box": "card.ability",
    "records": [
     1075

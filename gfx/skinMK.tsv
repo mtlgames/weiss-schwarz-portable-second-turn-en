@@ -4,8 +4,8 @@ source	offset	turn	clear	how	box	text	style
 @hud	-	-	-	-	-	-	font=BerkshireSwash.ttf size=12 fill=#a46424 stroke=1#2c1404 glow=1.5#000 align=l
 @gold	-	-	-	-	-	-	font=BerkshireSwash.ttf size=26 fill=#fcf4ac>#e4c454>#a47414 stroke=2#3c240c
 @coin	-	-	-	-	-	-	font=BerkshireSwash.ttf size=26
-BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	2824	0	25,44,78,42	coin	16,48,96,33	FIRST	@coin fill=#f80808 stroke=4#0006 stroke=3#fff
-BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	2824	0	25,170,78,42	coin	16,175,96,33	SECOND	@coin fill=#1088ec stroke=4#0006 stroke=3#fff
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	2824	0	25,44,78,42	coin	17,39,94,52	FIRST	@coin size=39 x=0.62 fill=#f80808 stroke=4#0006 stroke=3#fff
+BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	2824	0	25,170,78,42	coin	15,165,98,52	SECOND	@coin size=40 x=0.5 fill=#1088ec stroke=4#0006 stroke=3#fff
 BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	E1D4	0	14,16,101,16	fill	6,16,116,16	Direct Attack	@menu
 BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	E1D4	0	14,32,101,16	fill	6,32,116,16	Frontal Attack	@menu
 BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP	E1D4	0	14,48,101,16	fill	6,48,116,16	Side Attack	@menu

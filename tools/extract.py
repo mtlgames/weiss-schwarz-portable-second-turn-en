@@ -148,7 +148,8 @@ def extract_eboot(elf):
     for card, refs in eboot.cards(elf):
         for k, at in refs.items():
             cards.setdefault(at, []).append(card)
-            fields.setdefault(at, eboot.CARD_FIELDS[k])
+            if fields.get(at, "card.flavor") == "card.flavor":      # one card's flavor line can be another's name
+                fields[at] = eboot.CARD_FIELDS[k]
     effects = eboot.effects(elf)
     words = set(elf.words.values())
     # the engine's own match strings: short strings the code reaches directly, equal to (part of) a card field
@@ -222,14 +223,17 @@ def extract_lua(scripts, terms):
 
 def mark_compared(docs):
     """Give every string the game compares, and every string equal to one, the same `dup`. The compared ones: noted by
-    extract_eboot and extract_lua, and the table CHECKTEXTSTRING, which the card effect engine reads its names from."""
+    extract_eboot and extract_lua, and the table CHECKTEXTSTRING, which the card effect engine reads its names from. Never
+    a flavor line, which nothing compares: Nagato's 元気 ("I am fine.") is not the trait 《元気》."""
     entries = [e for doc in docs.values() for e in doc["entries"]]
     for e in entries:
         if e["box"] == CHECK_BOX:
             e["note"] = MATCH_NOTE
     compared = {e["jp"] for e in entries if "note" in e or "dup" in e}
     for e in entries:
-        if e["jp"] in compared:
+        if e["box"] == "card.flavor":
+            e.pop("dup", None)
+        elif e["jp"] in compared:
             e["dup"] = term(e["jp"])
 
 

@@ -966,7 +966,7 @@
   {
    "id": "bin:battlefield:245:132",
    "jp": "守護騎士シャマル＆守護獣ザフィーラ",
-   "en": "Guardians Shamal & Zafira",
+   "en": "Guardian Knight & Beast, Shamal & Zafira",
    "box": "battlefield.245",
    "note": "the game compares this string: same English everywhere, and names that contain it must keep it",
    "dup": "term:守護騎士シャマル＆守護獣ザフィーラ"
@@ -1672,7 +1672,7 @@
   {
    "id": "bin:battlefield:275:18",
    "jp": "山札の一番上のカードをトリガーチェックします",
-   "en": "Perform a trigger check on the top card of the deck.",
+   "en": "Checking the trigger on the top card of the deck.",
    "box": "battlefield.275"
   },
   {

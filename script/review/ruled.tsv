@@ -1,9 +1,5 @@
-eb:11e78c	The suggestion is 2 px too wide for the 255 px name box
-eb:111328	The full "Home Economics" is 291 px; the name box holds 255
-eb:122650	The full organization name is 336 px; the name box holds 255. Flavor lines carry it in full
-eb:10c2f4	Will of the Book of Darkness with an epithet is 324 px; the name box holds 255
-eb:113880	Both titles are 285 px; the name box holds 255
-eb:1187a4	"Volleyball" is 270 px; the name box holds 255
-ab:0691	Two effects in the order of the Japanese, worded like the other abilities of this form
-bin:battlefield:275:5	The suggestion is 411 px; the question box holds 383
-bin:deck:115:4	"Mystic Eyes" is 171 px; the deck name box holds 159
+eb:122650	3e6ba245769e	The full organization name is 336 px, 285 px in condensed letters; the name box holds 255. Flavor lines carry it in full
+ab:0691	2b22b7e195da	Two effects in the order of the Japanese, worded like the other abilities of this form
+bin:battlefield:275:5	db5e3adcae3b	The suggestion is 411 px; the question box holds 383
+bin:deck:131:4	824b4e4a1597	Deck names hold 159 px and this is 158 in condensed letters: with '&' it is 168, with 'Wrought' longer still
+SHEET/SHEETIM2PLAYER/INTEGRATE.FRP 575C	bca3d75160ee	The patch is the mat's own backdrop, copied from right below the logo (gfx/series.tsv, copy:98,80), in the gap between the two words. Its sharp right edge at x=148 is the edge of the translucent card slot, which cuts the whole logo in the original as well.

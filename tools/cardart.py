@@ -10,7 +10,7 @@ same on every card of a type, so all places are fixed, in pixels of the upright 
 What is painted: the name plate (clean plates come from comparing all cards of a colour), the trait plates, the flavour
 line and the rules box, which grows upwards when the English needs it. Everything else keeps its exact pixels.
 
-Series logos, card numbers and the copyright line stay. Pictures are cached in work/cards/ by the hash of their inputs."""
+Series logos: tools/cardlogo.py. Card numbers and the copyright line stay.Pictures are cached in work/cards/ by the hash of their inputs."""
 import csv
 import hashlib
 import json
@@ -27,8 +27,11 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+import brp
+import cardlogo
 import disc
 import eboot
+import gfx
 import gimw
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -345,6 +348,7 @@ def draw_flavour(c, place, text, bottom, band):
     glow = cv2.GaussianBlur(cv2.dilate(glow, np.ones((k, k), np.uint8)), (0, 0), 0.6 * c.s)
     c.over((slice(None), slice(None)), np.clip(glow * 0.6, 0, 0.6), (255, 255, 255))
     c.lay(ink, (10, 10, 10), 1.35)
+    return top
 
 
 def one_line(c, rect, text, size, weight, ink, outline=None):
@@ -367,8 +371,15 @@ def one_line(c, rect, text, size, weight, ink, outline=None):
 
 
 def paint(c, card, plates, icons, place=None, only=None):
-    """The English of a card on its canvas; only: rules or plate, for a picture with that piece alone."""
+    """The English of a card on its canvas; only: rules or plate, for a picture with that piece alone.
+    Returns where the series logo went on the art."""
+    logo = None if place else card.get("logo")          # a picture with a place of its own holds no logo
+    if not place:
+        sign(c, card)
     place = place or LAYOUT[card["type"]]
+    if logo:
+        cardlogo.clean(c, logo)
+    taken = []
     if only == "plate":
         card = {**card, "jp_rules": [], "jp_flavour": ""}
     elif only == "rules":
@@ -387,8 +398,10 @@ def paint(c, card, plates, icons, place=None, only=None):
     if card["jp_rules"]:
         erase(c, x0, top, x1, bottom, True)
         top = draw_rules(c, place, card["rules"], top, icons)
+        taken.append((x0, top, x1, bottom))
     if n and card["flavour"].strip():
-        draw_flavour(c, place, card["flavour"], base or top - 0.8, low - FLAVOUR * n)
+        up = draw_flavour(c, place, card["flavour"], base or top - 0.8, low - FLAVOUR * n)
+        taken.append((middle - room / 2, up, middle + room / 2, base or top))
     clean = plates[card["type"], card["colour"]]
     for rect, patch in zip([place["plate"], *place["traits"]], clean):
         i = 0 if rect == place["plate"] else 1 + place["traits"].index(rect)
@@ -404,6 +417,57 @@ def paint(c, card, plates, icons, place=None, only=None):
             one_line(c, place["name"], text, 8.6, 640, (255, 255, 255), (20, 20, 20))
         else:
             one_line(c, (rect[0] + 2, rect[1], rect[2] - 2, rect[3]), text, 5.9, 560, (16, 12, 0))
+    return cardlogo.draw(c, logo, card["type"], taken) if logo else None
+
+
+# ---- writing inside the art
+
+# Hand-written signs on plain white: [(rectangle the Japanese ink is taken from)], [(box, English)], ink. The black board
+# of SY_W08_050 stays: scenery half hidden behind the characters (docs/decisions.md D18).
+SIGNS = {
+    "MK_S11_104": ([(22, 198, 98, 231.5), (98, 198, 235, 230.4)], [((25, 203, 56, 226), "Yay!"), ((69, 202, 234, 226), "Milky Holmes Assembles!")],
+                   (40, 56, 56)),
+    "NA_W12_050": ([(57, 191, 200.5, 229)], [((97, 196, 213, 221), "Get Well Soon")], (24, 24, 24)),
+}
+MARKER = "Fredoka-wght.ttf"
+
+
+def sign(c, card):
+    """The English of a sign in the art, in letters that dance a little like the original's."""
+    if not card.get("sign"):
+        return
+    gone, texts, ink = card["sign"]
+    for x0, y0, x1, y1 in gone:
+        rows, cols = c.box(x0 - 4, y0 - 4, x1 + 4, y1)          # the name plate below must not bleed in
+        y, x = c.box(x0, y0, x1, y1)
+        near = c.a[rows, cols]
+        dark = np.zeros(near.shape[:2], np.uint8)
+        inside = slice(y.start - rows.start, y.stop - rows.start), slice(x.start - cols.start, x.stop - cols.start)
+        dark[inside] = near[inside][..., :3].max(2) < 175
+        k = 2 * round(1.5 * c.s) + 1
+        dark = cv2.dilate(dark, np.ones((k, k), np.uint8))
+        near[..., :3] = np.where(dark[..., None] > 0, cv2.inpaint(near[..., :3].copy(), dark, 4, cv2.INPAINT_TELEA),
+                                 near[..., :3])
+    k, m = c.s * FINE, c.mask()
+    for (x0, y0, x1, y1), text in texts:
+        font = ImageFont.truetype(str(ROOT / "fonts" / MARKER), 200)
+        font.set_variation_by_axes([420, 100])
+        size = min((x1 - x0) / font.getlength(text) * 200, (y1 - y0) / 0.95)
+        font = ImageFont.truetype(str(ROOT / "fonts" / MARKER), round(size * k))
+        font.set_variation_by_axes([420, 100])
+        at = (x0 + x1) / 2 * k - font.getlength(text) / 2
+        for i, letter in enumerate(text):
+            tile = Image.new("L", (round(size * k * 1.6),) * 2)
+            ImageDraw.Draw(tile).text((tile.width / 2, tile.height / 2), letter, font=font, fill=255, anchor="mm")
+            tile = tile.rotate((-4, 3, -2, 5, -3)[i % 5], Image.BICUBIC)
+            middle = at + font.getlength(letter) / 2
+            line = (y0 + y1) / 2 + (0.3, -0.4, 0.5, -0.2)[i % 4]
+            box = font.getbbox(letter, anchor="ls")      # "mm" centres on the ascender and descender: the same for all
+            if box[2] > box[0]:
+                m.paste(255, (round(middle + c.dx * FINE - tile.width / 2), round(line * k + c.dy * FINE - tile.height / 2)),
+                        tile)
+            at += font.getlength(letter)
+    c.lay(m, ink, 1.1)
 
 
 # ---- the game's data
@@ -444,6 +508,16 @@ def load(d):
 
 def upright(pixels, card):
     return np.rot90(pixels) if card["type"] == "CX" else pixels
+
+
+def with_logos(d, cards):
+    """The cards with what cardlogo needs to redraw their series logo, and with the sign in their art."""
+    @lru_cache(None)
+    def picture(name):
+        return upright(gimw.read(d.read(path_of(name, "L")))[1], cards[name])
+    logos = cardlogo.places(picture, cards)
+    return {n: {**c, **({"logo": logos[n]} if n in logos else {}), **({"sign": SIGNS[n]} if n in SIGNS else {})}
+            for n, c in cards.items()}
 
 
 def clean_plates(d, cards):
@@ -496,6 +570,8 @@ def make_card(job):
 def paint_demo(pixels, name, offset, size, card, plates, icons):
     """Paint one texture of a demo; two of them hold the pieces of a strip among other sprites."""
     key = f"{name}:{offset:X}"
+    if key == "ID_W10_099:A56C":            # the only whole card here without its logo
+        card = {**card, "logo": None}
     if key == "KW_W11_048:CDC2C":
         c = np.rot90(pixels, 3)
         paint(Canvas(c, 1.88, 1.3, -274.2), card, plates, icons, {**CX, "top": 214}, "rules")
@@ -518,8 +594,14 @@ def make_demo(job):
     return [(path, data)]
 
 
+@lru_cache(None)
+def tools():
+    """What a finished picture depends on besides its card."""
+    return b"".join(Path(p).read_bytes() for p in (__file__, cardlogo.__file__, gfx.__file__, gfx.GFX / "logos.tsv"))
+
+
 def cached(kind, job):
-    key = hashlib.sha1(Path(__file__).read_bytes() + pickle.dumps((kind, job))).hexdigest()
+    key = hashlib.sha1(tools() + pickle.dumps((kind, job))).hexdigest()
     path = CACHE / f"{key}.bin"
     if path.is_file():          # only ever written below, on this machine
         return pickle.loads(path.read_bytes())
@@ -529,7 +611,7 @@ def cached(kind, job):
 
 
 def jobs(d, only=None):
-    cards = load(d)
+    cards = with_logos(d, load(d))
     plates = clean_plates(d, cards)
     icons = gimw.read(d.read("SYSTEM/FONTDATA/FONTPICT.GIM"))[1]
     for name, card in cards.items():
@@ -554,9 +636,28 @@ def edits(d):
         return {path: data for out in pool.map(cached, *zip(*work), chunksize=8) for path, data in out}
 
 
+# Pictures of cards the card database does not have. Nothing but their own folder's file list names them, so no mode can
+# show them (D10): N1_WE06_12 is the same picture as N1_WE06_12V1, SY_W08_071 a Haruhi event that was left out.
+UNUSED = {"N1_WE06_12", "SY_W08_071"}
+
+
+def pictures(d, known):
+    """The card pictures on the disc, found by trying every number in the sets of the known cards."""
+    ids = [re.fullmatch(r"(\w+?_\w+?_)([A-Z]?)(\d+)(\w*)", n).groups() for n in known]
+    tails = {"", *(tail for *_, tail in ids)}
+    tried = {f"{head}{n:0{digits}}{tail}" for head, digits in {(a + b, len(n)) for a, b, n, _ in ids}
+             for n in range(min(10 ** digits, 1000)) for tail in tails}
+    return {n for n in tried if brp.name_hash(path_of(n, "L").encode()) in d.entries}
+
+
 def check():
     problems = []
-    for name, card in load(disc.Disc()).items():
+    d = disc.Disc()
+    cards = load(d)
+    problems += [f"{n}: a card picture that is neither in the card database nor in UNUSED"
+                 for n in sorted(pictures(d, cards) - set(cards) - UNUSED)]
+    problems += [f"{n}: in UNUSED, but the game knows the card" for n in sorted(UNUSED & set(cards))]
+    for name, card in cards.items():
         place = LAYOUT[card["type"]]
         size, _, lines = fit_rules(card["rules"], place)
         if size <= 4.4:

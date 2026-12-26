@@ -1437,7 +1437,7 @@
   {
    "id": "eb:10c2f4",
    "jp": "“管制人格”闇の書の意志",
-   "en": "“Control Mind” Book of Darkness Will",
+   "en": "“Control Mind” Will of the Book of Darkness",
    "box": "card.name",
    "cards": "NA_W12_076S",
    "slot": 27
@@ -1844,7 +1844,7 @@
   {
    "id": "eb:10cb90",
    "jp": "目と目　手と手　繋いで　ひとりじゃない星にウインク§双子な星座がトゥインクル",
-   "en": "Eye to eye, hand in hand§Wink at a star that's not alone§The constellation of the Twins twinkles",
+   "en": "Eye to eye, hand in hand, we're not alone§as we wink at the stars. Gemini twinkles",
    "box": "card.flavor",
    "cards": "IM_S07_023SP IM_S07_023",
    "slot": 79
@@ -2467,7 +2467,7 @@
   {
    "id": "eb:10da88",
    "jp": "ねえ、プロデューサー。§ミキ達の、思いの全て、受けとめて",
-   "en": "Hey, Producer.§Take all our feelings to heart, Miki's too.",
+   "en": "Hey, Producer.§Miki and everyone want you to take all our feelings to heart.",
    "box": "card.flavor",
    "cards": "IM_S07_036",
    "slot": 59
@@ -2779,7 +2779,7 @@
   {
    "id": "eb:10e224",
    "jp": "や～りぃ！見てください、プロデューサー！§ボクへのファンレター、ついに３通突破です！",
-   "en": "All riiight! Look, Producer!§I've finally gotten over three fan letters!",
+   "en": "All riiight! Look, Producer!§I've finally got more than three fan letters!",
    "box": "card.flavor",
    "cards": "IM_S07_054",
    "slot": 87
@@ -2827,7 +2827,7 @@
   {
    "id": "eb:10e378",
    "jp": "皆さん！ボクの渾身の１曲、聞いて下さい！§曲のタイトルは……『迷走Ｍind』！",
-   "en": "Everyone! I'm putting my all into this one!§The title is... 'Meisou Mind'!",
+   "en": "Everyone, please listen! I'm giving this song my all!§It's called... 'Meisou Mind'!",
    "box": "card.flavor",
    "cards": "IM_S07_057",
    "slot": 75
@@ -5005,7 +5005,7 @@
   {
    "id": "eb:111328",
    "jp": "家庭科部の部長 あーちゃん先輩",
-   "en": "Home Ec Club Head, A-chan-sempai",
+   "en": "Home Economics Club Head A-chan-sempai",
    "box": "card.name",
    "cards": "KW_W11_086",
    "slot": 31
@@ -6823,7 +6823,7 @@
   {
    "id": "eb:113880",
    "jp": "守護騎士シャマル＆守護獣ザフィーラ",
-   "en": "Guardians Shamal & Zafira",
+   "en": "Guardian Knight & Beast, Shamal & Zafira",
    "box": "card.name",
    "cards": "NS_W04_080",
    "slot": 35,
@@ -7400,7 +7400,7 @@
   {
    "id": "eb:114490",
    "jp": "クラスの三バカ 当麻",
-   "en": "One of the Three Idiots, Toma",
+   "en": "One of the Class's Three Idiots, Toma",
    "box": "card.name",
    "cards": "ID_W10_004",
    "slot": 19
@@ -9099,7 +9099,7 @@
   {
    "id": "eb:11681c",
    "jp": "女装",
-   "en": "Womenswear",
+   "en": "Women's Attire",
    "box": "card.trait",
    "cards": "IM_SE04_04 IM_SE04_06 IM_SE04_09 IM_SE04_10 IM_SE04_07SP MF_S13_058 MF_S13_068",
    "dup": "term:女装",
@@ -9824,7 +9824,7 @@
   {
    "id": "eb:117ad4",
    "jp": "異時間同位体 みくる＆みくる（大）",
-   "en": "Time Twins, Mikuru & Mikuru (Adult)",
+   "en": "Time Variants, Mikuru & Mikuru (Adult)",
    "box": "card.name",
    "cards": "SY_W08_026R",
    "slot": 35,
@@ -10476,7 +10476,7 @@
   {
    "id": "eb:1187a4",
    "jp": "ビーチバレー みくる＆鶴屋さん",
-   "en": "Beach Volley, Mikuru & Tsuruya-san",
+   "en": "Beach Volleyball, Mikuru & Tsuruya-san",
    "box": "card.name",
    "cards": "SY_W08_035",
    "slot": 31
@@ -10600,7 +10600,7 @@
    "id": "eb:118a20",
    "jp": "禁則事項です",
    "en": "That's classified",
-   "box": "card.flavor",
+   "box": "card.name",
    "cards": "SY_W08_042 SY_W08_049",
    "slot": 15,
    "dup": "term:禁則事項です"
@@ -11791,7 +11791,7 @@
   {
    "id": "eb:11a0d0",
    "jp": "男装",
-   "en": "Men's Wear",
+   "en": "Men's Attire",
    "box": "card.trait",
    "cards": "FH_SE03_011V1 FH_SE03_014V1 FH_SE03_018V1 FH_SE03_021V1",
    "dup": "term:男装",
@@ -12470,7 +12470,7 @@
   {
    "id": "eb:11b08c",
    "jp": "だってあたしも初めてよ…§この広い銀河の中で『アイモ』を歌える娘",
-   "en": "I've never met one either... A girl in this whole§vast galaxy who could sing 'Aimo'.",
+   "en": "It's a first for me, too... Meeting a girl in§this vast galaxy who can sing 'Aimo'.",
    "box": "card.flavor",
    "cards": "MF_S13_016",
    "slot": 67
@@ -12526,7 +12526,7 @@
   {
    "id": "eb:11b1d4",
    "jp": "ランカの実兄 ブレラ",
-   "en": "Ranka's Biological Brother, Brera",
+   "en": "Ranka's Older Brother by Blood, Brera",
    "box": "card.name",
    "cards": "MF_S13_020",
    "slot": 19
@@ -15089,7 +15089,7 @@
   {
    "id": "eb:11e78c",
    "jp": "錬鉄の英霊アーチャー",
-   "en": "Wrought Iron Heroic Spirit, Archer",
+   "en": "Heroic Spirit of Wrought Iron, Archer",
    "box": "card.name",
    "cards": "FS_S03_059",
    "slot": 23,
@@ -16142,11 +16142,10 @@
   {
    "id": "eb:11fd68",
    "jp": "元気",
-   "en": "Energy",
+   "en": "I am fine.",
    "box": "card.flavor",
    "cards": "SY_WE09_22",
-   "slot": 7,
-   "dup": "term:元気"
+   "slot": 7
   },
   {
    "id": "eb:11fd88",
@@ -17734,7 +17733,7 @@
   {
    "id": "eb:121b94",
    "jp": "これくらいのフォローはお任せ下さい",
-   "en": "You can count on me for that much help.",
+   "en": "I can certainly help out that much.",
    "box": "card.flavor",
    "cards": "MK_S11_086",
    "slot": 35

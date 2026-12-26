@@ -1,0 +1,2 @@
+Important	MENU/FREEBATTLECONFIRM/INTEGRATE.FRP C80	Beginner touches the right edge of the blue plate.	Shrink and center Beginner with padding on both sides.	e18a13c137f0
+Important	MENU/FREEBATTLECONFIRM/INTEGRATE.FRP 1580	Intermediate overflows the gold plate and its first letter is clipped.	Fit the complete word Intermediate inside the plate with padding on both sides.	3282c73d690f

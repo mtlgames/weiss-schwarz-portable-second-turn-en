@@ -1,0 +1,2 @@
+Important	BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP 2834	Visible rectangular patches behind FIRST and SECOND obscure the badge artwork.	Restore the continuous badge backgrounds and silhouettes around both labels.	c91a9820dff3
+Minor	BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP E1D4	View Waiting Room overlaps the decorative bats on both sides.	Reduce the text width so it fits between the bats.	a10f6e4683ae

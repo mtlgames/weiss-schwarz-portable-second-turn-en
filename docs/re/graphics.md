@@ -36,6 +36,17 @@ transcriptions as hints, rows noted `unclear` or `key-matched` need a zoom, and 
 - **Cards:** `tools/cardart.py` typesets name, traits, flavour and rules on the L and M picture of every card and on the
   pictures of the climax demos, from `script/eboot_*.json`. `CARD/SSIZE` thumbnails (not legible) and `_disc/LIMITEDCHARA`
   (characters, no text) stay.
+- **Series logos** (D17): `gfx/logos.tsv` holds the English designs. `tools/cardlogo.py` puts them on the cards, the climax
+  demos and the movies; `gfx/series.tsv` on mats, sleeves and deck boxes.
+- **Card pictures without a card:** the disc has 1234, the card database 1232. `N1_WE06_12` (the same picture as
+  `N1_WE06_12V1`) and `SY_W08_071` are named only by the file list of their own folder, so nothing can show them (D10).
+  `cardart.py check` tries every card number and fails on any other picture without a card.
+- **Rects:** `gfx.py check` also fails when a redraw changes art outside its rects or leaves a crumb of the Japanese at the
+  edge of a cleared one.
+- **Review:** `tools/review.py` shows codex every redrawn picture beside its original (docs/graphics-reviewer-brief.md) and
+  keeps the result per picture in `script/review/`. The hash is of the drawn pixels, so a change in a table, a font or the
+  drawing code makes a picture due again (another OpenCV or Pillow version may too).
+- **Signs in the art of cards** (D18): `cardart.SIGNS`.
 - **XMB pictures:** `PIC0`, `PIC1`, `ICON0` are drawn from the redrawn menu logo (`gfx.pngs`).
 - **Movies:** `tools/pmf.py`. The card stands at (64, 9), 1.376 times its L picture; the English fades in with the original.
   Only the GOPs of the last two seconds are encoded again, in the original's packs; `build.py` writes them in place.

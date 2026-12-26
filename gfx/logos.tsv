@@ -1,0 +1,26 @@
+logo	size	box	text	style
+ID	160,76	0,0,160,28	A Certain Magical	font=PlayfairDisplay-Italic-wght.ttf wght=900 size=19 fill=#40a8e8>#1060b0 stroke=2.5#fff
+ID	160,76	0,22,160,54	INDEX	font=PlayfairDisplay-Italic-wght.ttf wght=900 size=50 fill=#50b8f0>#1058b0 stroke=3#fff
+RG	160,76	0,0,160,28	A Certain Scientific	font=PlayfairDisplay-Italic-wght.ttf wght=900 size=18 x=0.95 fill=#f89040>#e05810 stroke=2.5#fff
+RG	160,76	0,24,160,52	RAILGUN	font=PlayfairDisplay-Italic-wght.ttf wght=900 size=38 x=0.9 fill=#f86040>#c01010 stroke=3#fff
+KW	170,50	0,0,170,50	Kud Wafter	font=Fredoka-wght.ttf wght=700 size=33 fill=#fff0d0>#f0b860 stroke=4.5#fff stroke=3#8c5028
+MF	160,84	0,0,160,40	MACROSS	font=Exo2-Italic-wght.ttf wght=900 size=36 fill=#fff>#d0e8ff>#80a8d8 stroke=4#fff stroke=2.5#182850
+MF	160,84	0,28,160,38	FRONTIER	font=Exo2-Italic-wght.ttf wght=900 size=32 fill=#ff3030>#c00010 stroke=3#fff
+MF	160,84	50,62,110,22	The Movie	font=Exo2-Italic-wght.ttf wght=900 size=17 fill=#182850 stroke=2.5#fff align=r
+MK	170,66	0,0,170,26	Detective Opera	font=Cinzel-wght.ttf wght=900 size=17 fill=#b86c30 stroke=2.5#fff
+MK	170,66	0,17,170,49	Milky Holmes	font=BerkshireSwash.ttf size=33 fill=#e8a060>#a04810 stroke=3#fff
+NA	170,84	40,0,90,84	★	font=MPLUS1p-Medium.ttf size=84 fill=#ffe860>#f8a820 stroke=2.5#fff
+NA	170,84	0,8,170,24	Magical Girl Lyrical	font=Exo2-wght.ttf wght=900 size=15 fill=#2070d0>#104890 stroke=2.5#fff
+NA	170,84	0,28,124,40	Nanoha	font=Exo2-Italic-wght.ttf wght=900 size=36 fill=#f04040>#b80818 stroke=3#fff
+NA	170,84	122,28,48,40	A's	font=Exo2-Italic-wght.ttf wght=900 size=32 fill=#a8dcff>#2070d0 stroke=3#fff
+NS	170,78	0,0,170,24	Magical Girl Lyrical	font=Exo2-wght.ttf wght=900 size=15 fill=#2070d0>#104890 stroke=2.5#fff
+NS	170,78	0,16,170,36	Nanoha	font=Exo2-Italic-wght.ttf wght=900 size=33 fill=#f04040>#b80818 stroke=3#fff
+NS	170,78	0,43,170,35	StrikerS	font=Exo2-Italic-wght.ttf wght=900 size=31 fill=#a8dcff>#2070d0 stroke=3#fff
+SY	176,48	0,0,176,22	The Melancholy of	font=ArchivoBlack.ttf size=14 fill=#fff stroke=3#d80818
+SY	176,48	0,17,176,31	Haruhi Suzumiya	font=ArchivoBlack.ttf size=19 fill=#fff stroke=3#d80818
+WM	150,76	0,0,150,42	WONDER	font=Baloo2-wght.ttf wght=800 size=37 fill=#ff80c0>#e02888 stroke=3.5#fff
+WM	150,76	0,34,150,42	MOMO	font=Baloo2-wght.ttf wght=800 size=37 fill=#ff80c0>#e02888 stroke=3.5#fff
+GH	150,76	0,0,150,38	The Genji and	font=BerkshireSwash.ttf size=27 x=0.9 fill=#101010
+GH	150,76	0,36,150,38	the Heike Clans	font=BerkshireSwash.ttf size=27 x=0.85 fill=#101010
+WG	150,50	0,0,150,50	WAGAN	font=Baloo2-wght.ttf wght=800 size=48 x=0.95 fill=#e80818
+FM	150,50	0,0,150,50	Famista	font=Exo2-Italic-wght.ttf wght=900 size=40 x=0.95 fill=#fff>#ffe040 stroke=3.5#1848c0

@@ -1,0 +1,5 @@
+Minor	SHEET/SHEETFS1PLAYER/INTEGRATE.FRP 5758	Faint vertical smears remain below the logo.	Blend the erased area into the surrounding background.	29cdc295bd38
+Important	SHEET/SHEETFS2PLAYER/INTEGRATE.FRP 5758	A blurry horizontal strip interrupts the red diagonal artwork below the logo.	Restore the diagonal artwork and surrounding blue texture.	f2d05de2e956
+Minor	SHEET/SHEETID2PLAYER/INTEGRATE.FRP 5758	The gold curves are blurred and abruptly cut off beneath the right end of INDEX.	Restore the continuous gold curves behind the logo.	0f23764904a8
+Important	SHEET/SHEETIM1PLAYER/INTEGRATE.FRP 5758	A solid dark rectangular bar covers the former Japanese subtitle.	Restore the underlying artwork and shaped logo outline.	3cfd138ed396
+Important	SHEET/SHEETIM2PLAYER/INTEGRATE.FRP 575C	Large rectangular patches obscure the logo outline and cut through the decorative stars.	Restore the logo edges, stars and background around the removed subtitles.	8f1ccdc6d9b0

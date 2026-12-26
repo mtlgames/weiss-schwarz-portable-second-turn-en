@@ -327,8 +327,7 @@ def layout(text, shape):
 def misfits(id_, group, text):
     """What is wrong with an English text in its box."""
     s = shapes()[group]
-    if group == "card.trait" and text in cardlint.CONDENSED:
-        text = bfont.condense(text)
+    text = cardlint.fitted(text)
     lines = layout(text, s)
     most = max(s.width, BOXES[group].cut)
     out = [f"{id_} {group}: {pixels(x, s.font)} px, box {most}: {x}" for x in lines if pixels(x, s.font) > most]

@@ -21,10 +21,28 @@ KEYWORDS = {"応援": "ASSIST", "記憶": "RECOLLECTION", "経験": "EXPERIENCE"
             "絆／": "BOND/", "チェンジ": "CHANGE", "アラーム": "ALARM", "助太刀": "BACKUP"}
 # 愛 is a trait (Love) and, in these scripts, a character (Ai) searched in card names
 AS_NAME = {"愛": ("Ai", {f"LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT{n}.LUA" for n in ("0440", "0442", "0445", "0449", "0457")})}
-CONDENSED = {"Student Council", "Shrine Maiden", "Phantom Thief", "Womenswear", "Brigade Chief"}    # traits wider than their plate: bfont.condense
+# English wider than its box, stored in the condensed letters of bfont: {text: a name in it that card effects search, which
+# keeps the normal letters so that the search still finds it}
+CONDENSED = {**dict.fromkeys(("Student Council", "Shrine Maiden", "Phantom Thief", "Women's Attire", "Brigade Chief"), ""),   # traits
+             **dict.fromkeys(("Guardian Knight & Beast, Shamal & Zafira", "Beach Volleyball, Mikuru & Tsuruya-san",
+                              "“Control Mind” Will of the Book of Darkness", "Home Economics Club Head A-chan-sempai",
+                              "Time Variants, Mikuru & Mikuru (Adult)"), ""),
+             "Ranka's Older Brother by Blood, Brera": "Ranka",
+             "One of the Class's Three Idiots, Toma": "Toma",
+             "Heroic Spirit of Wrought Iron, Archer": "Archer",
+             **dict.fromkeys(("Mystic Eyes Rider & Sakura", "Hyperspace Prez Nagato", "Gemcraft, Iron Heroic Spirit",
+                              "Go First, Win! Super Deck"), "")}                                             # decks
 NOT_NAMES = {"なし", "☆射", "☆戻", "溜", "拾", "引", "宝", "元気", *KEYWORDS}
 TRAIT = re.compile("《([^》]*)》")
 NAME = re.compile("「([^」]*)」")
+
+
+def fitted(en):
+    """The text in the letters the build stores it in."""
+    if en not in CONDENSED:
+        return en
+    keep = CONDENSED[en]
+    return keep.join(bfont.condense(part) for part in en.split(keep)) if keep else bfont.condense(en)
 
 
 class Cards:
@@ -72,6 +90,7 @@ class Cards:
 
     def guard(self, jp, en):
         """The name as the build stores it: searched names it holds only by accident no longer match."""
+        en = fitted(en)
         for t, t_en in self.terms.items():
             if t_en and t not in jp and t_en in en:
                 at = next(k for k, c in enumerate(t_en) if c in bfont.TWINS)

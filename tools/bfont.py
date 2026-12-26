@@ -48,7 +48,8 @@ LATIN = range(0x20, 0x7F)
 # of them draw as vowels, so that a word can look like a name the card effects search for without matching it (cardlint).
 TWINS = {"a": "ｱ", "i": "ｲ", "u": "ｳ", "e": "ｴ", "o": "ｵ"}
 ALIASES = {0xA5: 0x5C, 0x203E: 0x7E, **{ord(kana): ord(vowel) for vowel, kana in TWINS.items()}}
-# The other halfwidth kana of FONTDEFAULT hold a condensed alphabet, for traits wider than their plate in battle.
+# The other halfwidth kana of FONTDEFAULT hold a condensed alphabet, for traits and names wider than their box
+# (cardlint.CONDENSED).
 _FREE = [chr(c) for c in range(0xFF61, 0xFFA0) if chr(c) not in TWINS.values()]
 CONDENSED = dict(zip(" ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz", _FREE))
 CONDENSED_FACE = "RobotoCondensed-wght.ttf", 14, 480
@@ -60,8 +61,8 @@ FACES = {"FONT/FONTSTORY2/FONTSTORY2.PGF": ("RobotoCondensed-wght.ttf", 15, 430)
 
 
 def condense(text):
-    """The text in the condensed letters of FONTDEFAULT."""
-    return "".join(CONDENSED[c] for c in text)
+    """The text in the condensed letters of FONTDEFAULT. Signs have no condensed form and stay."""
+    return "".join(CONDENSED.get(c, c) for c in text)
 
 
 def latin(data, face):

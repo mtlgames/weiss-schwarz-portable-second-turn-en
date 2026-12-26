@@ -1,0 +1,2 @@
+Important	BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP 2524	Large rectangular orange and blue patches obscure the artwork behind FIRST and SECOND.	Restore the coin artwork behind both labels.	c0ab575aa0ee
+Minor	BATTLESKIN/BATTLESKINSY1/INTEGRATE.FRP DEBC	View Waiting Room overlaps the green stars at both ends.	Narrow the lettering to fit between the stars.	b1f0836014a7

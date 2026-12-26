@@ -1,0 +1,5 @@
+Important	BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP 153BB0	Horizontal smears behind the English labels obscure parts of the paw-print decorations.	Restore the paw prints and surrounding background on both sides.	fd9b9f0e43eb
+Important	BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP 2824	Large flat orange and blue rectangular patches behind FIRST and SECOND erase the coin artwork.	Restore the detailed coin artwork around the English lettering.	64a68bb65b94
+Important	BATTLESKIN/BATTLESKINMF1/INTEGRATE.FRP 152F74	Horizontal streaks behind the labels distort the blue and gold decorative artwork.	Restore the original decorations around both sets of labels.	8af12e7388ed
+Important	BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP 2824	Visible horizontal patches behind FIRST and SECOND interrupt the circular designs, especially below SECOND.	Restore the original curved shading and circular details around the lettering.	1b977d8a6b73
+Minor	BATTLESKIN/BATTLESKINMK1/INTEGRATE.FRP E1D4	The patterned attack bars have conspicuous plain horizontal stretches beside the shorter English labels.	Continue the original repeating patterns up to the lettering.	d223175ffab0

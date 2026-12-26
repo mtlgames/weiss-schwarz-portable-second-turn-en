@@ -42,3 +42,8 @@
   ("Hand" lost its d in most skins and left a stray letter in the neighbouring mesh).
 - pipeline.md §Checks: a harness may start the check with an invalid stdin handle: on Windows `subprocess.run` with captured
   output then dies with WinError 6. Pass `stdin=subprocess.DEVNULL` in every captured call of a gate script.
+- SKILL.md §Review: key a picture's review on its drawn pixels, not on its table row: a change in the drawing code altered
+  reviewed pictures and the gate stayed green.
+- graphics.md §Edit: English on a coin or badge should be as tall as the kanji it replaces (big size, small width factor):
+  it hides the guessed art; half-height letters left smears on 11 skins.
+- graphics.md §Survey: read the survey's notes before ruling a finding out; "lettering in art" was already listed there.

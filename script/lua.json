@@ -1637,7 +1637,7 @@
   {
    "id": "lua:c2eaba59",
    "jp": "異時間同位体 みくる＆みくる（大）",
-   "en": "Time Twins, Mikuru & Mikuru (Adult)",
+   "en": "Time Variants, Mikuru & Mikuru (Adult)",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0476.LUA 0 36"
@@ -2025,7 +2025,7 @@
   {
    "id": "lua:8c8e069f",
    "jp": "錬鉄の英霊アーチャー",
-   "en": "Wrought Iron Heroic Spirit, Archer",
+   "en": "Heroic Spirit of Wrought Iron, Archer",
    "box": "lua",
    "at": [
     "LUA/CARDEFFECT/TEXTEFFECT/TEXTEFFECT0645.LUA 0 29"
@@ -2967,7 +2967,7 @@
   {
    "id": "lua:17e8a9ba",
    "jp": "女装",
-   "en": "Womenswear",
+   "en": "Women's Attire",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 159",
@@ -3027,7 +3027,7 @@
   {
    "id": "lua:55f3dc38",
    "jp": "男装",
-   "en": "Men's Wear",
+   "en": "Men's Attire",
    "box": "lua",
    "at": [
     "LUA/DECKEDIT.LUA 0 170",

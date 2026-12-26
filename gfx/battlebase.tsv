@@ -39,7 +39,7 @@ BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	138540	0	2,450,76,13	fill	3,449,76,14	
 BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	138540	0	4,467,43,12	fill	6,465,46,14	Request	@label
 BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	138540	0	34,491,61,13	fill	20,489,74,14	Request Info	@label align=r
 BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	1BE0	90	0,0,256,32	clear	2,1,224,31	Card Effect!>>>	font=Exo2-Italic-wght.ttf wght=800 size=25 track=1 fill=#fff>#c0e8fc>#246478>#549cb4 stroke=2#0c0c30 glow=1.5#fff
-BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	8AC0	0	81,112,47,16	clear	81,112,46,16	Cancel	font=Exo2-Italic-wght.ttf wght=800 size=12 fill=#fff stroke=1.5#3c3c3c
+BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	8AC0	0	80,112,48,16	clear	81,112,46,16	Cancel	font=Exo2-Italic-wght.ttf wght=800 size=12 fill=#fff stroke=1.5#3c3c3c
 BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	8AC0	0	17,112,46,16	clear	16,112,48,16	High Five!	font=Exo2-Italic-wght.ttf wght=800 size=11 fill=#fff stroke=1.5#3c3c3c
 BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	E9930	90	40,0,88,44	clear	40,1,88,32	Please!!	font=Exo2-Italic-wght.ttf wght=900 size=22 rot=0 fill=#fff>#e4fcfc stroke=1.5#0c6cfc glow=2#0c6cfc
 BATTLEFIELD/BATTLEFIELDBASE/INTEGRATE.FRP	E9930	90	40,44,40,20	clear	40,45,40,19	Success!	font=Exo2-Italic-wght.ttf wght=900 size=11 fill=#fff>#fcf4d0 stroke=1.5#fc9c0c glow=1.5#fc9c0c

@@ -29,7 +29,7 @@ the table, at build time and for your checks. Work only on the images named in y
   height. One font per skin, chosen to match its lettering (brush or serif: PlayfairDisplay; pop: Baloo2, Fredoka; arcade:
   PressStart2P; sharp: Exo2; display serif: Cinzel; swash: BerkshireSwash; heavy: ArchivoBlack; small labels: RobotoCondensed).
 - Full words, no abbreviations. If it won't fit: smaller, `x=0.8`, or a narrower font, never under 9 px high.
-- Text that is already Latin stays. Series logos stay unless your dispatch names them.
+- Text that is already Latin stays. Series logos in Japanese are drawn in English: `logo=NAME` (designs in `gfx/logos.tsv`, D17).
 
 ## Fixed wording
 スタンド/ドロー/クロック/メイン/クライマックス/アタック/エンド フェイズ = Stand / Draw / Clock / Main / Climax / Attack / End Phase.

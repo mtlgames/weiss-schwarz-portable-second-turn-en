@@ -14,14 +14,23 @@ Table columns (tab separated, `-` = none):
     turn            degrees counter-clockwise that make the image upright (0, 90, 180, 270); prefix f = then mirrored
                     left-right. All rects are in the upright picture
     clear           x,y,w,h of the Japanese to remove; several with ;
-    how             clear (transparent) | fill (colours of the rect's edges run across it) | dark | light (remove only dark
-                    or light lettering, the art under it is guessed) | coin (a blurred plate, for lettering too large to
-                    guess what is under it) | copy:x,y (a clean patch of the same size)
+    how             clear (transparent) | fill (colours of the rect's edges run across it) | fillv (the same, from the upper
+                    to the lower edge) | like:x,y (the colour of that pixel) | dark | light (remove only dark
+                    or light lettering, the art under it is guessed) | ink:#rgb,#rgb.. (only strokes of about these
+                    colours, the art under them is guessed) | coin (ink with the fill and outline colours of the style) |
+                    mirror:y (the picture above the line y, upside down) | border:n (lettering on the white border of a
+                    logo: a border n wide around the rest of it; border:n,v counts only what is darker than v as lettering) | copy:x,y (a clean patch of the same size) | over (the whole rect is guessed from
+                    the art around it: for a logo with the English on the same place) | halo:x,y (a plate in front of the
+                    lilac rim of the Weiss Schwarz logo: its halo, as above the rim at x,y) | flat:#rrggbbaa (lettering over
+                    a shape of this one colour, on nothing: the shape is completed)
     box             x,y,w,h the English must stay in
-    text            \\n = new line
+    text            \\n = new line. With logo=NAME in the style: what the logo reads
     style           words: @name, font=FILE, wght=N, size=N, x=N (width factor), slant=N (degrees), align=l|c|r,
                     valign=t|m|b, even (one baseline for every label of a list), track=N, lead=N (line gap), rot=N (turn the text inside the box),
-                    fill=#rgb or #top>#bottom, stroke=N#rgb (outermost first), glow=N#rgb, alpha=N (0-255)
+                    fill=#rgb or #top>#bottom, stroke=N#rgb (outermost first), glow=N#rgb, alpha=N (0-255),
+                    logo=NAME (a series logo of gfx/logos.tsv, as large as the box lets it; takes align, valign, rot, alpha)
+gfx/logos.tsv holds the English series logos, for the tables here and for the cards (tools/cardart.py): name, size of the
+design, and per row a box in it, text and style.
 Text too wide for its box is squeezed to 0.7 of its width at most, then the check fails."""
 import csv
 import hashlib
@@ -46,6 +55,9 @@ FONTS, CACHE, JOBS = ROOT / "fonts", ROOT / "work/gfxcache", 8
 COLUMNS = ["source", "offset", "turn", "clear", "how", "box", "text", "style"]
 SCALE = 4           # letters are drawn this much larger and averaged down
 SQUEEZE = 0.7
+# every word of the battle banners, whose letters stand on several sprites
+BANNER = ("STAND|DRAW|CLOCK|MAIN|CLIMAX|ATTACK|END|PHASE|DECLARATION|STEP|TRIGGER|COUNTER|DAMAGE|BATTLE|ENCORE|TURN|CANCELED"
+          "|GAME|START|REFRESH|LEVEL|UP|YOU|WIN|LOSE")
 
 
 def table(path):
@@ -80,7 +92,7 @@ def group(name):
 
 
 def groups():
-    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("scope", "copies"))
+    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("scope", "copies", "logos", "findings"))
 
 
 def upright(a, turn):
@@ -116,10 +128,16 @@ def lettering(text, words, room):
             (strokes if k == "stroke" else glows).append((float(n), colour(c)))
         else:
             o[k] = v
+    if "logo" in o:
+        layer = logo(o["logo"], *room, int(o.get("rot", 0)))
+        if "alpha" in o:
+            layer = layer.copy()
+            layer[..., 3] = np.rint(layer[..., 3] * (float(o["alpha"]) / 255)).astype(np.uint8)
+        return layer, False, o
     font = face(o["font"], round(float(o["size"]) * SCALE), int(o.get("wght", 0)))
     track, lines = float(o.get("track", 0)) * SCALE, text.split("\\n")
     edge = max([n for n, _ in strokes] + [2 * n for n, _ in glows] + [0])
-    pad = int((edge + 2) * SCALE)
+    pad = int((edge + 2 + float(o["size"]) * 0.4) * SCALE)      # the swashes of italics reach past the advance width
     asc, desc = font.getmetrics()
     step = round(asc + desc + float(o.get("lead", 0)) * SCALE)
     long = [font.getlength(s) + track * (len(s) - 1) for s in lines]
@@ -196,18 +214,112 @@ def lettering(text, words, room):
     return np.rot90(small, int(o.get("rot", 0)) // 90), tight, o
 
 
+@lru_cache(None)
+def logos():
+    """{name: (width, height, [(box, text, style words)])} of gfx/logos.tsv."""
+    out = {}
+    for r in table(GFX / "logos.tsv"):
+        out.setdefault(r["logo"], (*rect(r["size"]), []))[2].append((rect(r["box"]), r["text"], tuple(r["style"].split())))
+    return out
+
+
+def grown(word, k):
+    """A style word with its lengths times k."""
+    name, eq, v = word.partition("=")
+    if name in ("size", "track", "lead"):
+        return f"{name}={float(v) * k:.3f}"
+    if name in ("stroke", "glow"):
+        n, c = re.fullmatch(r"([\d.]+)(#\w+)", v).groups()
+        return f"{name}={float(n) * k:.3f}{c}"
+    return word
+
+
+def design(name, k, problems=None):
+    """A logo drawn k times the size of its design."""
+    wide, high, rows = logos()[name]
+    out = np.zeros((max(1, round(high * k)), max(1, round(wide * k)), 4), np.uint8)
+    for box, text, words in rows:
+        box = tuple(round(v * k) for v in box)
+        layer, tight, o = lettering(text, [grown(w, k) for w in words], box[2:])
+        if tight and problems is not None:
+            problems.append(f"logo {name}: {text!r} does not fit")
+        paint(out, layer, *corner(box, layer, o))
+    return out
+
+
+@lru_cache(None)
+def logo(name, w, h, rot=0):
+    """A logo as large as fits w x h, turned by rot degrees; drawn larger and averaged down."""
+    wide, high, _ = logos()[name]
+    k = min(w / wide, h / high) if rot % 180 == 0 else min(h / wide, w / high)
+    big = design(name, k * SCALE).astype(np.float32)
+    size = max(1, round(wide * k)), max(1, round(high * k))
+    big[..., :3] *= big[..., 3:] / 255
+    small = cv2.resize(big, size, interpolation=cv2.INTER_AREA)
+    alpha = small[..., 3:] / 255
+    small[..., :3] = np.where(alpha > 0, small[..., :3] / np.where(alpha > 0, alpha, 1), 0)
+    small = np.clip(np.rint(small), 0, 255).astype(np.uint8)
+    small[small[..., 3] < 6] = 0
+    return np.ascontiguousarray(np.rot90(small, rot // 90))
+
+
 def remove(a, r, how):
     """Take the Japanese out of rect r of the upright picture, in place."""
     x, y, w, h = r
     part = a[y:y + h, x:x + w]
     if how == "clear":
         part[:] = 0
+    elif how == "over":
+        m = 8                           # as much of the art around it as the guess may use
+        y0, x0 = max(0, y - m), max(0, x - m)
+        near = a[y0:y + h + m, x0:x + w + m]
+        mask = np.zeros(near.shape[:2], np.uint8)
+        mask[y - y0:y - y0 + h, x - x0:x - x0 + w] = 1
+        new = cv2.inpaint(near[..., :3].copy(), mask, 3, cv2.INPAINT_TELEA)
+        near[..., :3] = np.where(mask[..., None], cv2.GaussianBlur(new, (0, 0), 1.2), near[..., :3])
     elif how.startswith("copy:"):
         cx, cy = rect(how[5:])
         part[:] = a[cy:cy + h, cx:cx + w].copy()
+    elif how.startswith("like:"):
+        cx, cy = rect(how[5:])
+        part[:] = a[cy, cx].copy()
+    elif how == "fillv":
+        t = (np.arange(h) / max(1, h - 1))[:, None, None]
+        part[:] = np.rint(part[:1] * (1 - t) + part[-1:] * t).astype(np.uint8)
     elif how == "fill":
         t = (np.arange(w) / max(1, w - 1))[None, :, None]
         part[:] = np.rint(part[:, :1] * (1 - t) + part[:, -1:] * t).astype(np.uint8)
+    elif how.startswith("halo:"):       # halo:x,y: like the halo that goes up from the rim at x,y
+        cx, cy = rect(how[5:])
+        steps = np.concatenate((a[cy - 1:cy - 9:-1, cx], np.zeros((1, 4), np.uint8)))
+        blue = part[..., 2].astype(int) - part[..., 0]
+        rim = (part[..., 3] > 240) & (blue >= 14) & (part[..., 0] < 178)
+        _, parts = cv2.connectedComponents(((a[..., 3] > 240) & (a[..., :3].max(2) < 125)).astype(np.uint8))
+        within = parts[y:y + h, x:x + w]
+        beyond = parts.copy()
+        beyond[y:y + h, x:x + w] = 0
+        letter = (within > 0) & np.isin(within, np.unique(beyond))      # goes on outside r: the logo's, not the plate's
+        away = cv2.distanceTransform((~letter).astype(np.uint8), cv2.DIST_L2, 5)
+        _, area = cv2.connectedComponents((~(rim | letter)).astype(np.uint8), connectivity=4)
+        outside = area == area[0, -1]
+        bare = outside & (away < cv2.distanceTransform((~rim).astype(np.uint8), cv2.DIST_L2, 5))
+        part[bare & (away < 2.6)] = 255
+        new = bare & (away >= 2.6) & (away < 3.6)       # the rim was never drawn where the plate touches a letter
+        part[new] = a[cy, cx]
+        outside &= ~(bare & (away < 3.6))
+        far = cv2.distanceTransform((~(rim | new)).astype(np.uint8), cv2.DIST_L2, 5)
+        part[outside] = steps[np.clip(np.rint(far[outside]).astype(int) - 1, 0, len(steps) - 1)]
+    elif how.startswith("flat:"):
+        ink = np.array(colour(how[5:]))
+        shape = (np.abs(a[..., :3].astype(int) - ink[:3]).max(2) < 12) & (a[..., 3] > ink[3] - 40)
+        inside = np.zeros(shape.shape, bool)
+        inside[y:y + h, x:x + w] = True
+        guess = inside & (a[..., 3] > 0) & ~shape       # the lettering and its shadow
+        level = shape.astype(np.float32)
+        level[guess] = 0.5
+        for _ in range(400):                            # the shape's outline runs on smoothly under the lettering
+            level = np.where(guess, cv2.blur(level, (3, 3)), level)
+        a[guess] = np.where(level[guess][:, None] > 0.5, ink, 0)
     elif how.startswith("under:"):      # under:#colour:x,y,x,y...: a shape whose upper edge goes through the points
         _, ink, points = how.split(":")
         p = np.float32([int(v) for v in points.split(",")]).reshape(-1, 2)
@@ -215,12 +327,39 @@ def remove(a, r, how):
         depth = yy - np.interp(xx, p[:, 0], p[:, 1])
         fill = np.where(depth[..., None] < 2.5, 255, colour(ink)[:3])
         part[:] = np.dstack((fill, np.clip(depth + 1, 0, 1) * 255)).astype(np.uint8)
-    elif how == "coin":                # lettering too large to guess what is under it: a soft plate in the art's colours
-        soft = cv2.GaussianBlur(cv2.medianBlur(a[..., :3].copy(), 31), (0, 0), 6)[y:y + h, x:x + w]
-        yy, xx = np.mgrid[0:h, 0:w]
-        edge = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy))
-        t = np.clip((edge + 1) / 4, 0, 1)[..., None]
-        part[..., :3] = np.rint(part[..., :3] * (1 - t) + soft * t).astype(np.uint8)
+    elif how.startswith("ink:"):        # only the strokes: these colours, what they enclose and the shadow around them
+        rgb = part[..., :3].astype(int)
+        ink = np.zeros(rgb.shape[:2], np.uint8)
+        for c in how[4:].split(","):
+            ink |= ((np.abs(rgb - np.array(colour(c)[:3])).max(2) < 48) & (part[..., 3] > 0)).astype(np.uint8)
+        _, parts, stats, _ = cv2.connectedComponentsWithStats(ink, connectivity=8)
+        ink = np.isin(parts, [k for k in range(1, len(stats)) if stats[k, cv2.CC_STAT_AREA] * 100 >= w * h]).astype(np.uint8)
+        ink = cv2.dilate(ink, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+        near = np.zeros(a.shape[:2], np.uint8)
+        near[y:y + h, x:x + w] = ink
+        see = a[..., 3:].astype(np.float32) / 255       # transparent pixels have no colour to spread
+        new = cv2.inpaint(np.rint(a[..., :3] * see).astype(np.uint8), near, 5, cv2.INPAINT_TELEA).astype(np.float32)
+        alpha = cv2.inpaint(a[..., 3].copy(), near, 5, cv2.INPAINT_TELEA)[..., None]
+        new = np.where(alpha > 0, np.minimum(new * 255 / np.maximum(alpha, 1), 255), 0)
+        new = np.rint(np.concatenate((new, alpha), 2)).astype(np.uint8)
+        part[:] = np.where(ink[..., None] > 0, new[y:y + h, x:x + w], part)
+    elif how.startswith("border:"):     # border:n: lettering on the white border of a logo: a border of n around the rest
+        n, dark = map(float, (how[7:] + ",215").split(",")[:2])
+        ink = ((a[..., 3] > 128) & (a[..., :3].min(2) < dark)).astype(np.uint8)
+        _, parts = cv2.connectedComponents(ink)
+        within = parts[y:y + h, x:x + w].copy()
+        beyond = parts.copy()
+        beyond[y:y + h, x:x + w] = 0
+        logo_ = np.isin(parts, np.unique(beyond)[1:])           # what goes on outside the rect
+        far = cv2.distanceTransform((~logo_).astype(np.uint8), cv2.DIST_L2, 5)[y:y + h, x:x + w]
+        gone = (within > 0) & ~logo_[y:y + h, x:x + w]
+        part[gone | (far > 1.6)] = part[gone | (far > 1.6)] | np.uint8([255, 255, 255, 0])
+        part[gone] = 255
+        part[..., 3] = np.where(far > n, np.minimum(part[..., 3], np.clip((n + 2 - far) / 2, 0, 1) * 255), part[..., 3])
+        part[part[..., 3] < 6] = 0
+    elif how.startswith("mirror:"):     # mirror:y: the picture above the line y, upside down
+        top = 2 * int(how[7:]) - (y + h)
+        part[:] = a[top:top + h, x:x + w][::-1].copy()
     elif how in ("dark", "light"):
         grey = cv2.cvtColor(part[..., :3].copy(), cv2.COLOR_RGB2GRAY)
         k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (11, 11))
@@ -252,7 +391,12 @@ def redraw(picture, rows, problems=None):
     for r in rows:
         if r["clear"] != "-":
             for part in r["clear"].split(";"):
-                remove(upright(picture, r["turn"]), rect(part), r["how"])
+                how = r["how"]
+                if how == "coin":       # the English has the colours of the Japanese strokes: its fill and its opaque outline
+                    looks = [w.partition("=")[2] for w in r["words"] if w.startswith(("fill=", "stroke="))]
+                    inks = [c for v in looks for c in re.findall(r"#[0-9a-f]+", v) if len(c) in (4, 7)]
+                    how = "ink:" + ",".join(inks)
+                remove(upright(picture, r["turn"]), rect(part), how)
     for r in rows:
         if r["text"] == "-":
             continue
@@ -345,6 +489,8 @@ def encoded(job):
     changed."""
     gim, rows = job
     key = hashlib.sha1(b"".join(Path(p).read_bytes() for p in (__file__, gimw.__file__)))
+    if any(w.startswith("logo=") for r in rows for w in r["words"]):
+        key.update((GFX / "logos.tsv").read_bytes())
     key.update(gim + repr(rows).encode() + repr(sorted((f.name, f.stat().st_size) for f in FONTS.glob("*.ttf"))).encode())
     path = CACHE / f"{key.hexdigest()}.bin"
     if path.is_file():
@@ -488,13 +634,57 @@ def survey():
         return list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
 
 
+def misspelled(rows):
+    """The letters of a battle banner spread over the sprites of its image, when they do not add up to whole words."""
+    letters = re.sub("[^A-Z]", "", "".join(r["text"].upper() for r in rows if r["text"] != "-"))
+    if any(0 < len(r["text"].strip("-!.")) <= 3 for r in rows) and not re.fullmatch(f"(?:{BANNER})+", letters):
+        return letters
+
+
+def audit(job):
+    """What the rects of one image miss: art changed more than 2 px outside all of them, and crumbs of the Japanese that
+    a transparent clear left standing at its edge."""
+    source, offset, rows, old = job
+    new = redraw(old, rows, [])
+    free, cleared = np.ones(old.shape[:2], bool), np.zeros(old.shape[:2], bool)
+    for r in rows:
+        clear = r["clear"].split(";") if r["clear"] != "-" else []
+        for part in clear + ([r["box"]] if r["box"] != "-" else []):
+            x, y, w, h = rect(part)
+            upright(free[..., None], r["turn"])[max(y - 2, 0):y + h + 2, max(x - 2, 0):x + w + 2] = False
+        for x, y, w, h in map(rect, clear if r["how"] == "clear" else []):
+            upright(cleared[..., None], r["turn"])[y:y + h, x:x + w] = True
+    out = []
+    hurt = free & (old[..., 3] > 16) & (np.abs(old.astype(np.int16) - new).max(2) > 24)
+    if hurt.any():
+        out.append(f"changed outside its rects: {source} {offset}: {hurt.sum()} pixels")
+    if cleared.any():
+        inked, left = (old[..., 3] > 40).astype(np.uint8), (new[..., 3] > 40).astype(np.uint8)
+        _, whole = cv2.connectedComponents(inked, connectivity=8)
+        cut = np.unique(whole[cleared & (inked > 0)])
+        count, parts, stats, _ = cv2.connectedComponentsWithStats(left, connectivity=8)
+        for k in range(1, count):
+            at = parts == k
+            if stats[k, cv2.CC_STAT_AREA] <= 40 and np.isin(whole[at], cut).all() and (old[at] == new[at]).all():
+                y, x = np.argwhere(at)[0]
+                out.append(f"left of the Japanese: {source} {offset}: {stats[k, cv2.CC_STAT_AREA]} pixels at stored {x},{y}")
+    return out
+
+
 def check():
     d, problems = disc.Disc(), []
+    for name in logos():
+        design(name, 1, problems)
     edits(d, problems=problems)
-    images = [image for name in groups() for image in group(name)]
+    images =[image for name in groups() for image in group(name)]
     for source, offset, rows in images:
         problems += [f"torn: {source} {offset}: {text!r} is not inside one sprite"
                      for text in torn(d.read(path_of(source)), int(offset, 16), rows)]
+        if source.startswith("BATTLESKIN/") and misspelled(rows):
+            problems.append(f"misspelled: {source} {offset}: {misspelled(rows)}")
+    with ProcessPoolExecutor(JOBS) as pool:
+        jobs = [(s, o, rows, gimw.read(d.read(path_of(s)), int(o, 16))[1]) for s, o, rows in images]
+        problems += [p for found in pool.map(audit, jobs, chunksize=4) for p in found]
     drawn = {(s, o) for s, o, _ in images}
     scope = [(re.compile(r["pattern"]), r["verdict"]) for r in table(GFX / "scope.tsv")]
     count, copies = {}, {}

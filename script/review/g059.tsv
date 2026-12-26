@@ -1,0 +1,2 @@
+Important	BATTLESKIN/BATTLESKINBN1/INTEGRATE.FRP 2824	The lower-left edge of SECOND extends beyond the blue disc.	Reduce the lettering or move it up so the entire outline fits inside the disc.	2005f0f27c77
+Minor	BATTLESKIN/BATTLESKINKW1/INTEGRATE.FRP 2834	The lower-left corner of the S in SECOND protrudes past the blue disc's rim.	Move SECOND slightly upward to keep its outline inside the rim.	7ae0e4f009cd

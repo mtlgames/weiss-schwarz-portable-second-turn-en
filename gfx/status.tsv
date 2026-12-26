@@ -6,14 +6,14 @@ source	offset	turn	clear	how	box	text	style
 @title	-	-	-	-	-	-	font=Cinzel-wght.ttf wght=900 size=21 fill=#fbf29a>#e89038>#801414 stroke=3.5#0003 stroke=2.5#fff
 @free	-	-	-	-	-	-	font=Cinzel-wght.ttf wght=900 size=25 fill=#fff>#eee>#999 stroke=2.5#0c0c0c
 @name	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=900 size=15 fill=#777>#0c0c0c>#555 stroke=3#0002 stroke=2#fff
-MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	C80	0	4,3,30,9	fill	2,1,35,13	Beginner	@level
-MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	1580	0	4,3,30,9	fill	1,1,37,13	Intermediate	@level wght=700 x=0.82
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	C80	0	4,3,30,9	fill	3,1,32,13	Beginner	@level size=9
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	1580	0	4,3,30,9	fill	2,1,34,13	Intermediate	@level wght=600 size=9 stroke=0.5#0006 x=0.8
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	1E80	0	4,3,30,9	fill	2,1,35,13	Expert	@level
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	3480	90	4,2,62,10	fill	3,1,64,12	Standard	@pill
-MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	4180	90	4,2,53,7	fill	2,1,57,10	Neo-Standard	@pill size=10 wght=700 slant=0
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	4180	90	4,2,53,7	fill	4,1,53,8	Neo-Standard	@pill size=8 wght=700 slant=0
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	4E80	90	4,2,88,10	fill	3,1,90,12	Schwarz Side	@pill
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	5B80	90	4,2,71,10	fill	3,1,73,12	Weiss Side	@pill
-MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	6880	90	4,2,50,7	fill	2,1,54,10	Title Limited	@pill size=10 wght=700 slant=0
+MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	6880	90	4,2,50,7	fill	4,1,50,8	Title Limited	@pill size=8 wght=700 slant=0
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	7580	90	40,4,48,12	fill	40,1,48,18	Deck	@decktab
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	7580	90	14,65,42,14	fill	14,63,42,18	Deck	@decktab
 MENU/FREEBATTLECONFIRM/INTEGRATE.FRP	7580	90	222,101,42,14	fill	222,99,42,18	Deck	@decktab

@@ -49,8 +49,10 @@ All game text is Shift-JIS (cp932). No pointer tables to patch in data files: bo
   0x13E7C0, and BIN battlefield table 245 (`CHECKTEXTSTRING`). Entries that must stay equal share a `dup`.
 - When an English name holds a search term its Japanese does not, the build swaps one letter of it for a twin: a
   half-width kana slot of the font that is drawn as the same Latin letter (`bfont.TWINS`, `cardlint.guard`). It reads the
-  same and no longer matches. Five traits too wide for their plate use a condensed alphabet in other such slots
-  (`bfont.CONDENSED`), in every copy, so they still match each other.
+  same and no longer matches. Traits, card names and deck names too wide for their box use a condensed alphabet in
+  other such slots (`bfont.CONDENSED`; the texts: `cardlint.CONDENSED`), in every copy, so they still match each other. A
+  searched name inside them (Archer, Toma) keeps the normal letters. Signs have no condensed form. The slots exist only in
+  FONTDEFAULT, not in FONTSTORY2 (help and popup boxes).
 
 ## Scope of `script/` (decisions.md D10)
 `tools/extract.py` lists it: the BIN files of the limited menus, battle, deck edit, network and system; the Lua

@@ -24,16 +24,16 @@ def load(folder=SCRIPT):
 
 def english(docs):
     """{id: str} of every translated entry; names as the card effects need them (cardlint.guard), and every copy of a
-    trait too wide for its plate in the condensed letters."""
+    text of cardlint.CONDENSED in the condensed letters."""
     entries = [e for doc in docs.values() for e in doc["entries"]]
     cards = cardlint.Cards(entries)
 
     def stored(jp, en):
         if jp in cards.traits:
-            return bfont.condense(en) if en in cardlint.CONDENSED else en
+            return cardlint.fitted(en)
         if en.endswith(":") or jp == "特別":
             return en + " "         # the game adds the value (behind 特別: 初期デッキ, Starter Deck) right behind the label
-        return cards.guard(jp, en) if jp in cards.any else en
+        return cards.guard(jp, en) if jp in cards.any else cardlint.fitted(en)
     return {e["id"]: stored(e["jp"], e["en"]) for e in entries if e.get("en")}
 
 

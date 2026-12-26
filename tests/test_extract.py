@@ -58,6 +58,15 @@ class Extract(unittest.TestCase):
                 want = [{k: e[k] for k in extract.KEPT if k in e} for e in doc["entries"]]
                 self.assertEqual(got, want)
 
+    def test_flavor_line_that_is_also_a_name(self):
+        """SY_W08_042's flavor line is the name of the climax SY_W08_049, which card effects look for; Nagato's
+        flavor line "I am fine." only looks like the trait 《元気》."""
+        by_id = {e["id"]: e for e in self.entries}
+        shared, line = by_id["eb:118a20"], by_id["eb:11fd68"]
+        self.assertEqual((shared["box"], shared["dup"]), ("card.name", "term:禁則事項です"))
+        self.assertEqual(line["box"], "card.flavor")
+        self.assertNotIn("dup", line)
+
     def test_ids_are_unique(self):
         ids = [e["id"] for e in self.entries]
         self.assertEqual(len(ids), len(set(ids)))

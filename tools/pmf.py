@@ -12,6 +12,7 @@ archive needs no rebuild. (Container code after opmovie.py / edmovie.py of the s
 
 Song lyrics that are part of the anime footage stay."""
 import hashlib
+import pickle
 import re
 import struct
 import subprocess
@@ -25,6 +26,7 @@ import numpy as np
 
 import brp
 import cardart
+import cardlogo
 import disc
 import gimw
 
@@ -210,20 +212,27 @@ def english(frames, painter):
     """The frames with the card in English, and which of them changed."""
     last = frames[-1]
     rgba = np.dstack((last, np.full((H, W), 255, np.uint8)))
-    cardart.paint(cardart.Canvas(rgba, *PLACE), *painter)
-    change = rgba[..., :3].astype(np.float32) - last
+    base, logo = rgba.copy(), painter[0].get("logo")
+    at = cardart.paint(cardart.Canvas(rgba, *PLACE), *painter)
+    cardart.sign(cardart.Canvas(base, *PLACE), painter[0])
+    if logo:                    # the series logo comes with the card, in one movie before the text
+        cardlogo.clean(cardart.Canvas(base, *PLACE), logo)
+        cardlogo.lay(cardart.Canvas(base, *PLACE), logo["logo"], at)
+    early = base[..., :3].astype(np.float32) - last
+    change = rgba[..., :3].astype(np.float32) - base[..., :3]
     share = shown(frames, last)
     new = frames.copy()
     for i in np.nonzero(share.any(1))[0]:
+        frame = frames[i] + early * share[i, 0]
         for k, part in enumerate(PARTS):
-            new[i][part] = np.clip(np.rint(frames[i][part] + change[part] * share[i, k]), 0, 255)
+            frame[part] += change[part] * share[i, k]
+        new[i] = np.clip(np.rint(frame), 0, 255)
     return new, share.any(1)
 
 
 def convert(pmf, painter):
     """The movie with an English card, the same size."""
-    key = hashlib.sha1(pmf + repr(painter[0]).encode() + b"".join(
-        Path(p).read_bytes() for p in (__file__, cardart.__file__))).hexdigest()
+    key = hashlib.sha1(pmf + pickle.dumps(painter[0]) + Path(__file__).read_bytes() + cardart.tools()).hexdigest()
     path = CACHE / f"{key}.pmf"
     if path.is_file():
         return path.read_bytes()
@@ -260,7 +269,7 @@ def problems(old, new):
 def movies(d):
     """[(offset in the image, movie, what paint() needs)]."""
     index = {h: (off, size) for h, off, size, _ in brp.index(d.file(VOICE[1]))}
-    cards, base = cardart.load(d), d.files[VOICE[0]][0]
+    cards, base = cardart.with_logos(d, cardart.load(d)), d.files[VOICE[0]][0]
     plates = cardart.clean_plates(d, {n: c for n, c in cards.items() if c["type"] == "CX"})
     icons = gimw.read(d.read("SYSTEM/FONTDATA/FONTPICT.GIM"))[1]
     for h, name in MOVIES.items():

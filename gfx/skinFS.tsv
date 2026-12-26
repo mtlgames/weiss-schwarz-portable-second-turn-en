@@ -7,8 +7,8 @@ source	offset	turn	clear	how	box	text	style
 @red	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=800 size=13 fill=#f0e4e4 stroke=1.5#a00c10 align=l
 @purple	-	-	-	-	-	-	font=RobotoCondensed-wght.ttf wght=800 size=13 fill=#e4dcf4 stroke=1.5#5008a0 align=l
 @coin	-	-	-	-	-	-	@brush size=23
-BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	2824	0	23,44,83,41	fill	17,49,94,32	FIRST	@coin fill=#f42808 stroke=4#0008 stroke=3#fff
-BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	2824	0	23,171,83,41	fill	17,176,94,32	SECOND	@coin fill=#9484fc stroke=4#0008 stroke=3#fff
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	2824	0	23,44,83,41	coin	18,38,94,52	FIRST	@coin size=47 x=0.5 fill=#f42808 stroke=4#0008 stroke=3#fff
+BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	2824	0	23,171,83,41	coin	16,166,98,52	SECOND	@coin size=46 x=0.38 fill=#9484fc stroke=4#0008 stroke=3#fff
 BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	21458	90	4,8,248,44	clear	14,13,228,37	Game Start!	@step size=32
 BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	299B0	90	22,1,148,30	clear	22,1,150,29	Refresh!!	@teal
 BATTLESKIN/BATTLESKINFS1/INTEGRATE.FRP	299B0	90	336,0,162,31	clear	328,1,176,29	Level Up!!	@teal

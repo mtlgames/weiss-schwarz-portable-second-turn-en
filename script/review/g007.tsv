@@ -1,0 +1,3 @@
+Minor	SHEET/SHEETKW2PLAYER/INTEGRATE.FRP 575C	The green clover behind the right end of the logo is visibly blurred.	Restore the clover's defined edges around the English logo.	c14934d7b3b0
+Minor	SHEET/SHEETMK2PLAYER/INTEGRATE.FRP 575C	The diamond pattern is smeared beneath the left half of Milky Holmes.	Restore the crisp diamond pattern behind the lettering.	e54440505e09
+Minor	SHEET/SHEETNA2PLAYER/INTEGRATE.FRP 5758	A dark smear obscures the top of the blue StrikerS lettering beneath Lyrical.	Restore the blue lettering and its outline beneath the English logo.	1f967815ee45

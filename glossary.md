@@ -110,7 +110,7 @@ Official English wording. The full sentence patterns are in docs/style-reference
 ## Menus and pictures
 - Modes: Challenge Mode, Super Challenge Mode, Single Battle, Edit Deck. Deck rules: Standard, Neo-Standard, Side Limited,
   Title Limited. Deck editor: Deck, Binder, Deck Holder, Deck Info.
-- Card icons 自 / 永 / 起: AUTO / CONT / ACT. Colors: Yellow, Green, Red, Blue.
+- Card icons 自 / 永 / 起: AUTO / CONT / ACT (the 16 px font icons stack them: AU over TO, CO over NT). Colors: Yellow, Green, Red, Blue.
 - Series names: Magical Girl Lyrical Nanoha A's / StrikerS / The MOVIE 1st, A Certain Magical Index, A Certain Scientific
   Railgun, The Melancholy of Haruhi Suzumiya, Kud Wafter, Detective Opera Milky Holmes, Macross Frontier the Movie.
 

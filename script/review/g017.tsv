@@ -1,0 +1,2 @@
+Important	BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP 2824	Visible rectangular patches behind FIRST and SECOND obscure the silhouettes.	Restore the original circular backgrounds and silhouettes around the English lettering.	ef95cb6e38f1
+Important	BATTLESKIN/BATTLESKINIM1/INTEGRATE.FRP E1D4	View Waiting Room extends beyond both ends of its button.	Reduce the lettering width to fit inside the button.	c25bd609dbe2
