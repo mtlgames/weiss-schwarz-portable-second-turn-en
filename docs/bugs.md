@@ -3,6 +3,9 @@
 Agent playtests of the release candidate, 2026-12-28 (Challenge Mode, Single Battle, Edit Deck with Super Challenge).
 Every line is fixed or ruled; "as the original" was checked against the Japanese game at the same screen.
 
+A fourth session then played Super Challenge Mode to the results screen on the fixed build: no issues. It could not reach
+the partner (none can be chosen with that save) or rivals 2-8 (locked); the tour covers both.
+
 ## Fixed
 
 - [x] Pause menu: two dark dashes under "Pause". The top of "Options" stood in the last row of the Pause sprite
