@@ -1,5 +1,7 @@
 # Skill gotchas
 
+- pipeline.md §Release: recompressing an edited gzip file turns all its unchanged art into new bytes, so the patch carries
+  the original (patchaudit fails). Keep the original deflate tokens where the data did not change (`tools/regzip.py`).
 - platform-psp.md: `gim.py`/`showgim.py` see only gzip-unpacked files; unpack the game's containers before `gim.py scan`.
 - platform-psp.md: `showgim.py` reads only `work/gim/`, whatever `--out` `gim.py scan` was given.
 - platform-psp.md: `gim.to_rgba` returns (w, h, list of RGBA row bytes), not nested pixel tuples.

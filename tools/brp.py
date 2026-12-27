@@ -12,6 +12,8 @@ import struct
 import sys
 from pathlib import Path
 
+import regzip
+
 
 def index(brh):
     """[(hash, offset, size, word4)] in index order."""
@@ -68,7 +70,8 @@ def rebuild(brh, src, dst, repl):
     """Write the archive `src` (BRH bytes `brh`) to `dst` with the entries of repl {hash: plain bytes}; return the new
     BRH. An entry whose plain content did not change keeps its stored bytes and the filler up to the next entry (the
     disc's gzip is .NET's, which zlib cannot reproduce), so no edits give the original files back byte for byte. A
-    changed gzip entry is recompressed. The index's fourth word is copied as it is."""
+    changed gzip entry is recompressed around the original's own compressed bytes (tools/regzip.py), so a release
+    patch carries only what changed. The index's fourth word is copied as it is."""
     ents = index(brh)
     unknown = set(repl) - {e[0] for e in ents}
     if unknown:
@@ -92,18 +95,24 @@ def rebuild(brh, src, dst, repl):
     def align(n):
         return (n + 2047) // 2048 * 2048
 
+    changed, packed = {}, []                # {hash: the bytes to store} of the entries whose content changed
+    for h, off, size, _ in order:
+        if h not in repl:
+            continue
+        src.seek(off)
+        stored = src.read(size)
+        if repl[h] == plain(stored):
+            continue
+        changed[h] = repl[h]
+        if stored[:2] == b"\x1f\x8b":
+            packed.append((h, stored))
+    changed.update(zip((h for h, _ in packed), regzip.pack_all([(s, repl[h]) for h, s in packed])))
+
     copy(0, order[0][1])
     placed = {}
     for i, (h, off, size, _) in enumerate(order):
         slot_end = order[i + 1][1] if i + 1 < len(order) else align(off + size)
-        new = repl.get(h)
-        if new is not None:
-            src.seek(off)
-            stored = src.read(size)
-            if new == plain(stored):
-                new = None
-            elif stored[:2] == b"\x1f\x8b":
-                new = gzip.compress(new, 9, mtime=0)
+        new = changed.get(h)
         if new is None:
             placed[h] = (pos, size)
             copy(off, slot_end)

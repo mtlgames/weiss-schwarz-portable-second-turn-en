@@ -15,7 +15,6 @@ tables), then compared with what is in the image, unpacked:
 - leftover Japanese (leftover.py) in the built text and program."""
 import bisect
 import collections
-import gzip
 import io
 import re
 import struct
@@ -38,6 +37,7 @@ import insert  # noqa: E402
 import iso9660  # noqa: E402
 import leftover  # noqa: E402
 import luac  # noqa: E402
+import regzip  # noqa: E402
 import pmf  # noqa: E402
 import romdiff  # noqa: E402
 
@@ -74,8 +74,9 @@ class Expected:
         self.loose, self.final, self.names = {}, {}, {}     # as stored: {image path: bytes}, {hash: plain bytes}
         for path, data in self.files.items():
             if disc.FILES + path in d.files:
-                packed = d.file(disc.FILES + path)[:2] == b"\x1f\x8b"
-                self.loose[disc.FILES + path] = gzip.compress(data, 9, mtime=0) if packed else data
+                stored = d.file(disc.FILES + path)
+                packed = stored[:2] == b"\x1f\x8b"
+                self.loose[disc.FILES + path] = regzip.pack(stored, data) if packed else data
             else:
                 h = brp.name_hash(path.encode("ascii"))
                 self.final[h], self.names[h] = data, path

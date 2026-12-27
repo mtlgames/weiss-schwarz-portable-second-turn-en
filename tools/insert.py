@@ -1,5 +1,4 @@
 """insert.py: script/*.json -> edited game files, for build.py. An entry with empty `en` keeps its Japanese."""
-import gzip
 import json
 import struct
 from pathlib import Path
@@ -12,6 +11,7 @@ import disc
 import eboot
 import ebootw
 import luac
+import regzip
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
@@ -156,9 +156,10 @@ def place(d, files, loose, final):
     """Sort files {path under FILES/: new bytes} into the edits of the loose files and of the FINAL archive."""
     for path, data in files.items():
         if disc.FILES + path in d.files:
-            packed = d.file(disc.FILES + path)[:2] == b"\x1f\x8b"      # the game hangs on a plain copy of a packed file
+            stored = d.file(disc.FILES + path)
             key, target = disc.FILES + path, loose
-            data = gzip.compress(data, 9, mtime=0) if packed else data
+            if stored[:2] == b"\x1f\x8b":                              # the game hangs on a plain copy of a packed file
+                data = regzip.pack(stored, data)
         else:
             key, target = disc.brp.name_hash(path.encode("ascii")), final
         if key in target:
