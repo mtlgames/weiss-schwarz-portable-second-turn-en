@@ -39,6 +39,8 @@ in-game save instead. Tested in PPSSPP; not tested on a real PSP.
 
 - Long card names are cut at the right in the battle side panel; the original cuts long names there too. The card
   detail window shows them whole.
+- The keyboard for naming a deck box opens in hiragana (it is the PSP's own): press L for Latin letters.
+- The copyright and illustrator line at the foot of a card stays as printed.
 - Song lyrics and one banner inside the anime footage of the climax movies stay Japanese, as does writing in card art
   that can't be read.
 

@@ -468,7 +468,7 @@
   {
    "id": "bin:deckselect:300:45",
    "jp": "選択できるデッキがないので§初期デッキを用意しました",
-   "en": "There was no deck you could choose,§so a starter deck was prepared",
+   "en": "There was no deck you could choose,§so a starter deck was prepared.",
    "box": "deckselect.300"
   },
   {
