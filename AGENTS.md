@@ -11,6 +11,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Writes:   `python -X utf8 tools/writes.py check` (every translation and picture is in the image, nothing else differs, leftover Japanese has a reason: `docs/jp_kept.tsv`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/wsp2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen --jobs 4` (all scenes, `tools/debug/scenes.tsv`), `run SCENE`, `view ID|"text"`; needs `pip install lupa`; never ask the user to play to a scene (docs/re/scripts.md)
+- Tour:     `python -X utf8 tools/tour.py run --jobs 5` (every scene, battle and text viewer, ~20 min; `jp` = the original at the same frames), `sheets`, `check` (runs are current, questions centred, every text shown); then `qa_gate.py init|todo|check` + `vqa.py codex` with `docs/visual-qa-brief.md` (docs/re/scripts.md §Visual QA)
 - Extract:  `python -X utf8 tools/extract.py` -> `script/*.json` (keeps English; ids and `dup` in its docstring, docs/re/text.md)
 - Reach:    `python -X utf8 tools/reach.py check` (every message the limited modes can show has English; `list`)
 - Review:   `python -X utf8 tools/review.py run` (codex reads every text and picture without a current review; `list`, `rule ID "why"`, `check`; results in `script/review/`), `tools/samewords.py` (same rule, different words)

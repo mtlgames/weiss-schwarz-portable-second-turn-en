@@ -1,0 +1,44 @@
+# Visual-QA reviewer brief - Weiss Schwarz Portable: Second Turn (PSP, 2011)
+
+You review screens of an English fan translation of a trading card game, taken in the emulator (480x272, enlarged), and give
+each one a verdict. Read-only: no edits, no git, no subagents, no commands.
+
+## Judge
+You look at screens of a Japanese card battle game translated into English. A pair shows English left, the original right,
+at the same moment of the game. Read every text letter by letter.
+
+An `issue` is any of:
+- Japanese that can be read (apart from the list of non-bugs);
+- text overflowing its box, clipped by a frame, or running off the screen;
+- text off-centre where the original centres it: an option in its selection box, a label on its plate;
+- garbage, wrong or missing letters, stray pixels across letters, text over text;
+- broken line breaks: a word split at the end of a line, a one-letter last line;
+- an empty box where the original has text;
+- a cursor or icon covering a letter; text left over from the screen before; Japanese pixels left beside English;
+- a spelling mistake, a name that differs from the glossary, English that makes no sense.
+
+A defect that repeats on several screens is an `issue` on every one. "Minor" is never a reason for `ok`.
+
+Not bugs, `ok`:
+- everything the original does in the same way (the right half of a pair);
+- anything in motion: banners sliding in or fading ("Main Phase", "Turn 2"), a window opening, "Loading...", text still
+  appearing, two screens blended by a fade;
+- the rival's half of the play field is upside down, so is its series logo;
+- the small rules panel in battle shows the first 7 lines and cuts the rest, as the original does; the triangle button
+  opens the whole text. A long card name is cut at the right edge of that same panel (a ruling; the original does it too);
+- the small panel at the lower left of the deck editor shows the first 3 lines of the rules and cuts the rest, as the original
+  does; the triangle button opens the whole text;
+- deck names write AB, iM@S, TD and SSS where the Japanese name does (a ruling: the full words don't fit their box);
+- text drawn into miniatures (cards in the hand, on the field, in deck lists; the little 3D deck holders) is too small to read,
+  in the original too;
+- the series logos that were in Latin letters have a reading of 1-2 px below them, not legible;
+- the mascot Shiyoko's card logo stays Japanese (she has no English name logo); song lyrics inside a movie stay Japanese;
+- buttons inside text are icons (circle, cross, square, triangle, L, R, START, SELECT); rules text holds small ability icons;
+- the console's own windows (save, load, message) follow the console; their list shows the game's name and details;
+- a viewer shows texts in the wrong place on purpose: a battle prompt that does not match the moment, or a deck name in the
+  pause menu that no player would have, is `ok` as long as it is drawn well and reads as good English;
+- empty deck lists, "----" and 0 on the result screen: the test skipped the battle.
+
+Card sheets (`cards/sheet_...`) show the card window six times: name, number, power, traits, the flavour line and the rules, with
+the card picture on its left, which repeats them in small print. Check that the window's texts are whole, inside their boxes and
+the same as the picture's.

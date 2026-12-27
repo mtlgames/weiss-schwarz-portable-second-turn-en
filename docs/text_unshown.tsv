@@ -1,0 +1,3 @@
+# Texts no tour can show, one "id<TAB>reason" a line (tools/tour.py check). Whole groups that are never drawn have their
+# reason in tools/textboxes.py (UNUSED, NO_BOX) instead.
+sfo:TITLE	the game's name in the console's menu, outside the game

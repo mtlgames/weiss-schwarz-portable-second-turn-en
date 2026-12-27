@@ -2056,13 +2056,13 @@
   {
    "id": "bin:battlefield:277:13",
    "jp": "はい　戻します",
-   "en": "Yes, return it",
+   "en": "Yes, do it",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:14",
    "jp": "いいえ　戻しません",
-   "en": "No, don't return it",
+   "en": "No, don't",
    "box": "battlefield.277"
   },
   {
@@ -2290,7 +2290,7 @@
   {
    "id": "bin:battlefield:277:52",
    "jp": "手札の《音楽》のキャラを控え室に置きますか？",
-   "en": "Put a 《Music》 character from your hand into the waiting room?",
+   "en": "Put a 《Music》 character from your hand§into the waiting room?",
    "box": "battlefield.277"
   },
   {

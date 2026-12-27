@@ -72,6 +72,12 @@ FRP, GIM, GMO and AT3 files hold no text strings (kana byte runs in them are pix
   use; everything else in them stays (`bfont.latin`, docs/fonts.md).
 - Card names, rules text and flavor lines are also drawn into the card images (graphics.md): both need English.
 
+## Text objects (`tools/drawlog.py`)
+- **verified** (RAM of nine scenes): a text given to a box is kept as NUL-ended UTF-16, decoded from cp932, `§` as a line feed,
+  icons and color codes as the kanji of their codes. All of them sit in 0x08B48000-0x08DE4000.
+- Once drawn into its picture the object is freed and a pointer overwrites the first two letters; the rest stays readable
+  until the memory is used again. So a hit says "was given to a box", not "is on screen now".
+
 ## Boxes (`tools/textboxes.py`, `docs/boxes.tsv`)
 - Every box is a FONTINFO record in a layout table (`tools/boxinfo.py` lists them): WIDTH, HEIGHT, glyph set, ALIGN, and
   TURNDOWN when it wraps by itself. `textboxes.BOXES` names the records each group is drawn with; `docs/boxes.tsv` has

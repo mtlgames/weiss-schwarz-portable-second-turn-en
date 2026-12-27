@@ -25,7 +25,17 @@
   (`tools/debug/decks.lua`), which a fresh save does not have.
 - Battle buttons: circle = pick, square = end selection, triangle = card detail, R = switch between moving a card and
   its ability, START = pause (with Give Up).
-- Not covered yet: level up and refresh. Their texts use boxes already measured (battle.prompt, battle.question).
+- **QA tour** (`tools/tour.py`): plays every scene, whole battles and the viewers below, keeps each different screen and logs
+  the texts on it (`tools/drawlog.py`, text.md §Text objects). The rival plays its turn without input.
+- **Viewers** (`tools/debug/hooks.lua`, cfg keys `hooks` and `cards`): put in front of a script of the archive. The changed
+  scripts go into the slot of `DECKEDIT.LUA` in `_FINAL.BIN` and `_FINAL.BRH` points at them; the third menu item then
+  can't open the deck editor, so `hooks` and `decks` don't mix except through `cards`.
+- **verified**: every script has its own Lua state; a wrapped `be.com` ends with its script. `LUA2 YIELD` waits a frame only
+  in a script that runs as a task (a phase, CHOICESELECTPLAYER, PAUSEMENU); in HELPWINDOW.LUA it returns at once.
+- **Card numbers**: halfword table at link address 0x148950 (1564 entries, card number -> record at 0x149588, 60 bytes each;
+  -1 = no card). Asking for a number without a card (3, for one) crashes the original game too.
+- A climax demo is one call: `LUA2 DOFILE LUA/BATTLEFIELD/COMPONENTS/DEMOCLIMAX.LUA <series> <card> PLAYER`; it plays the
+  movie itself for the 15 cards that have one.
 - **Battle skin** (banners, HUD, attack coins) = the player's `OPTIONSKINID` in the main game's save, not the rival's deck.
   Warp to one with cfg `{"stage":"LUA/LIMITEDCHALLENGE.LUA","game":{"OPTIONSKINID":S},"ram":{"CHALLENGESTEP":1,
   "LIMITEDCHALLENGE2":R}}`: S = 1 standard, 3 NA, 4 SY, 5 ID, 6 RG, 7 AB, 8 KW, 9 IM, 10 FS, 11 MK, 12 MF, 13 BN (2 has no
@@ -34,3 +44,13 @@
 - `tools/luacalls.py` lists every `be.com(...)` call of the scripts with its arguments: which text goes to which box.
 - **Reachable battles** are `BATTLERULEMODE` 6 (challenge), 7 (super) and 8 (separate): no partner, no requests, no
   confirm screen. The prize window opens after winning step 8 of mode 6.
+
+## Visual QA
+After a build, from the repo root (skill scripts through `tools/skill.py`):
+1. `tools/tour.py run --jobs 5`, `tools/tour.py jp --jobs 5`, `tools/tour.py sheets` (each different screen once -> `work/qa/tour`).
+   Runs whose build, tool and steps are unchanged are skipped.
+2. `qa_gate.py init work/qa/manifest.tsv work/qa/tour --build build/wsp2_en.iso`, then
+   `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`.
+3. `vqa.py codex work/qa/chunks/chunk_<round>_*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary
+   glossary.md --jp work/qa/tour_jp`. Fix every `issue`, rebuild, start again: a screen with the same pixels keeps its verdict.
+4. `tools/tour.py check` and `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` exit 0.

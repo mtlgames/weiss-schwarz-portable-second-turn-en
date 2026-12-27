@@ -8,7 +8,9 @@ redirect, string viewer). It is never released. PPSSPP has no Lua hooks, so warp
     python -X utf8 tools/debug/warp.py regen [SCENE...] [--jobs 3] [--update]              # all scenes.tsv rows
     python -X utf8 tools/debug/warp.py view ID[:LINE] | "literal text" ...                 # string viewer
 
-A cfg with "decks" makes the menu's third item open the deck editor with eight filled decks (decks.lua).
+A cfg with "decks" makes the menu's third item open the deck editor with eight filled decks (decks.lua); with "cards" (a
+list of card numbers) too, each card window it opens shows the next of them. "hooks" {archive script: cfg of hooks.lua} puts the text viewer of
+hooks.lua in front of battle scripts. tools/tour.py uses both to show every text in its own box.
 
 scenes.tsv: name, cfg (JSON for warp.lua), steps after the boot route (route-str syntax), proof (thumbnail of the
 final frame, written by --update and compared by regen). regen keeps a savestate per scene in work/states/.
@@ -36,6 +38,8 @@ WORK = ROOT / "work/debug"
 TARGET = "PSP_GAME/USRDIR/FILES/LUA/LOGOLIMITED.LUA"
 EBOOT = "PSP_GAME/SYSDIR/EBOOT.BIN"
 THIRD_ITEM = "PSP_GAME/USRDIR/FILES/LUA/LIMITEDSEPARATE.LUA"     # a loose file; DECKEDIT.LUA itself is in the archive
+DONOR = "LUA/DECKEDIT.LUA"
+BRH = disc.FILES + "_FINAL.BRH"
 # (address, old instruction, new instruction). 0x1C514 runs before every native draw and starts the generator from the
 # clock the first time; here from a constant (docs/re/scripts.md). The jal before it is relocated: never replace that.
 SEEDS = ((0x1C540, 0x00402825, 0x34050000 | 20101),)     # move a1, v0 -> ori a1, zero, 20101
@@ -48,6 +52,8 @@ THUMB_LIMIT = 14   # mean absolute grey difference; wrong screens differ by 30 a
 
 def lua(value):
     """A Python value as Lua source (cp932 bytes for strings)."""
+    if value is None:
+        return b"nil"
     if isinstance(value, bool):
         return b"true" if value else b"false"
     if isinstance(value, (int, float)):
@@ -102,22 +108,48 @@ def fixed_draws(eboot):
     return ebootw.sign(bytes(plain))
 
 
-def editor_with_decks(base):
-    """DECKEDIT.LUA of the build with decks.lua in front."""
-    d = disc.Disc(base)
-    try:
-        p = luac.load(d.read("LUA/DECKEDIT.LUA"))
-    finally:
-        d.close()
-    luac.prepend_call(p, luac.compile_source((HERE / "decks.lua").read_bytes()))
+def hooked(d, path, prologues, cfg):
+    """The build's script `path` with Lua files in front of it, each called on its own (every script has its own Lua)."""
+    p = luac.load(d.read(path))
+    source = b"local CFG = " + lua(cfg) + b"\n" + b"".join((HERE / f).read_bytes() for f in prologues)
+    luac.prepend_call(p, luac.compile_source(source))
     return luac.dump(p)
 
 
+def archive_scripts(d, scripts):
+    """(new index, [(offset in the image, bytes)]) that put scripts {path: bytes} of the FINAL archive into the slot of
+    the deck editor's script, which a battle never loads: nothing else in the archive moves."""
+    at, room = d.entries[disc.brp.name_hash(DONOR.encode())]
+    index = bytearray(d.file(BRH))
+    hashes = [e[0] for e in disc.brp.index(bytes(index))]
+    writes, end = [], at + room
+    for path, data in scripts.items():
+        if at + len(data) > end:
+            raise SystemExit(f"{path}: no room left in the slot of {DONOR}")
+        n = hashes.index(disc.brp.name_hash(path.encode()))
+        struct.pack_into("<I", index, 8 + 4 * (len(hashes) + n), at)
+        struct.pack_into("<I", index, 8 + 4 * (2 * len(hashes) + n), len(data))
+        writes.append((d.base + at, data))
+        at += (len(data) + 2047) // 2048 * 2048
+    return bytes(index), writes
+
+
 def build(base, cfg, out, eboot):
-    files = {TARGET: patch_menu(read_file(base, TARGET), cfg), EBOOT: eboot}
-    if cfg.get("decks"):
-        files[THIRD_ITEM] = editor_with_decks(base)
+    files, writes = {TARGET: patch_menu(read_file(base, TARGET), cfg), EBOOT: eboot}, []
+    d = disc.Disc(base)
+    try:
+        if cfg.get("decks"):
+            files[THIRD_ITEM] = hooked(d, DONOR, ("hooks.lua", "decks.lua"), {"cards": cfg.get("cards")})
+        if cfg.get("hooks"):
+            files[BRH], writes = archive_scripts(d, {
+                path: hooked(d, path, ("hooks.lua",), own) for path, own in cfg["hooks"].items()})
+    finally:
+        d.close()
     iso9660.patch(str(base), str(out), files)
+    with open(out, "r+b") as f:
+        for at, data in writes:
+            f.seek(at)
+            f.write(data)
 
 
 def route(steps):

@@ -174,25 +174,25 @@
   {
    "id": "bin:supply:0:37",
    "jp": "ＡＢデッキホルダー黄",
-   "en": "AB Deck Holder (Yellow)",
+   "en": "Angel Beats! Deck Holder (Yellow)",
    "box": "supply.0"
   },
   {
    "id": "bin:supply:0:38",
    "jp": "作成したデッキのタイトルと§色に合わせたホルダーで、§デッキの整理はカンペキ！§ＡＢ　黄",
-   "en": "With a holder to match your§deck's title and color, your§decks are in perfect order!§AB (Yellow)",
+   "en": "With a holder to match your§deck's title and color, your§decks are in perfect order!§Angel Beats! (Yellow)",
    "box": "supply.0"
   },
   {
    "id": "bin:supply:0:39",
    "jp": "ＡＢデッキホルダー赤",
-   "en": "AB Deck Holder (Red)",
+   "en": "Angel Beats! Deck Holder (Red)",
    "box": "supply.0"
   },
   {
    "id": "bin:supply:0:40",
    "jp": "作成したデッキのタイトルと§色に合わせたホルダーで、§デッキの整理はカンペキ！§ＡＢ　赤",
-   "en": "With a holder to match your§deck's title and color, your§decks are in perfect order!§AB (Red)",
+   "en": "With a holder to match your§deck's title and color, your§decks are in perfect order!§Angel Beats! (Red)",
    "box": "supply.0"
   },
   {
@@ -222,7 +222,7 @@
   {
    "id": "bin:supply:0:45",
    "jp": "アイマスデッキホルダー黄",
-   "en": "iM@S Deck Holder (Yellow)",
+   "en": "The Idolm@ster Deck Holder (Yellow)",
    "box": "supply.0"
   },
   {
@@ -234,7 +234,7 @@
   {
    "id": "bin:supply:0:47",
    "jp": "アイマスデッキホルダー緑",
-   "en": "iM@S Deck Holder (Green)",
+   "en": "The Idolm@ster Deck Holder (Green)",
    "box": "supply.0"
   },
   {
@@ -246,7 +246,7 @@
   {
    "id": "bin:supply:0:49",
    "jp": "アイマスデッキホルダー赤",
-   "en": "iM@S Deck Holder (Red)",
+   "en": "The Idolm@ster Deck Holder (Red)",
    "box": "supply.0"
   },
   {
@@ -258,7 +258,7 @@
   {
    "id": "bin:supply:0:51",
    "jp": "アイマスデッキホルダー青",
-   "en": "iM@S Deck Holder (Blue)",
+   "en": "The Idolm@ster Deck Holder (Blue)",
    "box": "supply.0"
   },
   {
@@ -318,7 +318,7 @@
   {
    "id": "bin:supply:0:61",
    "jp": "ミルキィデッキホルダー黄",
-   "en": "Milky Deck Holder (Yellow)",
+   "en": "Milky Holmes Deck Holder (Yellow)",
    "box": "supply.0"
   },
   {
@@ -330,7 +330,7 @@
   {
    "id": "bin:supply:0:63",
    "jp": "ミルキィデッキホルダー緑",
-   "en": "Milky Deck Holder (Green)",
+   "en": "Milky Holmes Deck Holder (Green)",
    "box": "supply.0"
   },
   {
@@ -342,7 +342,7 @@
   {
    "id": "bin:supply:0:65",
    "jp": "ミルキィデッキホルダー赤",
-   "en": "Milky Deck Holder (Red)",
+   "en": "Milky Holmes Deck Holder (Red)",
    "box": "supply.0"
   },
   {
@@ -354,7 +354,7 @@
   {
    "id": "bin:supply:0:67",
    "jp": "ミルキィデッキホルダー青",
-   "en": "Milky Deck Holder (Blue)",
+   "en": "Milky Holmes Deck Holder (Blue)",
    "box": "supply.0"
   },
   {

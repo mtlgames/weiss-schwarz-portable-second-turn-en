@@ -53,3 +53,9 @@
   (signs in the art). Let the gate fail on such a note until the row has a ruling of its own.
 - graphics.md §Edit: show the reviewer the whole original sign: a hand-lettered small line (すずか書) was wiped with the
   large one and nobody missed it until codex saw the enlarged demo texture.
+- platform-psp.md §QA: PPSSPP has no draw hooks, but text objects stay readable in RAM: a text log from `ws.mem` reads at each
+  shot (`tools/drawlog.py`) feeds `textcover.py`. Read only the heap range that holds them: all 24 MB took 4 s a sample.
+- emulator-qa.md §Text coverage: a freed text object keeps its text but loses its first letters to a list pointer: match the
+  rest, or texts drawn once into a picture look unshown.
+- emulator-qa.md §Debug tool: a Lua game may give every script its own state; put a viewer into the script that waits, not into
+  a helper that returns within its frame.

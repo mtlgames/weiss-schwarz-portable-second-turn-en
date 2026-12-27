@@ -26,3 +26,4 @@ D1-D9 are the owner's standing answers, given with the run's prompt on 2026-12-2
 | D15 | 2026-12-27 | Traits and names wider than their box | shorten; narrower letters | Full words (D4) in condensed letters (the list: `cardlint.CONDENSED`). A card effect that looks for a trait or name finds the same cards as in Japanese (checked by `tools/cardlint.py`). |
 | D16 | 2026-12-27 | Story pass (reading every chapter in order) | - | Not applicable: no story can be reached on this disc (D10). |
 | D9 | 2026-12-27 | Publishing | - | The run ends at a built, verified release zip: never `gh release create`, never change the repo's visibility. Commits go to main. |
+| D19 | 2026-12-27 | Abbreviations in deck names (ＡＢ＆クドトライアル, ｉＭ＠Ｓ, ＴＤ改) | full words; as the Japanese | As the Japanese: "Angel Beats! & Kud TD Custom" is 209 px in a box of 159 px, and in the partner screens only 120 px show. Everywhere else (deck holders, search list, rivals) the series names are whole (D4). |

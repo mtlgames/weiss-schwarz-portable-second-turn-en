@@ -103,7 +103,7 @@ UNUSED = {
 
 # Message ids -> group. The first match counts.
 MESSAGES = [
-    ("battlefield", "1-29 31-36 58-61 356-357 386", "battle.prompt"),
+    ("battlefield", "1-29 31-36 58-61", "battle.prompt"),
     ("battlefield", "30 47-57 192", "battle.key"),
     ("battlefield", "355 384-385", "battle.talk"),
     ("battlefield", "358", "main game"),       # set in every battle, but the limited modes never open its window
