@@ -101,9 +101,11 @@ class Drawlog:
     def pattern(self, text):
         if text not in self.patterns:
             left, right = (EDGE, EDGE) if len(text) < SHORT else (f"(?:{EDGE}| )", f"(?:{EDGE}| )")
-            # a value may follow a label ("Turn 3"), a prefix ("Temp: ") may stand before a name
-            left = "" if text[0] in ICONS else f"(?:^|: |(?<={left}))"      # key hints stand in a row: icon, name, icon, name
-            self.patterns[text] = re.compile(f"{left}{re.escape(text)}(?:$| ?[0-9]+$|(?={right}))", re.M)
+            # a value may follow a label ("Turn 3"), amounts may stand around it ("Prize money 50000 ..."), a prefix ("Temp: ")
+            # before a name, an indent before an option; key hints stand in a row: icon, name, icon, name
+            left = "" if text[0] in ICONS else f"(?:^\u3000?|: |[0-9] |(?<={left}))"
+            right = "" if text[-1] == " " else f"(?:$| ?[0-9]+(?:$| )|(?={right}))"
+            self.patterns[text] = re.compile(f"{left}{re.escape(text)}{right}", re.M)
         return self.patterns[text]
 
     def read(self, drawn):

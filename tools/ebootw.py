@@ -28,15 +28,17 @@ TABLE = eboot.EFFECTS[0] + 0xCC          # 0x160CB4: the piece pointers behind t
 R_WORD, R_HI16, R_LO16 = 2, 5, 6
 
 # Word wrap. The line breaker at 0x13470 keeps a run of digits together, but only when the character that did not fit is
-# closing punctuation. Here the run is any printable ASCII, checked every time; and a space never overflows, so no line
-# starts with one. A word wider than its box is drawn nowhere: the width gate (boxes.py) must refuse it.
+# closing punctuation. Here the run is any printable ASCII and all signs up to 》 (“ ” ① ♪ 《), so not kana, kanji or the
+# icons, which have kanji codes; checked every time; and a space never overflows, so no line starts with one. A word wider than its box is drawn nowhere: the width gate (boxes.py) must refuse it.
 WRAP = [      # address, old instruction, new instruction (None: inside the composer, dead since ability_code)
     (0x134C4, 0x52A00017, 0),            # beql s5, zero, 0x13524 -> nop
     (0x134D4, 0x28A60030, 0x28A60021),   # slti a2, char, '0' -> '!'
-    (0x134DC, 0x28A5003A, 0x28A5007F),   # slti a1, char, '9' + 1 -> '~' + 1
+    (0x134DC, 0x28A5003A, 0x28A5300C),   # slti a1, char, '9' + 1 -> '》' + 1
     (0x134EC, 0x28A60030, 0x28A60021),   # the same two for the character before
-    (0x134F4, 0x28A5003A, 0x28A5007F),
+    (0x134F4, 0x28A5003A, 0x28A5300C),
     (0x1351C, 0x28A60030, 0x28A60021),   # and for the ones further back
+    (0x1359C, 0x26B5FFFF, 0),            # addiu s5, s5, -1 -> nop    a word moved to the next line is wiped a column too far
+                                         # left: the last column of its last letter stayed (blank in the game's letters)
     (0x10E24, 0x16400012, 0x16402CC1),   # glyph does not fit: bnez s2, 0x10E70 -> 0x1C12C
     (0x1C12C, None, 0x96840000),         # lhu a0, 0(s4)
     (0x1C130, None, 0x34050020),         # ori a1, zero, ' '

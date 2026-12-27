@@ -113,7 +113,8 @@ def tours():
 
     out["rivals_separate"] = on("separate_select", "all 16 rivals of Single Battle",
                                 repeat("8 rtrigger;150 -;8 down;150 -", 8))      # two to a row
-    out["holders_all"] = on("deckedit_holder", "every deck holder with its text", repeat("8 down;60 -", 38))
+    out["holders_all"] = on("deckedit_holder", "every deck holder with its text", repeat("8 down;60 -", 39),
+                            cfg={"game": {"HAVEDECKHOLDER1": -1, "HAVEDECKHOLDER2": 255}})      # all 32 bits, all 8
     out["search_all"] = on("deckedit_search", "every tab of the search panel", repeat("8 rtrigger;150 -", 10))
     tick = "10 circle;60 -;8 rtrigger;100 -"        # the list of what was searched has 7 rows, then "... and more"
     out["search_found"] = on("deckedit_search", "a search by something of every tab", repeat(tick, 11) + ";10 select;900 -")
@@ -140,6 +141,27 @@ def tours():
              for n, (a, b) in enumerate(zip(names[::2], names[1::2] + names[:1]))]
     out["deck_names"] = on_pages("battle_pause", "every deck name, in the pause menu", COMPONENTS + "PAUSEMENU.LUA",
                                  ["FONT", "SET", "PAUSEPHASE"], pages)
+    # Texts no scene above shows, in the boxes they belong to; the first characters are the color the scripts put there.
+    abilities, places, keys = (group_texts(g) for g in ("card.ability", "battle.place", "battle.key"))
+    printed = "\n".join(stored(t) for _, _, t in textboxes.card_texts(textboxes.memory(), insert.load(), "en")) + "\n"
+    given = [t for t in abilities if f"{t}\n" not in printed]   # by the effects of other cards: no card window has them
+    out["abilities"] = on_pages(
+        "battle_effect", "every ability only an effect gives, with every place and key hint", COMPONENTS + "ABILITYSELECTPLAYER.LUA",
+        ["ASQ", "SET", "CARDABILITYSELECT1"],
+        [[["CARDABILITYCARDTEXT1", {"s": "鹽" + t}], ["CARDABILITYCARDPLACE1", {"s": "鸛" + places[n % len(places)]}],
+          ["HELPTEXT2", {"s": keys[n % len(keys)]}]] for n, t in enumerate(given)])
+    added = [t + v for t, v in zip((t for t in group_texts("card.rules") if t.endswith(": ")), ("500", "1", "1", "Magic", abilities[0]))]
+    out["card_added"] = on_pages("battle_cardinfo", "what effects add to a card", COMPONENTS + "CARDINFOWINDOW.LUA",
+                                 ["ASQ", "SET", "CARDINFOMATION"],      # the script's own pages: bonuses, then abilities
+                                 [[["CARDINFOTEXT", {"s": "麋" + "§".join(t)}]] for t in (added[:4], added[4:])])
+    out["popups"] = on_pages("status_edit_newdeck", "every window of the deck screens", "LUA/BATTLEEDITSTATUS.LUA",
+                             ["ASQ", "SET", "INFOMATIONWINDOW"],      # the same window; no viewer fits into DECKEDIT.LUA
+                             [[["INFOMATIONTEXT", {"s": f"鹽Nanoha Trial§　{t}"}]] for t in group_texts("deck.popup")])
+    out["setup_texts"] = on_pages("status_edit", "a prompt and key hints of the setup screens", "LUA/BATTLEEDITSTATUS.LUA",
+                                  ["FONT", "SET", "FBATTLE_SUBTEXT"], [[["FBATTLE_SUBTEXT", [480]], ["HELPTEXT", [434]]]])
+    dialogs = {"view": [[[n, line] for line in (1, 2, 3)] for n in (1087, 1088, 1089)]
+               + [[{"s": stored(insert.english(insert.load())["bin:limited_challenge:94:20"])}]]}
+    out["dialogs"] = on("message_nosave", "the title's other messages", repeat("10 circle;120 -", 3), cfg=dialogs)
     climax = [name for name, cx, _ in textboxes.card_texts(textboxes.memory(), insert.load(), "jp") if cx]
     films = [name for name in climax if name in pmf.MOVIES.values()]
     stills = [name for name in climax if name not in films]
@@ -199,7 +221,7 @@ def play(images, name, tour, out, log):
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
     run = drawlog.Run(psp.find_emu(None), str(images.get(cfg)), str(out / "emu"))
-    kept, frames, seen, japanese, last = [], {}, set(), set(), b""
+    kept, frames, seen, again, japanese, last = [], {}, set(), set(), set(), b""
     boot = psp.parse_route(warp.BOOT.read_text(encoding="utf-8"))
     offset = sum(n for n, _ in boot) - 1 + before
     limit = SAME
@@ -223,14 +245,18 @@ def play(images, name, tour, out, log):
             if frame < offset:                  # the scene's own run shows these
                 sample = False
                 if drawn:
-                    seen |= read(drawn)
+                    ids = read(drawn)
+                    seen |= ids
+                    if name == "choices":       # some questions read like a prompt shown before
+                        again |= ids
             shot = Path(run.shot("now.png")) if sample else None
             if shot and shot.read_bytes() != last:
                 last = shot.read_bytes()
                 if DONE.encode() in drawn:
                     done = True
                     break
-                new = read(drawn) - seen
+                new = read(drawn) - (seen - again)
+                again -= new
                 small = thumbnail(shot)
                 if new or all(abs(small - k).mean() > limit for k in kept):
                     kept.append(small)
@@ -330,7 +356,8 @@ def centring():
     """Measure question and answers on each screen that brought a new question (inkbox.py of the skill)."""
     import inkbox
     from sheet import read_png
-    questions = {i for i, g, _, _ in textboxes.rows(insert.load()) if g == "battle.question"}
+    english = {i.split("#")[0]: (g, en) for i, g, _, en in textboxes.rows(insert.load()) if g in ("battle.question", "battle.choice")}
+    questions = {i for i, (g, _) in english.items() if g == "battle.question"}
     errors, measured = [], set()
     folder = QA / "runs/choices"
     frames = json.loads((folder / "frames.json").read_text(encoding="utf-8")) if folder.is_dir() else {}
@@ -341,7 +368,8 @@ def centring():
         width, height, bpp, rows = read_png(str(folder / f"f{int(frame):06}.png"))
         for rect in QUESTION_RECTS:
             m = inkbox.margins(rows, bpp, rect, 60, ink=(255, 255, 255))
-            if m is None or abs(m[0] - m[1]) > 2:
+            icon = any(re.match(r"\[ea|.*\]$", english[i][1]) for i in new if i in english)      # its dark rim is no ink
+            if m is None or abs(m[0] - m[1]) > (4 if icon else 2):
                 errors.append(f"choices f{int(frame):06} {rect}: {'no text' if m is None else f'left {m[0]}, right {m[1]}'}")
         measured |= here
     print(f"{len(measured)} of {len(questions)} questions measured in their window")

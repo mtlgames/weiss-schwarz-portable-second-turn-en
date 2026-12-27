@@ -72,3 +72,8 @@
   screens were left out without a word.
 - graphics.md §Survey: art of cards needs a look at every picture for writing: a survey of the demos found 3 signs, the look at
   1232 cards nine more. A logo "always at the same place" stood elsewhere on 3 of 60 cards; search for it (template match).
+- platform-psp.md §Fonts: a word moved to the next line is first drawn, then wiped; the wipe can be a column off, which shows
+  only with letters that have ink in their last column (specks at the right end of lines). Compare the bearings of the new font
+  with the original's, and measure a suspected cause (did the speck move with the text?) before building on it.
+- emulator-qa.md §Visual QA: `vqa.py --jp` sends 480 px pairs unenlarged (966 px is over its 900 px limit): the reviewer calls
+  them unreadable. Review single screens first (enlarged), pairs only for the screens with an issue.

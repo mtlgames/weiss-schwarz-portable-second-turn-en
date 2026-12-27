@@ -38,8 +38,18 @@ Not bugs, `ok`:
 - English that the Japanese game has itself: "I believe a master", "Mr.GIL!!", "Heh.Heh.Heh"; "Zentran" is a Macross word;
 - buttons inside text are icons (circle, cross, square, triangle, L, R, START, SELECT); rules text holds small ability icons;
 - the console's own windows (save, load, message) follow the console; their list shows the game's name and details;
-- a viewer shows texts in the wrong place on purpose: a battle prompt that does not match the moment, or a deck name in the
-  pause menu that no player would have, is `ok` as long as it is drawn well and reads as good English;
+- a viewer shows texts in the wrong place on purpose: a battle prompt that does not match the moment, a deck name in the
+  pause menu that no player would have, an ability under another card's name (`abilities/`), windows of the deck editor over
+  the setup screen (`popups/`), key hints of another screen: `ok` as long as it is drawn well and reads as good English;
+- in battle the counters at the left edge (level, clock, deck, stock ...) lie over one another and over the field in the
+  original too, and a hint or prompt stands over the series logo on the field;
+- in the battle options the blue highlight lies a little beside the chosen word, in the original too; so does the cursor of the
+  pause menu under "Give up?", the text under a window that lies over it, the strip of search names that slide over one
+  another below the deck list, and the round icon on the left end of a card's name plate in battle;
+- the deck holders and decks say "Macross F", as the Japanese (マクロスF) does; the movie's full name is only in the search list;
+- a question about stock whose answers speak of the waiting room, or the other way round: the original asks the same;
+- the bear in the name of "Niji-iro Kuma Kuma" is the game's icon for the heart printed on the card; Yayoi says "Cycling" for
+  "Recycling" on purpose; "an ally of justice" is lower case in a sentence, "Ally of Justice" as a title;
 - empty deck lists, "----" and 0 on the result screen: the test skipped the battle.
 
 Demo sheets (`demos_.../sheet_...`, `movies_.../sheet_...`) show six moments of climax animations: the card turns, grows, fades and

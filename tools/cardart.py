@@ -51,7 +51,8 @@ LINE = 5.8          # height of a Japanese rules line
 FLAVOUR = 8.4       # and of a flavour line
 FULL, STRIP = (2.0, 1, -144), (1.88, 15.6, -367.6)       # climax demos: scale, x and y shift against the L picture
 # cards whose Japanese flavour line stands elsewhere: its middle, its room, and how far its letters rise above the usual
-LINES = {"SY_WE09_21": (212, 84, 0), "NS_W04_094": (91, 158, 3)}
+# (less than 0: all its lines stand that much lower)
+LINES = {"SY_WE09_21": (212, 84, 0), "NS_W04_094": (91, 158, 3), "IM_SE04_17SP": (91, 158, -9)}
 LOW = {"NS_W04_048": 253}       # the card whose rules box ends lower than all others
 ODD = {"SY_W08_075:B31A0": (1.92, -5, -357)}
 
@@ -399,7 +400,8 @@ def paint(c, card, plates, icons, place=None, only=None):
     old = card["jp_flavour"].strip("\u3000 §")
     n = card["jp_flavour"].count("§") + 1 if old else 0
     if n:
-        low = base or top
+        low = (base or top) - min(higher, 0)
+        higher = max(higher, 0)
         for i, line in enumerate(card["jp_flavour"].split("§")[::-1]):
             whole = len(card["jp_flavour"]) <= 28       # a break the picture may not have
             half = min(sum(1.9 if x.isascii() else 3.4 for x in (old if whole else line)) + 5, room / 2 + 10)
@@ -494,6 +496,14 @@ SIGNS = {
                     [((3, 69, 21, 87), "Ha", 20), ((24, 74.5, 43, 93), "Ha"), ((44, 73, 62, 90), "Ha", -14),
                      ((128.5, 61, 147, 79), "Ha", 8), ((150, 64, 168, 82), "Ha", 4), ((170.5, 66, 181, 81), "H")],
                     (22, 20, 34), False)],
+    # the monster's cries ワッ and ギャ: the green plate they stand on stays
+    "BN_WSP_028": [([("fill", [(132, 12), (154, 25.5), (149, 38), (156.5, 46.5), (148, 58.5), (133.5, 51.5), (136.5, 45),
+                               (120, 35.5)], (52, 160, 44)),
+                     ("fill", [(34.5, 152.5), (39, 160), (37, 169), (42, 174), (47, 175), (50, 182), (47, 189), (38, 190),
+                               (22, 194), (13.5, 190), (6.5, 175), (12, 170), (13, 166), (19, 159)], (52, 160, 44))],
+                    [((123.5, 18, 152, 37), "WAH", 29, 800), ((139, 38, 153, 57), "!", 29, 800),
+                     ((9, 165, 42, 185), "GYA", -29, 800)],
+                    (250, 252, 250), False)],
     # 開運 on a votive tablet, 神 on the box behind it
     "MF_S13_106": [([("red", [(131.5, 11), (151, 13.5), (151, 33.5), (131.5, 30.5)], 9, True),
                      ("red", [(156, 15), (176, 15), (176, 39.5), (156, 34)], 9, True)],
@@ -565,6 +575,10 @@ def sign(c, card):
         for place in gone:
             if isinstance(place, list):
                 wipe_polygon(c, place, chalk)
+            elif place[0] == "fill":
+                k, m = c.s * FINE, c.mask()
+                ImageDraw.Draw(m).polygon([(x * k + c.dx * FINE, y * k + c.dy * FINE) for x, y in place[1]], fill=255)
+                c.lay(m, place[2])
             elif isinstance(place[0], str):
                 wipe_strokes(c, *place)
             else:
@@ -574,14 +588,14 @@ def sign(c, card):
 
 def write_sign(c, texts, ink, chalk):
     """Letters that dance a little like the original's; large ones in chalk are outlines, shaded inside. A third item of
-    a text turns it round the middle of its box, clockwise in degrees."""
-    turned = [t for t in texts if len(t) == 3]
+    a text turns it round the middle of its box, clockwise in degrees; a fourth is its weight."""
+    turned = [(*t, 420)[:4] for t in texts if len(t) > 2]
     texts = [t for t in texts if len(t) == 2]
     k, m = c.s * FINE, c.mask()
     high, wide = c.a.shape[:2]
-    for (x0, y0, x1, y1), text, angle in turned:            # written and turned in the middle, where nothing is cut off
+    for (x0, y0, x1, y1), text, angle, weight in turned:    #written and turned in the middle, where nothing is cut off
         right, down = (wide / 2 - c.dx) / c.s - (x0 + x1) / 2, (high / 2 - c.dy) / c.s - (y0 + y1) / 2
-        level = letters(c, c.mask(), [((x0 + right, y0 + down, x1 + right, y1 + down), text)], 420)[0]
+        level = letters(c, c.mask(), [((x0 + right, y0 + down, x1 + right, y1 + down), text)], weight)[0]
         level = level.rotate(-angle, Image.BICUBIC)
         m = ImageChops.lighter(m, ImageChops.offset(level, round(-right * k), round(-down * k)))
     m, size = letters(c, m, texts, 600 if chalk else 420)

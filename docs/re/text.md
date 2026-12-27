@@ -91,8 +91,11 @@ FRP, GIM, GMO and AT3 files hold no text strings (kana byte runs in them are pix
   the measured width and a shot of each (the marker text ends in "|" on the last pixel that fits).
 - **verified**: a line exactly as wide as the box loses its last glyph, so the limit is width - 1.
 - **verified**: the original breaks lines anywhere except before closing punctuation and inside digits. The build widens
-  the digit rule to all printable ASCII and lets a space overflow, so English breaks at spaces (`ebootw.WRAP`). A single
-  word wider than its box is not drawn at all.
+  the digit rule to all printable ASCII and the signs up to 》 (“ ” ① 《), and lets a space overflow, so English breaks at
+  spaces (`ebootw.WRAP`). A single word wider than its box is not drawn at all.
+- **verified** (specks measured before and after): the letters of a word are drawn until one does not fit, then the breaker
+  (0x13470) wipes them from the line. It wiped one column too far left (0x1359C), so the last column of the last letter
+  stayed as specks at the right edge. The game's own letters have that column blank; ours do not. The build fixes the wipe.
 - Line breaks: `§` and newline; `＃` splits a dialog message into its three one-line boxes.
 - **Card names**: the battle side panel runs off the screen after 213 px (about 28 letters; 20 Japanese names are cut
   there too); every other place shows 255 px. Names between the two are a warning, not an error, in `textboxes.py check`.

@@ -30,6 +30,9 @@
 - **Viewers** (`tools/debug/hooks.lua`, cfg keys `hooks` and `cards`): put in front of a script of the archive. The changed
   scripts go into the slot of `DECKEDIT.LUA` in `_FINAL.BIN` and `_FINAL.BRH` points at them; the third menu item then
   can't open the deck editor, so `hooks` and `decks` don't mix except through `cards`.
+- A viewer for each kind of text no scene shows: `abilities` (given only by effects), `card_added`, `popups`, `setup_texts`,
+  `dialogs`. The trigger is the call that opens the window (`ASQ SET ...`), not the one that sets its text: before that the
+  window is closed. No viewer fits into `DECKEDIT.LUA`; its windows are shown in `BATTLEEDITSTATUS.LUA`, which has the same.
 - **verified**: every script has its own Lua state; a wrapped `be.com` ends with its script. `LUA2 YIELD` waits a frame only
   in a script that runs as a task (a phase, CHOICESELECTPLAYER, PAUSEMENU); in HELPWINDOW.LUA it returns at once.
 - **Card numbers**: halfword table at link address 0x148950 (1564 entries, card number -> record at 0x149588, 60 bytes each;
@@ -54,5 +57,7 @@ After a build, from the repo root (skill scripts through `tools/skill.py`):
    files named `*sheet*` are taken), then
    `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`.
 3. `vqa.py codex work/qa/chunks/chunk_<round>_*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary
-   glossary.md --jp work/qa/tour_jp`. Fix every `issue`, rebuild, start again: a screen with the same pixels keeps its verdict.
+   glossary.md`: single screens go out at twice their size. With `--jp work/qa/tour_jp` a pair is not enlarged, and codex called
+   98 of 171 pairs unreadable; use it only for the screens with an `issue`, to tell the original's own behaviour from a fault.
+   Fix every `issue`, rebuild, start again: a screen with the same pixels keeps its verdict.
 4. `tools/tour.py check` and `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` exit 0.

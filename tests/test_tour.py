@@ -59,6 +59,15 @@ def test_a_short_text_inside_a_sentence_does_not_count(log):
     assert one(log, short) <= log.read(drawn(f"There is§{short}§here"))[0]
 
 
+def test_indented_options_amounts_and_prefixes_are_found(log):
+    window = next(t for t in log.by_text if "\n\u3000Yes, delete" in t)
+    assert one(log, window) <= log.read(drawn("Nanoha Trial§\u3000" + window.replace("\n", "§")))[0]
+    prize, prefix = "Prize money", "Added power: "
+    assert one(log, prize) and one(log, prefix)
+    assert one(log, prize) <= log.read(drawn(f"{prize} 50000 CVP 5000 earned!!"))[0]
+    assert one(log, prefix) <= log.read(drawn(f"{prefix}500§Added soul: 1"))[0]
+
+
 def test_japanese_given_to_a_box_is_reported(log):
     assert log.read(drawn("カードを選んでください", "色"))[1] == ["カードを選んでください", "色"]
     assert log.read(drawn(LONG))[1] == []
