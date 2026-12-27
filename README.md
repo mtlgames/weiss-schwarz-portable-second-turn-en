@@ -13,13 +13,18 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Menus, messages, help, the characters' lines in the limited modes | Translated |
+| Card names, traits and abilities (1232 cards) | Translated |
+| Text drawn as pictures: buttons, banners, cards, series logos, save icons, the end cards of the climax movies | Translated |
+| Voices and songs | Japanese (no subtitles) |
+| The first game's story mode (on the disc, but this edition never starts it) | Japanese |
 
-Known issues: <none known / see [Issues](../../issues)>.
+The limited edition needs the main game's save data (a `ULJS00420SAVEDATA...` folder) on the memory stick, as it does in
+Japanese.
+Tested in PPSSPP; not tested on a real PSP.
+
+Known issues: the battle side panel cuts long card names at the right (the original does too); see
+[Issues](../../issues) for the rest.
 
 ## What's here
 
@@ -45,7 +50,7 @@ cd weiss-schwarz-portable-second-turn-en
 # copy your dump to: rom/wsp2.iso
 #   (1246396416 bytes, SHA-1 36fab0a9ddf077e46fc9a79a7b8f61baf3ba6625; the build refuses any other dump, see rom.sha1)
 python -X utf8 build.py                                # -> build/wsp2_en.iso
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # tests + lint + the checks of a freshly built image
 ```
 
 ## Support
