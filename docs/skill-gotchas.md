@@ -77,3 +77,18 @@
   with the original's, and measure a suspected cause (did the speck move with the text?) before building on it.
 - emulator-qa.md §Visual QA: `vqa.py --jp` sends 480 px pairs unenlarged (966 px is over its 900 px limit): the reviewer calls
   them unreadable. Review single screens first (enlarged), pairs only for the screens with an issue.
+- graphics.md §Survey: writing inside illustrations (cards, event pictures) escapes sheets of whole screens. Six pictures to a
+  sheet at three times their size, read twice by the review agent with a brief of its own, found twelve more signs and 25 cards
+  with crumbs of the erased Japanese line beside the English one (`tools/artsheets.py`, `docs/art-qa-brief.md`). Check that the sheet shows the whole picture (a crop hid half of every climax), and search the sharpest copy.
+- graphics.md §Survey: a scan for the platform's texture format misses ordinary PNGs. A search of the whole image for the PNG
+  signature found 33 save icons and backgrounds in three containers; the save window showed eleven of them, with a Japanese logo.
+- graphics.md §Edit: `cv2.inpaint` with a mask that covers the whole rectangle returns the picture as it was: the "erased"
+  Japanese came back, blurred, behind the English of three cards. Check for `mask.all()`; test on the real picture, a synthetic
+  one did not show it (take the fix out in memory and see the test fail).
+- graphics.md §Edit: keep ink one column away from where a model cuts a texture: the screen blends in the next column, and the
+  outline of one label showed as a black line beside another (9 of 12 skins; the reviewer saw it on one).
+- emulator-qa.md §Visual QA: before ruling a finding out, crop it at 4x beside the original at the same frame. At normal size a
+  real line beside a label looked like part of the field.
+- emulator-qa.md §Visual QA: `vqa.py codex` can hang for good after every answer is written (Windows): `review_agent.py` has no
+  timeout, and something codex left behind (probably a plugin's hook) seems to keep its output pipe open. The answers are in
+  `work/qa/vqa_raw/`; stop the run by PID and parse those files with `vqa.parse`. A timeout and a `--resume` would fix it.

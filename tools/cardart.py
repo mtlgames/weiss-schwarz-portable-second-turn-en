@@ -52,8 +52,10 @@ FLAVOUR = 8.4       # and of a flavour line
 FULL, STRIP = (2.0, 1, -144), (1.88, 15.6, -367.6)       # climax demos: scale, x and y shift against the L picture
 # cards whose Japanese flavour line stands elsewhere: its middle, its room, and how far its letters rise above the usual
 # (less than 0: all its lines stand that much lower)
-LINES = {"SY_WE09_21": (212, 84, 0), "NS_W04_094": (91, 158, 3), "IM_SE04_17SP": (91, 158, -9)}
+LINES = {"SY_WE09_21": (212, 84, 0), "NS_W04_094": (91, 158, 3), "IM_SE04_17SP": (91, 158, -9),
+         "AB_W11_073": (172, 112, 0), "FH_SE03_025V1": (172, 148, 1.7)}      # the last has readings above its line
 LOW = {"NS_W04_048": 253}       # the card whose rules box ends lower than all others
+READING = {"FS_S03_024", "FS_S03_025", "FS_S03_049", "NS_W04_100"}      # the reading over the name rises above its plate
 ODD = {"SY_W08_075:B31A0": (1.92, -5, -357)}
 
 BODY, SPARE = "RobotoCondensed-wght.ttf", "MPLUS1p-Medium.ttf"
@@ -225,10 +227,13 @@ def erase(c, x0, y0, x1, y1, soft):
     grey = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
     k = int(7 * c.s) | 1
     kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (k, k))
-    mask = cv2.morphologyEx(grey, cv2.MORPH_BLACKHAT, kernel) > 14
+    ink = mask = cv2.morphologyEx(grey, cv2.MORPH_BLACKHAT, kernel) > 14
     if not soft:                # flavour lines have a white halo, which stands out over dark art
-        mask |= cv2.morphologyEx(grey, cv2.MORPH_TOPHAT, kernel) > 22
-    mask = cv2.dilate(mask.astype(np.uint8), np.ones((3, 3), np.uint8))
+        mask = ink | (cv2.morphologyEx(grey, cv2.MORPH_TOPHAT, kernel) > 22)
+    edge = 3 if soft else 2 * round(c.s) + 1        # the soft edge of a letter is as wide as the picture's scale
+    mask = cv2.dilate(mask.astype(np.uint8), np.ones((edge, edge), np.uint8))
+    if mask.all():              # nothing left to guess from: inpaint would give the letters back. The halo is a fair guess
+        mask = cv2.dilate(ink.astype(np.uint8), np.ones((3, 3), np.uint8))
     filled = cv2.inpaint(rgb, mask, 3, cv2.INPAINT_TELEA)
     filled = cv2.GaussianBlur(filled, (0, 0), (1.6 if soft else 1.0) * c.s, borderType=cv2.BORDER_REPLICATE)
     if not soft:                # only near the letters, with a soft edge
@@ -242,6 +247,19 @@ def erase(c, x0, y0, x1, y1, soft):
         if not soft:
             filled = np.where(alpha[..., None] < part[..., 3:], 255, filled)
     c.a[where] = np.dstack((np.where(seen[..., None], filled, part[..., :3]), alpha)).astype(np.uint8)
+
+
+def wipe_reading(c, plate):
+    """Take the tips of a reading off the rows above the name plate: what differs from the middle value of its row nearby."""
+    x0, y0, x1, _ = plate
+    where = c.box(x0 + 8, y0 - 2, x1 - 8, y0)
+    part = c.a[where][..., :3]
+    near = int(20 * c.s) | 1
+    side = np.pad(part, ((0, 0), (near // 2, near // 2), (0, 0)), "edge")
+    usual = np.median(np.lib.stride_tricks.sliding_window_view(side, near, 1), axis=3)
+    odd = (abs(part - usual).max(2) > 16).astype(np.uint8)
+    odd = cv2.dilate(odd, np.ones((1, 3), np.uint8))[..., None]
+    c.a[where][..., :3] = np.where(odd, np.rint(usual), part)
 
 
 def old_top(c, place, abilities):
@@ -394,6 +412,8 @@ def paint(c, card, plates, icons, place=None, only=None):
         bottom = card["low"]
         place = {**place, "rules": (x0, x1, bottom)}
     top = old_top(c, place, card["jp_rules"])
+    if card.get("reading") and only != "rules":
+        wipe_reading(c, place["plate"])
     middle, room, base = place["flavour"]
     middle, room, higher = card.get("line", (middle, room, 0))
     place = {**place, "flavour": (middle, room, base)}
@@ -402,10 +422,13 @@ def paint(c, card, plates, icons, place=None, only=None):
     if n:
         low = (base or top) - min(higher, 0)
         higher = max(higher, 0)
-        for i, line in enumerate(card["jp_flavour"].split("§")[::-1]):
-            whole = len(card["jp_flavour"]) <= 28       # a break the picture may not have
-            half = min(sum(1.9 if x.isascii() else 3.4 for x in (old if whole else line)) + 5, room / 2 + 10)
-            erase(c, middle - half, low - FLAVOUR * (i + 1) - 2 - higher, middle + half, low - FLAVOUR * i, False)
+        whole = len(card["jp_flavour"]) <= 28           # a break the picture may not have
+        long = max(sum(1.9 if x.isascii() else 3.4 for x in line) for line in ([old] if whole else old.split("§")))
+        half = min(long + 7, room / 2 + 10)
+        # the lines may stand a little higher or lower than reckoned: their feet stayed as crumbs under the English; on a
+        # climax they stand on a band of their own, and a strip of art below it stays
+        over, under = (1, -1) if base else (4, 4)
+        erase(c, middle - half, low - FLAVOUR * n - over - higher, middle + half, low + under, False)
     if card["jp_rules"]:
         erase(c, x0, top, x1, bottom, True)
         top = draw_rules(c, place, card["rules"], top, icons)
@@ -437,7 +460,7 @@ def paint(c, card, plates, icons, place=None, only=None):
 # That is a rectangle on white paper, or a polygon where characters stand close: ink is what is darker than the paper,
 # chalk what is lighter than the board; or (dark, light or red, polygon) for strokes on a drawn background.
 SIGNS = {
-    "MK_S11_104": [([(22, 198, 98, 231.5), (98, 198, 235, 230.4)],
+    "MK_S11_104": [([(22, 198, 98, 233), (98, 198, 235, 230.4)],
                     [((25, 203, 56, 226), "Yay!"), ((69, 202, 234, 226), "Milky Holmes Assembles!")], (40, 56, 56), False)],
     # the polygon takes what the last stroke leaves beside the heart; the small line is すずか書
     "NA_W12_050": [([(57, 191, 200.5, 229), [(194, 214), (200.8, 214), (200.8, 219), (200.2, 223), (194, 223)]],
@@ -510,6 +533,71 @@ SIGNS = {
                     [((130, 25, 176, 36), "Good Luck", 9)], (186, 28, 44), False),
                    ([("dark", [(108.5, 5), (123, 7), (123, 18), (117, 22), (112, 20)])],
                     [((108.5, 7, 122, 18.5), "God", 8)], (36, 10, 10), False)],
+    # 義理 (a gift out of duty) on the tag, legible in the demo; みくる on the chocolate
+    "SY_W08_073": [([("fill", [(146.8, 181), (153, 184), (148.5, 195), (141.5, 192.5)], (252, 248, 252))],
+                    [((138.5, 184.5, 156.5, 192), "Duty", 113, 600)], (96, 84, 100), False),
+                   ([("light", [(83, 216), (88, 212), (94, 206), (97, 207), (99, 211), (92, 216.5), (87, 220.5), (84.5, 220)],
+                      9, True)],
+                    [((83.5, 208.5, 101.5, 217.5), "Mikuru", -34, 600)], (246, 232, 204), False)],
+    # プリコグ
+    "IM_SE04_27": [([("dark", [(5, 143), (15, 137), (17, 128), (27, 127), (32, 137), (38, 133), (44, 140), (52, 132),
+                               (60, 136), (63, 122), (70, 122), (72, 126), (79, 126), (80, 140), (75, 146), (75, 160),
+                               (71, 172), (61, 171), (60, 164), (50, 166), (44, 172), (38, 176), (32, 174), (32, 158),
+                               (28, 168), (18, 168), (18, 157), (5, 154)], 27, True),
+                     # what it hid: the cloud over the rainbow, the neck with its shadow, the collar, the cloud's edge
+                     ("fill", [(15.5, 129.5), (32, 129.5), (32, 147), (15.5, 147)], (255, 255, 252)),
+                     ("fill", [(14.5, 129), (15.8, 129.5), (15.8, 147), (14.5, 147)], (255, 255, 120)),
+                     ("fill", [(39, 133.5), (57, 134), (66, 149), (71, 161), (64, 168), (40, 164)], (255, 255, 252)),
+                     ("fill", [(59, 133), (64, 124), (74.8, 122), (82.3, 138), (75, 146.5), (74, 158), (72, 158), (66, 146)],
+                      (255, 235, 204)),
+                     ("fill", [(74.8, 121.5), (80, 124), (83, 137), (82.3, 138.5)], (255, 183, 130)),
+                     ("fill", [(58.4, 132.6), (59.8, 132), (67.6, 147), (72, 158), (70.8, 158.4), (66.4, 147.6)], (186, 184, 222)),
+                     ("fill", [(55.4, 132), (57, 131.5), (66, 148), (71.8, 163), (70.4, 163.4), (64.6, 148.6)], (255, 255, 120))],
+                    [((6, 127, 77, 163), "Precog", -6, 800)], (255, 74, 138), False)],
+    # 消火器 on the red plate over the extinguisher
+    "KW_W11_088": [([("fill", [(5.6, 63), (12.4, 63), (12.2, 88), (5.4, 88)], (166, 26, 8))],
+                    [((-2, 71.7, 19.8, 79.3), "FIRE", 90, 600)], (255, 250, 245), False)],
+    # 白井 on the gym shirt
+    "RG_W10_T07": [([("dark", [(106.5, 174), (113, 174), (122, 180), (123, 204), (108, 204)]),
+                     ("dark", [(127, 179), (138, 179), (141, 199), (127, 201)])],
+                    [((106, 180, 140, 196), "Shirai")], (36, 40, 40), False)],
+    # 日 behind the series logo, and 10日
+    "SY_W08_004R": [([("dark", [(152, 27), (164, 27), (164, 53), (152, 53)]),
+                      ("dark", [(169, 27), (176, 27), (176, 51), (169, 51)]),
+                      ("fill", [(178.3, 30), (180.6, 30), (180.6, 48), (178.3, 48)], (186, 183, 187)),
+                      ("fill", [(169, 82), (180.6, 82), (180.6, 98), (169, 98)], (230, 227, 228))],
+                     [((138, 33, 161, 50), "Day"), ((166, 83, 180, 98), "th")], (12, 12, 14), False)],
+    # 友 and 愛 on the flags
+    "SY_W08_036": [([("fill", [(18.5, 71), (31.5, 72.5), (29, 86), (16, 83)], (26, 52, 50))],
+                    [((16, 73.5, 31, 83.5), "Friend", 10, 600)], (206, 84, 44), False),
+                   ([("fill", [(143, 69), (156.5, 67), (160.5, 79), (146, 81.5)], (27, 38, 32))],
+                    [((143.5, 69, 158.5, 80), "Love", -8, 600)], (150, 80, 74), False)],
+    # 団長 on the armband
+    "SY_W08_052": [([("fill", [(127.8, 121.5), (132.5, 115.5), (140, 113.5), (144, 113.8), (151, 119.5), (158.5, 124.5),
+                               (158, 126.2), (146, 126.2), (140, 131), (135.5, 138), (133, 139), (129.3, 130)], (250, 80, 52))],
+                    [((130, 118.5, 152, 129.5), "Chief", -42, 600)], (10, 4, 4), False)],
+    "SY_W08_103": [([("fill", [(139.5, 111), (147, 101.5), (150, 102), (154.5, 104.5), (154, 111), (149, 118.5),
+                               (143.5, 120)], (236, 60, 36))],
+                    [((137, 106, 156, 116), "Chief", -50, 600)], (10, 4, 4), False)],
+    "SY_W08_104": [([("fill", [(134, 149.5), (147, 141), (155, 138.5), (161, 138.5), (164, 146), (171.5, 151.5), (170, 154.5),
+                               (160, 156), (146, 162.5), (143, 161.5), (141, 155.5)], (253, 106, 71))],
+                    [((138, 143.5, 168, 157), "Chief", -18, 600)], (10, 4, 4), False)],
+    # 待つ女 on the booklet
+    "SY_W08_087": [([("dark", [(174, 114.5), (181, 117), (180.5, 125), (177, 134), (172, 141.5), (167.8, 139.5), (168.8, 131),
+                               (171, 124)])],
+                    [((164.3, 124.5, 187.3, 129.9), "Waiting", 115, 600), ((160.3, 119.9, 183.3, 125.3), "Woman", 115, 600)],
+                    (66, 72, 160), False)],
+    # ビデオダビング and a camera shop (カメラ店), whose name can't be read
+    "FH_SE03_015": [([("dark", [(111.5, 49), (134.5, 41), (134.5, 48.5), (112, 55)]),
+                      ("dark", [(134.5, 40), (171.5, 28.5), (171.5, 39), (134.5, 48.5)])],
+                     [((114, 36.2, 171, 41.8), "Video Dubbing", -16, 600), ((114, 41.6, 173, 47.2), "Camera Shop", -16, 600)],
+                     (52, 62, 104), False)],
+    # ラジオ館 in lights
+    "MF_S13_110": [([("light", [(37, 41), (47, 33), (58, 27), (73, 20), (72, 30), (68, 39), (62, 44), (54, 49), (43, 56),
+                                (39, 50)], 13, True),
+                     ("fill", [(79.5, 17.5), (94.5, 10), (95, 18.3), (86, 21.5), (79.5, 28)], (178, 142, 112))],
+                    [((36, 30, 74, 45), "Radio", -31, 700), ((77.5, 12, 96.5, 25), "Hall", -31, 700)],
+                    (255, 246, 206), False)],
 }
 MARKER = "Fredoka-wght.ttf"
 
@@ -564,8 +652,9 @@ def wipe_strokes(c, kind, points, wide=9, flat=False):
     new = cv2.inpaint(rgb, mask, 3, cv2.INPAINT_TELEA)
     if flat:
         bare, size = (inside & (1 - mask)).astype(np.float32), ((0, 0), 3 * c.s)
-        new = cv2.GaussianBlur(rgb.astype(np.float32) * bare[..., None], *size)
-        new = np.clip(np.rint(new / np.maximum(cv2.GaussianBlur(bare, *size), 1e-4)[..., None]), 0, 255).astype(np.uint8)
+        mean, near_bare = cv2.GaussianBlur(rgb.astype(np.float32) * bare[..., None], *size), cv2.GaussianBlur(bare, *size)
+        mean = np.clip(np.rint(mean / np.maximum(near_bare, 1e-4)[..., None]), 0, 255).astype(np.uint8)
+        new = np.where(near_bare[..., None] > 1e-3, mean, new)      # too far from bare ground for a mean
     near[..., :3] = np.where(mask[..., None] > 0, new, rgb)
 
 
@@ -680,7 +769,8 @@ def with_logos(d, cards):
         return upright(gimw.read(d.read(path_of(name, "L")))[1], cards[name])
     logos = cardlogo.places(picture, cards)
     return {n: {**c, **({"logo": logos[n]} if n in logos else {}), **({"sign": SIGNS[n]} if n in SIGNS else {}),
-                **({"line": LINES[n]} if n in LINES else {}), **({"low": LOW[n]} if n in LOW else {})}
+                **({"line": LINES[n]} if n in LINES else {}), **({"low": LOW[n]} if n in LOW else {}),
+                **({"reading": True} if n in READING else {})}
             for n, c in cards.items()}
 
 

@@ -37,7 +37,9 @@ import hashlib
 import io
 import os
 import re
+import struct
 import sys
+import zlib
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
@@ -529,39 +531,106 @@ PIECES = [(2, 90, 176, 78, 0), (204, 0, 40, 190, 1), (0, 176, 202, 78, 0)]
 PNGS = {"PSP_GAME/PIC0.PNG": [(0.812, 157, 56), (0.814, 135, 107), (0.8, 11, 112)],
         "PSP_GAME/PIC1.PNG": [(1.045, 240, 64), (1.035, 213, 130), (1.031, 52, 136)],
         "PSP_GAME/ICON0.PNG": [(0.348, 74, 16), (0.352, 64, 38), (0.344, 11, 40)]}
+# The same logo in the pictures of a save of the limited modes: PNGs in one container, each in a place of a fixed size.
+SAVES = disc.FILES + "SYSTEM/UTILITYL/INTEGRATE.FRP"
+FACE = [(0.264, 54, 7), (0.26, 47, 24), (0.264, 7, 25)]      # beside a character
+SAVE_PLACES = {"ICON0.PNG": [(0.336, 73, 17), (0.332, 65, 38), (0.332, 13, 40)],
+               **{f"ICON{i}.PNG": FACE for i in range(1, 9)}, "ICON_EMPTY.PNG": FACE,
+               "PIC1.PNG": [(1.03, 241, 65), (1.04, 212, 130), (1.03, 52, 136)]}
 
 
 def pngs(d):
-    """{path in the image: new file} of the system menu's pictures: what the redraw changed in the logo, laid over them."""
+    """{path in the image: new file} of the pictures of the system menu and of the saves: what the redraw changed in the
+    logo, laid over them."""
     data = d.read(LOGO[0])
     old = gimw.read(data, LOGO[1])[1]
     rows = next(r for s, o, r in group("limited") if path_of(s) == LOGO[0] and int(o, 16) == LOGO[1])
     new = redraw(old, rows)
-    changed = cv2.dilate((old != new).any(2).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(np.float32)
-    out = {}
-    for path, places in PNGS.items():
-        im = Image.open(io.BytesIO(d.file(path)))
-        a = np.asarray(im.convert("RGBA")).astype(np.float32)
-        for (x, y, w, h, turn), (s, px, py) in zip(PIECES, places):
-            def piece(v):
-                v = np.ascontiguousarray(np.rot90(v[y:y + h, x:x + w], turn)).astype(np.float32)
-                return cv2.resize(v, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
-            m, alpha, was = piece(changed), piece(new[..., 3]) / 255, piece(old[..., 3]) / 255
-            ink = piece(new[..., :3] * (new[..., 3:] / 255.0))
-            part = a[py:py + m.shape[0], px:px + m.shape[1]]
-            m, alpha, was, ink = (v[:part.shape[0], :part.shape[1]] for v in (m, alpha, was, ink))
-            bare = ((m > 0.3) & (was > 0.2) & (alpha < 0.98)).astype(np.uint8)      # the old logo showed, the new one not
-            if im.mode == "RGBA":
-                part[..., 3] = np.where(bare, 0, part[..., 3])
-            else:
-                part[..., :3] = cv2.inpaint(part[..., :3].astype(np.uint8), bare, 3, cv2.INPAINT_TELEA)
-            m = m[..., None]
-            part[..., :3] = part[..., :3] * (1 - m * alpha[..., None]) + ink * m
-            part[..., 3] = np.maximum(part[..., 3], 255 * alpha * m[..., 0])
-        f = io.BytesIO()
-        Image.fromarray(np.clip(np.rint(a), 0, 255).astype(np.uint8)).convert(im.mode).save(f, "PNG", optimize=True)
-        out[path] = f.getvalue()
+    out = {path: with_logo(d.file(path), places, old, new) for path, places in PNGS.items()}
+    box = bytearray(d.file(SAVES))
+    for name, (at, size) in frp(box).items():
+        was = bytes(box[at:at + size])
+        whole = png = with_logo(was, SAVE_PLACES[name], old, new, name == "ICON_EMPTY.PNG")
+        for step in (1, 2, 4, 6):
+            if len(png) > size:
+                png = small_png(whole, was, step)
+        if len(png) > size:
+            raise ValueError(f"{SAVES} {name}: {len(png)} bytes, room for {size}")
+        box[at:at + size] = png.ljust(size, b"\0")
+    out[SAVES] = bytes(box)
     return out
+
+
+def frp(data):
+    """{name: (offset, size)} of the files in a container: header size, count, header size, offsets, sizes, 32-byte names."""
+    count = struct.unpack_from("<I", data, 4)[0]
+    offsets, sizes = (struct.unpack_from(f"<{count}I", data, 8 + 4 * count * k) for k in (0, 1))
+    names = [bytes(data[96 + 32 * i:128 + 32 * i]).split(b"\0")[0].decode("ascii") for i in range(count)]
+    return dict(zip(names, zip(offsets, sizes)))
+
+
+def small_png(png, was, step):
+    """The RGB picture in fewer bytes: the best of every row filter, alone or by the usual guess, and zlib strategy. What
+    differs from the picture `was` is rounded to multiples of step."""
+    a, before = (np.asarray(Image.open(io.BytesIO(p)).convert("RGB")).astype(np.int16) for p in (png, was))
+    drawn = (a != before).any(2, keepdims=True)
+    a = np.where(drawn, np.minimum((a + step // 2) // step * step, 255), a)
+    high, wide = a.shape[:2]
+    left, up, both = (np.zeros_like(a) for _ in range(3))
+    left[:, 1:], up[1:], both[1:, 1:] = a[:, :-1], a[:-1], a[:-1, :-1]
+    guess = left + up - both
+    far = [abs(guess - v) for v in (left, up, both)]
+    paeth = np.where((far[0] <= far[1]) & (far[0] <= far[2]), left, np.where(far[1] <= far[2], up, both))
+    ways = [((a - v) & 255).astype(np.uint8).reshape(high, -1) for v in (0, left, up, (left + up) // 2, paeth)]
+    cost = np.array([np.minimum(w, 256 - w.astype(np.int16)).sum(1) for w in ways])
+    best = None
+    for pick in [np.full(high, k) for k in range(5)] + [cost.argmin(0)]:
+        raw = b"".join(bytes([k]) + ways[k][y].tobytes() for y, k in enumerate(pick))
+        for strategy in (zlib.Z_DEFAULT_STRATEGY, zlib.Z_FILTERED):
+            z = zlib.compressobj(9, zlib.DEFLATED, 15, 9, strategy)
+            packed = z.compress(raw) + z.flush()
+            if best is None or len(packed) < len(best):
+                best = packed
+
+    def chunk(kind, data):
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", wide, high, 8, 2, 0, 0, 0)) + chunk(b"IDAT", best)
+            + chunk(b"IEND", b""))
+
+
+def with_logo(png, places, old, new, dim=False):
+    """The PNG with the changes from the old to the new logo; dim: the picture shows the logo darkened."""
+    changed = cv2.dilate((old != new).any(2).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(np.float32)
+    im = Image.open(io.BytesIO(png))
+    a = np.asarray(im.convert("RGBA")).astype(np.float32)
+    for (x, y, w, h, turn), (s, px, py) in zip(PIECES, places):
+        def piece(v):
+            v = np.ascontiguousarray(np.rot90(v[y:y + h, x:x + w], turn)).astype(np.float32)
+            return cv2.resize(v, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
+        m, alpha, was = piece(changed), piece(new[..., 3]) / 255, piece(old[..., 3]) / 255
+        ink = piece(new[..., :3] * (new[..., 3:] / 255.0))
+        part = a[py:py + m.shape[0], px:px + m.shape[1]]
+        if dim:                 # how dark: from the lettering as it was
+            before = piece(old[..., :3] * (old[..., 3:] / 255.0))[:part.shape[0], :part.shape[1]]
+            solid = was[:part.shape[0], :part.shape[1]] > 0.97
+            gain, base = np.polyfit(before[solid].ravel(), part[..., :3][solid].ravel(), 1)
+            ink = ink * gain + base * alpha[..., None]
+        m, alpha, was, ink = (v[:part.shape[0], :part.shape[1]] for v in (m, alpha, was, ink))
+        bare = ((m > 0.3) & (was > 0.2) & (alpha < 0.98)).astype(np.uint8)      # the old logo showed, the new one not
+        if im.mode == "RGBA":
+            part[..., 3] = np.where(bare, 0, part[..., 3])
+        else:                   # guessed without the old lettering, its pink rim and what the new logo covers
+            gone = ((m > 0.3) & (was > 0.2)).astype(np.uint8)
+            gone |= cv2.dilate(gone, np.ones((3, 3), np.uint8)) & (part[..., 0] - part[..., 1] > 20)
+            guess = cv2.inpaint(part[..., :3].astype(np.uint8), gone, 3, cv2.INPAINT_TELEA)
+            rim = (gone > 0) & (alpha < 0.98)
+            part[..., :3] = np.where(rim[..., None], guess, part[..., :3])
+        m = m[..., None]
+        part[..., :3] = part[..., :3] * (1 - m * alpha[..., None]) + ink * m
+        part[..., 3] = np.maximum(part[..., 3], 255 * alpha * m[..., 0])
+    f = io.BytesIO()
+    Image.fromarray(np.clip(np.rint(a), 0, 255).astype(np.uint8)).convert(im.mode).save(f, "PNG", optimize=True)
+    return f.getvalue()
 
 
 def on_grey(a):

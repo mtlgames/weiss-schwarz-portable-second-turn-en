@@ -56,5 +56,9 @@ transcriptions as hints, rows noted `unclear` or `key-matched` need a zoom, and 
 - **Signs in the art of cards** (D18): `cardart.SIGNS`, on the card picture, its climax demo and its movie. A survey row whose
   note says "in art" needs a row of its own in `gfx/scope.tsv`: `gfx.py check` fails when only the general one covers it.
 - **XMB pictures:** `PIC0`, `PIC1`, `ICON0` are drawn from the redrawn menu logo (`gfx.pngs`).
+- **Save pictures:** `SYSTEM/UTILITYL/INTEGRATE.FRP` (a loose file) holds ten icons and a background as PNGs, all with the
+  logo; the same code redraws them, each inside its fixed place. The GIM scan of the survey does not see PNGs: a search of the
+  image for their signature finds these and two more sets (`SYSTEM/UTILITY*`, archive entries 149C89EB and 9D22277C), which
+  show the logos of the main game's two versions and belong to its saves (D10).
 - **Movies:** `tools/pmf.py`. The card stands at (64, 9), 1.376 times its L picture; the English fades in with the original.
   Only the GOPs of the last two seconds are encoded again, in the original's packs; `build.py` writes them in place.

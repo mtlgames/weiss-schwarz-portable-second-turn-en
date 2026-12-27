@@ -21,7 +21,8 @@ A defect that repeats on several screens is an `issue` on every one. "Minor" is 
 
 Not bugs, `ok`:
 - everything the original does in the same way (the right half of a pair);
-- anything in motion: banners sliding in or fading ("Main Phase", "Turn 2"), a window opening, "Loading...", text still
+- anything in motion: banners sliding in or fading ("Main Phase", "Turn 2"), their letters flying in one by one or cut by the
+  edge of the screen, a highlight sweeping over a banner, a window opening, "Loading...", text still
   appearing, two screens blended by a fade;
 - the rival's half of the play field is upside down, so is its series logo;
 - the small rules panel in battle shows the first 7 lines and cuts the rest, as the original does; the triangle button
@@ -35,6 +36,13 @@ Not bugs, `ok`:
 - the mascot Shiyoko's card logo stays Japanese (she has no English name logo); song lyrics and a banner inside the anime
   footage of a movie stay Japanese; so do copyright lines at the lower edge of cards, demos and movies, the calligraphy on the
   wall of "Demon Drill Instructor Saber" and half a price tag on a Haruhi card (no word can be read on them);
+- writing in card art that decision D18 (docs/decisions.md) lets stay, because it can't be read or a hand, a head or the edge cuts
+  it off: chalk on a blackboard behind Kyon and behind the phantom thief in the green suit, an armband of Shiyoko, a gold coin
+  worn as a pendant, wall notices, the sign and the shirt of a blond man in sunglasses, a shop sign with yellow letters, a juice
+  can, signs in an aquarium, the seal on a ramen bowl, price signs behind a girl with long pale hair, a gravestone. The battle cursor of the Haruhi skin is a の in a circle, an emblem;
+- card numbers and copyright lines printed on a card's picture are too small to read, in the original too;
+- a tile of a card sheet that shows the deck editor: a run's first moment, before the first window opens;
+- Kud's English is broken on purpose ("Ittsu a Amerikan joke"); "Genius4" is the Japanese card's own spelling;
 - English that the Japanese game has itself: "I believe a master", "Mr.GIL!!", "Heh.Heh.Heh"; "Zentran" is a Macross word;
 - buttons inside text are icons (circle, cross, square, triangle, L, R, START, SELECT); rules text holds small ability icons;
 - the console's own windows (save, load, message) follow the console; their list shows the game's name and details;

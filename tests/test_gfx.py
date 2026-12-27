@@ -1,9 +1,11 @@
 """Phase 6: a redraw touches only the pixels it means to, in the menu pictures and on the cards."""
+import io
 import sys
 import unittest
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -116,6 +118,60 @@ class Pictures(unittest.TestCase):
                     self.assertTrue((a != b).any())
                     top = cardart.LAYOUT[kind]["top"] - 30
                     np.testing.assert_array_equal(a[:int(top // size)], b[:int(top // size)])
+
+    def test_save_pictures_are_redrawn_in_their_places(self):
+        old, new = self.disc.file(gfx.SAVES), gfx.pngs(self.disc)[gfx.SAVES]
+        places = gfx.frp(old)
+        self.assertEqual((len(new), gfx.frp(new), set(places)), (len(old), places, set(gfx.SAVE_PLACES)))
+        between = bytearray(old)
+        for name, (at, size) in places.items():
+            with self.subTest(name):
+                a, b = (np.asarray(Image.open(io.BytesIO(v[at:at + size])).convert("RGB")) for v in (old, new))
+                self.assertEqual(a.shape, b.shape)
+                self.assertTrue((a != b).any())
+                np.testing.assert_array_equal(a[len(a) * 4 // 5:], b[len(a) * 4 // 5:])       # the logo stands above
+            between[at:at + size] = new[at:at + size]
+        self.assertEqual(bytes(between), new)
+
+    def test_hand_labels_stay_off_the_seam(self):
+        """Each skin's counters are cut in two at x = 64, and the screen blends in the next column: a letter's outline there
+        was a black line beside the other half's label."""
+        found = 0
+        for path in sorted(gfx.GFX.glob("skin*.tsv")):
+            for source, offset, rows in gfx.group(path.stem):
+                if not any(r["text"] == "Hand" for r in rows):
+                    continue
+                old = gimw.read(self.disc.read(gfx.path_of(source)), int(offset, 16))[1]
+                more = abs(gfx.redraw(old, rows).astype(int) - old).max(2) > 24
+                found += 1
+                with self.subTest(path.stem):
+                    self.assertFalse(more[108:148, 63:65].any())
+        self.assertEqual(found, 12)
+
+    def test_small_png_keeps_the_pixels(self):
+        at, size = gfx.frp(self.disc.file(gfx.SAVES))["ICON3.PNG"]
+        png = self.disc.file(gfx.SAVES)[at:at + size]
+        a, b = (np.asarray(Image.open(io.BytesIO(v)).convert("RGB")) for v in (png, gfx.small_png(png, png, 1)))
+        np.testing.assert_array_equal(a, b)
+
+
+@unittest.skipUnless(disc.ISO.is_file(), "no ROM")
+class Erase(unittest.TestCase):
+    def test_letters_whose_halo_fills_the_band_are_gone(self):
+        """The mask took in the whole band, and the guess gave the letters back, blurred."""
+        d = disc.Disc()
+        self.addCleanup(d.close)
+        for name in ("FS_S03_049", "NS_W04_100"):
+            path, at = next((p, at) for n, p, at, size in cardart.demos(d) if n == name and size == "512x512")
+            old = gimw.read(d.read(path), at)[1]
+            c = cardart.Canvas(old.copy(), *cardart.FULL)
+            band = 88, 221.1, 256, 229.5
+            cardart.erase(c, *band, False)
+            before, after = (v[c.box(*band)][..., :3].astype(float).mean(2) for v in (old, c.a))
+            ink = before < 70
+            with self.subTest(name):
+                self.assertGreater(ink.sum(), 500)
+                self.assertGreater(after[ink].mean(), after[~ink].mean() - 12)
 
 
 if __name__ == "__main__":
