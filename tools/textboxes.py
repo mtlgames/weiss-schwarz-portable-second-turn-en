@@ -257,7 +257,8 @@ class Shape(NamedTuple):
     width: int
     lines: int
     wrap: bool
-    font: str
+    font: str           # the widest of `fonts`, which the text is measured with
+    fonts: tuple        # every font one of the group's boxes draws it with
 
 
 @functools.lru_cache(None)
@@ -271,14 +272,15 @@ def shapes():
                 files[path] = {boxinfo.value(r["INFONAME"][0]): r for _, r in boxinfo.infos(d.read(path))}
             r = files[path][name]
             font = FONT[boxinfo.value(r["GLYPHNAME"][0])] if "GLYPHNAME" in r else DEFAULT
-            found.append(Shape(r["WIDTH"][0], r["HEIGHT"][0] // LINE, "TURNDOWN" in r, font))
+            found.append(Shape(r["WIDTH"][0], r["HEIGHT"][0] // LINE, "TURNDOWN" in r, font, (font,)))
         if len({s.wrap for s in found}) > 1:
             raise ValueError(f"{group}: some of its layouts wrap and some do not")
         width = min(s.width for s in found)
         # the default font is the wider of the two
         font = DEFAULT if any(s.font == DEFAULT for s in found) else STORY
         # a glyph that ends on the box's last pixel is already refused
-        out[group] = Shape(min(width - 1, box.width or width), min(s.lines for s in found), found[0].wrap, font)
+        out[group] = Shape(min(width - 1, box.width or width), min(s.lines for s in found), found[0].wrap, font,
+                           tuple(sorted({s.font for s in found})))
     d.close()
     return out
 
@@ -331,6 +333,10 @@ def misfits(id_, group, text):
     lines = layout(text, s)
     most = max(s.width, BOXES[group].cut)
     out = [f"{id_} {group}: {pixels(x, s.font)} px, box {most}: {x}" for x in lines if pixels(x, s.font) > most]
+    for font in s.fonts:         # drawn as a 15 px box each: a name of them overran its picture and crashed the battle
+        gone = sorted({c for x in lines for c, icon in units(x) if not icon and c not in widths(font)})
+        if gone:
+            out.append(f"{id_} {group}: {Path(font).stem} has no {''.join(gone)!r}")
     room = 3 if group == "menu.dialog" else s.lines          # three boxes of one line each
     if len(lines) > room:
         out.append(f"{id_} {group}: {len(lines)} lines, box holds {room}: {text[:60]!r}")

@@ -38,8 +38,9 @@
   movie itself for the 15 cards that have one.
 - **Battle skin** (banners, HUD, attack coins) = the player's `OPTIONSKINID` in the main game's save, not the rival's deck.
   Warp to one with cfg `{"stage":"LUA/LIMITEDCHALLENGE.LUA","game":{"OPTIONSKINID":S},"ram":{"CHALLENGESTEP":1,
-  "LIMITEDCHALLENGE2":R}}`: S = 1 standard, 3 NA, 4 SY, 5 ID, 6 RG, 7 AB, 8 KW, 9 IM, 10 FS, 11 MK, 12 MF, 13 BN (2 has no
-  file and hangs on the loading screen); R = 1-8 the rival (step 0 deals new ones).
+  "ISSUPERCHALLENGEMODE":false,"LIMITEDCHALLENGE1":..., "LIMITEDCHALLENGE8":...}}`: S = 1 standard, 3 NA, 4 SY, 5 ID, 6 RG,
+  7 AB, 8 KW, 9 IM, 10 FS, 11 MK, 12 MF, 13 BN (2 has no file and hangs on the loading screen); LIMITEDCHALLENGE2 = 1-8 the
+  rival (step 0 deals new ones). Set all eight rivals: with one missing the challenge screen stays empty for ever.
 - Never kill `warp.py` from outside (`timeout`): its emulators go on and lock the image.
 - `tools/luacalls.py` lists every `be.com(...)` call of the scripts with its arguments: which text goes to which box.
 - **Reachable battles** are `BATTLERULEMODE` 6 (challenge), 7 (super) and 8 (separate): no partner, no requests, no
@@ -49,7 +50,8 @@
 After a build, from the repo root (skill scripts through `tools/skill.py`):
 1. `tools/tour.py run --jobs 5`, `tools/tour.py jp --jobs 5`, `tools/tour.py sheets` (each different screen once -> `work/qa/tour`).
    Runs whose build, tool and steps are unchanged are skipped.
-2. `qa_gate.py init work/qa/manifest.tsv work/qa/tour --build build/wsp2_en.iso`, then
+2. `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png" --build build/wsp2_en.iso` (without `--glob` only the
+   files named `*sheet*` are taken), then
    `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts --out-dir work/qa/chunks`.
 3. `vqa.py codex work/qa/chunks/chunk_<round>_*.txt --verdicts work/qa/verdicts --brief docs/visual-qa-brief.md --glossary
    glossary.md --jp work/qa/tour_jp`. Fix every `issue`, rebuild, start again: a screen with the same pixels keeps its verdict.

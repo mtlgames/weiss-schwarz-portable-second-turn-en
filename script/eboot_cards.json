@@ -9606,7 +9606,7 @@
   {
    "id": "eb:117700",
    "jp": "Keep your dreams§どんな夢も　願っていればいつかは叶うよ",
-   "en": "Keep your dreams§Any dream will come true someday if you keep wishing",
+   "en": "Keep your dreams.§Any dream will come true someday if you keep wishing",
    "box": "card.flavor",
    "cards": "IM_SE04_25SP",
    "slot": 59
@@ -18944,7 +18944,7 @@
   {
    "id": "eb:1234f0",
    "jp": "パックマン　雪乃 涼花",
-   "en": "Pac-Man, Ryoka Yukino",
+   "en": "Pac-Man, Suzuka Yukino",
    "box": "card.name",
    "cards": "BN_WSP_013",
    "slot": 23
@@ -19180,7 +19180,7 @@
   {
    "id": "eb:1239bc",
    "jp": "ソルバルウ　天珀 翠子",
-   "en": "Solvalou, Midoriko Tenhaku",
+   "en": "Solvalou, Suiko Ameku",
    "box": "card.name",
    "cards": "BN_WSP_027",
    "slot": 23
@@ -19196,7 +19196,7 @@
   {
    "id": "eb:123a10",
    "jp": "ワギャン　夜月 アリア",
-   "en": "Wagan, Aria Yazuki",
+   "en": "Wagan, Aria Yozuki",
    "box": "card.name",
    "cards": "BN_WSP_028",
    "slot": 23

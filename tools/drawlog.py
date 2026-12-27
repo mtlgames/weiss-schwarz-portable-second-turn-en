@@ -1,62 +1,92 @@
-"""drawlog.py: which texts of script/ the game has on screen, read from its RAM (PPSSPP has no draw hooks).
+"""drawlog.py: which texts of script/ the game gives to its text boxes, caught by a breakpoint in the emulator.
 
-Every text object keeps its text as NUL-ended UTF-16 (cp932 decoded, § as a line feed; docs/re/text.md §Text objects). The
-scripts' strings are cp932, so a UTF-16 copy only exists once the game has given the text to a box.
+Every text is turned from cp932 into UTF-16 by one function of the EBOOT when a box gets it (docs/re/text.md §Text objects).
+Run stops there and keeps the string; the image and the game's timing stay as they are.
 
+    run = Run(emulator, iso, folder)     # psp.Run of the skill; run.take() = the strings drawn since the last take()
     log = Drawlog()                      # the English of script/ as the build stores it
-    ids, japanese = log.read(ram)        # ram: bytes of user RAM from an even address
+    ids, japanese = log.read(run.take())
 
-A short text ("OK") must fill a line of its box; a long one may stand between others. `japanese` holds the drawn texts with
-kana or kanji left in them. write_strings() and log lines "TEXT <hex>" are the input of the skill's textcover.py.
+A short text ("OK") must fill a line of its box; a long one may stand between others. `japanese` holds the strings with kana
+or kanji in them. write_strings() and log lines "TEXT <hex>" are the input of the skill's textcover.py.
 """
 import re
 import sys
+import threading
 import zlib
 from pathlib import Path
-
-import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import codec  # noqa: E402
 import insert  # noqa: E402
+from skill import SKILL  # noqa: E402
 
-BASE, SIZE = 0x08B00000, 4 << 20        # the heap that holds every text object (measured: 0x08B48000-0x08DE4000)
+sys.path.append(SKILL + "/scripts")
+import psp  # noqa: E402
+
+CONVERT = 0x08835D5C     # (a0 = cp932 string, a1 = where its UTF-16 goes); its one caller builds the text object
+LONGEST = 2048
+PATIENCE = 300           # seconds for one answer of the emulator: it runs at idle priority on a shared machine
+LOG_PART = 1 << 24       # bytes of the emulator's log read every second
 ICONS = "".join(bytes((0xEA, b)).decode("cp932") for b in range(0x40, 0x9F) if b != 0x7F)
 COLORS = "鹽鸛"
 EDGE = f"[\n{COLORS}{ICONS}]"
 SHORT = 12
-LOST = "\ue000"
-KANA = re.compile("[\u3041-\u3096\u30a1-\u30fa]")
-KANJI = re.compile("[\u4e00-\u9fff]")
+JAPANESE = re.compile("[\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]")
+
+
+class Run(psp.Run):
+    def __init__(self, *args, **more):
+        self.drawn, self.crash, self.over = [], "", threading.Event()       # first: a failed start calls close()
+        super().__init__(*args, **more)
+        threading.Thread(target=self.watch, args=(Path(args[2]) / "ppsspp.log",), daemon=True).start()
+        self.ws.s.settimeout(PATIENCE)
+        self.ws.call("cpu.breakpoint.add", address=CONVERT, enabled=True, log=False)
+
+    def watch(self, log):
+        """A crashed game runs on: it never answers again and fills the disk with its log. End it, and keep the line."""
+        at, rest = 0, b""
+        while not self.over.wait(1):
+            if not log.is_file():
+                continue
+            with open(log, "rb") as f:
+                f.seek(at)
+                new = f.read(LOG_PART)
+            at += len(new)
+            hit = re.search(rb"[^\n]*SIGSEGV[^\n]*", rest + new)
+            if hit:
+                self.crash = hit[0].decode("utf-8", "replace").strip()
+                self.p.kill()
+                return
+            rest = new[-200:]
+
+    def close(self):
+        self.over.set()
+        super().close()
+
+    def wait_stop(self, target):
+        super().wait_stop(target)
+        if self.ws.call("cpu.status")["pc"] == CONVERT:
+            at = self.ws.call("cpu.getReg", name="a0")["uintValue"]
+            self.drawn.append(self.ws.mem(at, LONGEST).split(b"\0")[0])
+
+    def take(self):
+        out, self.drawn = self.drawn, []
+        return out
 
 
 def number(id_):
     return zlib.crc32(id_.encode())
 
 
+def lines(raw):
+    """A cp932 string as its box shows it: § and \\n break lines."""
+    return raw.decode("cp932", "replace").replace("§", "\n").replace("\\n", "\n")
+
+
 def shown(text):
-    """A stored text as it stands in a text object."""
-    return codec.encode(text).decode("cp932").replace("§", "\n").replace("\\n", "\n")
-
-
-def runs(ram):
-    """Every NUL-ended run of two or more text characters in RAM."""
-    u = np.frombuffer(ram, "<u2")
-    ok = ((u >= 0x20) & (u < 0x7F)) | (u == 10) | ((u >= 0x2010) & (u < 0x2700)) | ((u >= 0x3000) & (u < 0x3100))
-    ok |= ((u >= 0x4E00) & (u < 0xA000)) | ((u >= 0xFF00) & (u < 0xFFF0)) | (u == 0xD7) | (u == 0xE9)
-    edge = np.flatnonzero(np.diff(np.concatenate(([0], ok.view(np.int8), [0]))))
-    start, end = edge[::2], edge[1::2]
-    keep = (end - start >= 2) & (end < len(u))
-    start, end = start[keep], end[keep]
-    keep = u[end] == 0
-    out = set()
-    for a, b in zip(start[keep], end[keep]):
-        t = u[a:b].tobytes().decode("utf-16-le")
-        latin = sum(c.isascii() for c in t)
-        if latin * 2 >= len(t) or KANA.search(t) or any(c in ICONS + COLORS for c in t):
-            # the text is drawn into a picture once and its object freed: a pointer then stands on its first two letters
-            out.add(LOST + t if a and 0x880 <= u[a - 1] < 0xA00 else t)
-    return out
+    """A text of script/ the same way."""
+    return lines(codec.encode(text))
 
 
 class Drawlog:
@@ -67,45 +97,32 @@ class Drawlog:
         for i, t in self.texts.items():
             self.by_text.setdefault(t, []).append(i)
         self.patterns = {}
-        self.tails = {}                 # first line of a text without its lost letters -> texts
-        for t in self.by_text:
-            for tail in tails(t):
-                if len(tail) >= 4:
-                    self.tails.setdefault(tail.split("\n")[0], []).append(t)
 
     def pattern(self, text):
         if text not in self.patterns:
             left, right = (EDGE, EDGE) if len(text) < SHORT else (f"(?:{EDGE}| )", f"(?:{EDGE}| )")
             # a value may follow a label ("Turn 3"), a prefix ("Temp: ") may stand before a name
-            self.patterns[text] = re.compile(f"(?:^|: |(?<={left})){re.escape(text)}(?:$| ?[0-9]+$|(?={right}))", re.M)
+            left = "" if text[0] in ICONS else f"(?:^|: |(?<={left}))"      # key hints stand in a row: icon, name, icon, name
+            self.patterns[text] = re.compile(f"{left}{re.escape(text)}(?:$| ?[0-9]+$|(?={right}))", re.M)
         return self.patterns[text]
 
-    def read(self, ram):
-        found = runs(ram)
+    def read(self, drawn):
+        found = {lines(raw) for raw in drawn}
         blob = "\0".join(found)
+
+        def there(text):
+            return text in blob and any(self.pattern(text).search(t) for t in found if text in t)
+
         ids = set()
         for text, owners in self.by_text.items():
-            if text and text in blob and any(self.pattern(text).search(t) for t in found if text in t):
+            parts = [p for p in text.split("＃") if p]      # a dialog's lines go to a box each
+            if parts and all(map(there, parts)):
                 ids.update(owners)
-        for run in found:
-            if run.startswith(LOST):
-                rest = run[len(LOST):]
-                for text in self.tails.get(rest.split("\n")[0], ()):
-                    # the first line is this text's: the whole text must be there, and nothing but more lines behind it
-                    if any(rest == tail or rest.startswith(tail + "\n") for tail in tails(text)):
-                        ids.update(self.by_text[text])
-        return ids, sorted(t.removeprefix(LOST) for t in found if is_japanese(t))
-
-
-def tails(text):
-    """What is left of a freed text, with and without a color code in front."""
-    return text[2:], text[1:]
+        return ids, sorted(t for t in found if is_japanese(t))
 
 
 def is_japanese(text):
-    """Text with Japanese to read in it: at least three kana and mostly Japanese. RAM noise rarely has that."""
-    plain = "".join(c for c in text if c not in ICONS + COLORS + LOST)
-    return len(KANA.findall(plain)) >= 3 and len(KANA.findall(plain)) + len(KANJI.findall(plain)) > len(plain) // 2
+    return bool(JAPANESE.search("".join(c for c in text if c not in ICONS + COLORS)))
 
 
 def write_strings(path, texts):

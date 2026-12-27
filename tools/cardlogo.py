@@ -27,11 +27,13 @@ ART = {"ID": ((217, 82, 248, 101), (214, 81, 251, 100)), "RG": ((216, 81, 248, 1
        "NS": ((206, 82, 242, 97), (205, 81, 244, 99)), "SY": ((235, 80, 252, 130), (236, 81, 251, 130)),
        "WM": ((205, 76, 250, 93), (207, 76, 248, 97))}
 UPRIGHT = {"SY": ((161, 30, 177, 79), (161, 31, 176, 78))}      # on the art of characters and events
-# climax cards with the logo elsewhere: its left edge, its top, its scale
-MOVED = {"KW_W11_T13": (222, 81, 0.75), "KW_W11_T14": (222, 81, 0.75), "MF_S13_023": (213, 211, 1), "MF_S13_048": (3, 195, 1),
+# cards with the logo elsewhere: its left edge, its top, its scale (`cardlogo.astray` searches for them)
+MOVED = {"SY_W08_076R": (161, 135, 1), "SY_W08_089": (161, 144, 1), "SY_WE09_19G": (161, 143, 1),
+"KW_W11_T13": (222, 81, 0.75), "KW_W11_T14": (222, 81, 0.75), "MF_S13_023": (213, 211, 1), "MF_S13_048": (3, 195, 1),
          "MF_S13_050": (213, 211, 1), "MF_S13_073": (213, 195, 1), "MF_S13_098": (3, 195, 1), "MF_S13_099": (3, 212, 1),
          "MF_S13_T14": (3, 199, 1), "NA_W12_T08": (215, 203, 1)}
-WHOLE = {"MF_S13_T14": (6, 201, 40, 213)}      # a card with another version of the logo: all of this rectangle goes
+# cards where all of a rectangle goes: another version of the logo, or a halo that shows on their art
+WHOLE = {"MF_S13_T14": (6, 201, 40, 213), "SY_W08_076R": (161, 136, 173, 181), "SY_WE09_19G": (161, 144, 173, 189)}
 TURN = {"SY": 270}              # read from top to bottom
 SAME = 12                       # pixels of a logo differ by less from card to card
 PLATE = {"CH": (151, 225, 174, 237), "EV": (151, 231, 174, 243)}        # the plate's right end
@@ -58,8 +60,26 @@ def shapes(picture, cards):
     out = {}
     for climax, table in ((True, ART), (False, UPRIGHT)):
         for logo, ((x0, y0, x1, y1), _) in table.items():
-            names = [n for n, c in cards.items() if name_of(n) == logo and (c["type"] == "CX") == climax and n not in MOVED]
+            names = [n for n, c in cards.items() if name_of(n) == logo and (c["type"] == "CX") == climax
+                     and not (climax and n in MOVED)]        # one or two among 24 characters do not touch the median
             out[logo, climax] = shape([picture(n)[y0:y1, x0:x1, :3] for n in names[::max(1, len(names) // 24)]])
+    return out
+
+
+def astray(picture, cards):
+    """[(card, x, y)]: Haruhi characters and events whose Japanese logo stands elsewhere than places() takes it from; ours
+    would go to the usual place and theirs would stay. (The logos of climax cards are too small to search for.)"""
+    (x0, y0, x1, y1), form = UPRIGHT["SY"][0], shapes(picture, cards)["SY", False]
+    names = [n for n, c in cards.items() if name_of(n) == "SY" and c["type"] != "CX"]
+    logo = np.median(np.stack([picture(n)[y0:y1, x0:x1, :3] for n in names]), 0).astype(np.uint8)
+    mask = np.repeat(cv2.erode(form, np.ones((3, 3), np.uint8))[..., None], 3, 2)
+    out = []
+    for n in names:
+        far = cv2.matchTemplate(picture(n)[:, x0 - 40:183, :3].copy(), logo, cv2.TM_SQDIFF, mask=mask)
+        y, x = np.unravel_index(np.argmin(far), far.shape)
+        want = MOVED.get(n, (x0, y0))
+        if max(abs(x + x0 - 40 - want[0]), abs(y - want[1])) > 2:
+            out.append((n, int(x) + x0 - 40, int(y)))
     return out
 
 

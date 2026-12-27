@@ -75,7 +75,7 @@ def pictures():
         named[f"LOGO {name}"] = "series logo", " ".join(r["text"] for r in design)
     for name, signs in cardart.SIGNS.items():
         named[f"SIGN {name}"] = ("hand-written signs in the art of the card, on its picture and in its climax demo",
-                                 " / ".join(t for _, texts_, *_ in signs for _, t in texts_))
+                                 " / ".join(t for _, texts_, *_ in signs for _, t, *_ in texts_))
     # Cards: always from the finished pictures, which cardart keeps by all they are drawn from, the card's text included.
     hashes = {**pixel_hashes(wanted), **draw_hashes([i for i in named if i not in wanted])}
     return {id_: (hashes[id_], hashes[id_], *names) for id_, names in named.items()}
@@ -209,7 +209,7 @@ def whole_card(before, after, demo):
     it stands at twice the size at the top of the texture."""
     import numpy as np
     from PIL import Image
-    climax = bool(before[128:, 200:, 3].any())
+    climax = bool((before[128:, 200:, :3].max(2) * (before[128:, 200:, 3] > 0)).any())   # beside a high card: clear or black
     part = (0, 0, 512, 366) if demo else (0, 73, 256, 256) if climax else (0, 0, 183, 256)
     ims = [Image.fromarray(np.ascontiguousarray(x[..., :3])).crop(part) for x in (before, after)]
     zoom = 1 if demo else 2

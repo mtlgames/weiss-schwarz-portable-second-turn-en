@@ -2200,13 +2200,13 @@
   {
    "id": "bin:battlefield:277:37",
    "jp": "はい　思い出にします",
-   "en": "Yes, put it into memory",
+   "en": "Yes, into memory",
    "box": "battlefield.277"
   },
   {
    "id": "bin:battlefield:277:38",
    "jp": "いいえ　思い出にしません",
-   "en": "No, don't put it into memory",
+   "en": "No, not into memory",
    "box": "battlefield.277"
   },
   {

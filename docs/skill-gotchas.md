@@ -53,9 +53,22 @@
   (signs in the art). Let the gate fail on such a note until the row has a ruling of its own.
 - graphics.md §Edit: show the reviewer the whole original sign: a hand-lettered small line (すずか書) was wiped with the
   large one and nobody missed it until codex saw the enlarged demo texture.
-- platform-psp.md §QA: PPSSPP has no draw hooks, but text objects stay readable in RAM: a text log from `ws.mem` reads at each
-  shot (`tools/drawlog.py`) feeds `textcover.py`. Read only the heap range that holds them: all 24 MB took 4 s a sample.
-- emulator-qa.md §Text coverage: a freed text object keeps its text but loses its first letters to a list pointer: match the
-  rest, or texts drawn once into a picture look unshown.
+- platform-psp.md §QA: PPSSPP can log drawn text for `textcover.py`: subclass `psp.Run`, set `cpu.breakpoint.add` on the
+  function that converts or draws a string, and in `wait_stop` read its register and string (`tools/drawlog.py`). About 1 ms a
+  hit, no change to the image. Find the function with a `memory.breakpoint.add` (write) on a text found in RAM.
+- emulator-qa.md §Text coverage: don't scan RAM for drawn texts at each shot: freed text objects are overwritten within a few
+  frames, so short labels in plain view looked unshown (12 of 29 prompts found).
+- emulator-qa.md §Debug tool: "ran without error" is no proof for a tour: 12 skin tours passed on one empty screen. Demand a
+  text or state that only the wanted scene has.
+- platform-psp.md §QA: `psp.Run` gives up after 30 s without an answer; emulators run at idle priority, so on a full machine
+  16 of 85 runs failed that way. `run.ws.s.settimeout(300)` after the start.
 - emulator-qa.md §Debug tool: a Lua game may give every script its own state; put a viewer into the script that waits, not into
   a helper that returns within its frame.
+- platform-psp.md §Font: a letter the font lacks is drawn as a wide placeholder; a name full of them overran the picture it is
+  drawn into and crashed the game at one of 16 opponents. The gate must ask every font a box can use, not the first one.
+- emulator-qa.md §Debug tool: a crashed PPSSPP never answers and fills the disk with its log (a tour hung for hours). Watch the
+  log for SIGSEGV and end the process (`drawlog.Run.watch`). Tour every opponent, not only every scene.
+- emulator-qa.md §Visual QA: `qa_gate.py init` takes only `*sheet*` files; single screens need `--glob "*.png"`. About 1000
+  screens were left out without a word.
+- graphics.md §Survey: art of cards needs a look at every picture for writing: a survey of the demos found 3 signs, the look at
+  1232 cards nine more. A logo "always at the same place" stood elsewhere on 3 of 60 cards; search for it (template match).

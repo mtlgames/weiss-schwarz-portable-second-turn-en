@@ -5,6 +5,7 @@ import struct
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -149,7 +150,7 @@ class Fonts(unittest.TestCase):
             self.assertEqual(bfont.load(bfont.dump(data, glyphs)), (height, glyphs))
             height2, latin = bfont.load(bfont.latin(data, face))
             self.assertEqual(height, height2)
-            condensed = {ord(kana) for kana in bfont.CONDENSED.values()} if "FONTDEFAULT" in path else set()
+            condensed = {ord(kana) for kana in bfont.CONDENSED.values()}
             ours = {*bfont.LATIN, *bfont.ALIASES, *condensed}
             self.assertFalse({*bfont.ALIASES, *condensed} & set(glyphs))
             self.assertFalse(condensed & set(bfont.ALIASES))
@@ -177,6 +178,17 @@ class Boxes(unittest.TestCase):
         text = textboxes.filled_wrapping("x", shape, shape.lines)
         self.assertFalse(textboxes.misfits("id", "card.rules", text))
         self.assertTrue(textboxes.misfits("id", "card.rules", text + " more words" * 12))
+
+    def test_a_letter_missing_from_any_font_of_its_boxes_is_refused(self):
+        """Missing letters are drawn as 15 px boxes: a deck name of them overran its picture and crashed the battle."""
+        name = bfont.condense("Gemcraft, Iron Heroic Spirit")
+        self.assertEqual(len(textboxes.shapes()["deck.name"].fonts), 2)
+        self.assertFalse(textboxes.misfits("id", "deck.name", name))
+        real = textboxes.widths
+        with mock.patch.object(textboxes, "widths", lambda font: {
+                c: w for c, w in real(font).items()
+                if font == textboxes.DEFAULT or c not in bfont.CONDENSED.values()}):
+            self.assertIn("FONTSTORY2 has no", textboxes.misfits("id", "deck.name", name)[0])
 
 
 if __name__ == "__main__":

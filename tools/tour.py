@@ -48,7 +48,8 @@ HELP = COMPONENTS + "HELPWINDOW.LUA"
 READY = "LUA/BATTLEFIELD/BATTLEPHASE/PHASE0READY.LUA"
 DONE = "Every demo of this tour has played."
 HOLD = 30               # game frames a viewer page stays
-CARDS_A_RUN, CARDS_A_SHEET, DEMOS_A_RUN = 154, 6, 26
+CARDS_A_RUN, SHOTS_A_SHEET, DEMOS_A_RUN = 154, 6, 26
+SETTLE = 4               # frames from a text's drawing until it is surely on the screen
 MOVING = 18              # the same for played battles and demos, where cards and cameras always move
 SKINS = (1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13)
 CARD_INDEX = 0x148950    # 1564 halfwords: card number -> record of the card table, -1 for a number without a card
@@ -107,13 +108,17 @@ def tours():
 
     def on_pages(scene, what, script, trigger, pages):
         """The viewer starts within the scene's last wait. Its frames are the game's: two of the screen each."""
-        return on(scene, what, f"{(2 * HOLD + 4) * len(pages) + 200} -", every=30, early=600,
+        return on(scene, what, f"{(2 * HOLD + 4) * len(pages) + 200} -", every=30, early=1200,
                   cfg=viewer(script, trigger, pages))
 
     out["rivals_separate"] = on("separate_select", "all 16 rivals of Single Battle",
                                 repeat("8 rtrigger;150 -;8 down;150 -", 8))      # two to a row
     out["holders_all"] = on("deckedit_holder", "every deck holder with its text", repeat("8 down;60 -", 38))
-    out["search_all"] = on("deckedit_search", "every tab of the search panel", repeat("8 rtrigger;150 -", 8))
+    out["search_all"] = on("deckedit_search", "every tab of the search panel", repeat("8 rtrigger;150 -", 10))
+    tick = "10 circle;60 -;8 rtrigger;100 -"        # the list of what was searched has 7 rows, then "... and more"
+    out["search_found"] = on("deckedit_search", "a search by something of every tab", repeat(tick, 11) + ";10 select;900 -")
+    out["search_found_late"] = on("deckedit_search", "a search by something of the last tabs",
+                                  repeat("8 rtrigger;100 -", 5) + ";" + repeat(tick, 6) + ";10 select;900 -")
     out["config_all"] = on("battle_config", "every row of the battle options", repeat("8 down;60 -;8 right;60 -", 6))
     most = {"game": {f"LIMITEDWINCOUNT{c}": 999 for c in warp.CHARAS}}       # the game stops counting there
     out["stress_wins"] = on("separate_select", "999 wins against every rival", repeat("8 up;150 -", 3), cfg=most)
@@ -138,7 +143,8 @@ def tours():
     climax = [name for name, cx, _ in textboxes.card_texts(textboxes.memory(), insert.load(), "jp") if cx]
     films = [name for name in climax if name in pmf.MOVIES.values()]
     stills = [name for name in climax if name not in films]
-    for kind, all_, size, frames in (("demos", stills, DEMOS_A_RUN, 520), ("movies", films, 5, 1900)):
+    # frames: more than they need; a run ends at DONE
+    for kind, all_, size, frames in (("demos", stills, DEMOS_A_RUN, 640), ("movies", films, 5, 1900)):
         for n in range(0, len(all_), size):
             part = all_[n:n + size]
             demos = viewer(READY, ["LUA2", "DOFILE", HELP], [])
@@ -151,11 +157,16 @@ def tours():
         out[f"cards_{n // CARDS_A_RUN + 1}"] = on(
             "deckedit_card", f"the card window of cards {part[0]}-{part[-1]}", repeat("6 triangle;44 -;6 triangle;84 -", len(part) - 1),
             cfg={"cards": part}, every=0)
-    for n, skin in enumerate(SKINS):
-        out[f"skin_{skin}"] = on("battle_clock", f"the first turns in battle skin {skin}",
-                                 "10 square;600 -;10 circle;200 -;10 circle;300 -;10 up;320 -;10 square;300 -;10 circle;900 -", every=60, cfg={
-                                     "stage": "LUA/LIMITEDCHALLENGE.LUA", "game": {"OPTIONSKINID": skin},
-                                     "ram": {"CHALLENGESTEP": 1, "LIMITEDCHALLENGE2": n % 8 + 1, "ISSUPERCHALLENGEMODE": n >= 8}})
+    # every battle skin and every rival, eight as such and eight in the harder mode: a rival's deck name once crashed the game
+    for n in range(16):
+        skin = SKINS[n % len(SKINS)]
+        out[f"skin_{skin}" + ("_again" if n >= len(SKINS) else "")] = on(
+            "battle_clock", f"the first turns in battle skin {skin} against rival {n % 8 + 1}",
+            "10 square;600 -;10 circle;200 -;10 circle;300 -;10 up;320 -;10 square;300 -;10 circle;900 -", every=60, cfg={
+                "stage": "LUA/LIMITEDCHALLENGE.LUA", "game": {"OPTIONSKINID": skin},
+                # all eight opponents: with one alone the screen waits for ever
+                "ram": {"CHALLENGESTEP": 1, "ISSUPERCHALLENGEMODE": n >= 8,
+                        **{f"LIMITEDCHALLENGE{k}": (n + k - 2) % 8 + 1 for k in range(1, 9)}}})
     # Whole battles, any key at every stop: circle plays and attacks, square ends a phase.
     fight = repeat("6 circle;40 -;6 circle;40 -;6 square;50 -", 300)
     out["battle_full"] = on("battle_mulligan", "a battle played to its end", fight, every=0)
@@ -183,9 +194,11 @@ def stops(steps, every):
 def play(images, name, tour, out, log):
     """Play one tour; keep every screen unlike the ones kept before, and the ids of the texts on it."""
     _, cfg, steps, every, before = tour
+    if name.startswith(("demos_", "movies_")):
+        steps += ";9000 -"              # some demos are longer; the run ends at DONE
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
-    run = psp.Run(psp.find_emu(None), str(images.get(cfg)), str(out / "emu"))
+    run = drawlog.Run(psp.find_emu(None), str(images.get(cfg)), str(out / "emu"))
     kept, frames, seen, japanese, last = [], {}, set(), set(), b""
     boot = psp.parse_route(warp.BOOT.read_text(encoding="utf-8"))
     offset = sum(n for n, _ in boot) - 1 + before
@@ -193,31 +206,51 @@ def play(images, name, tour, out, log):
     if name.startswith(("battle_full", "skin_", "demos_", "movies_")):
         limit = MOVING
     elif name in ("config_all", "search_all"):
-        limit = 0.3                     # small panels and marks
-    end = DONE[2:].encode("utf-16-le") if name.startswith(("demos_", "movies_")) else None
+        limit = 0                       # small panels and marks: keep every stop
+    drawn, done = [], False
+
+    def read(strings):
+        ids, jp = log.read(strings)
+        japanese.update(t for t in jp if t.strip(drawlog.COLORS) != HIDDEN)
+        strings.clear()
+        return ids
+
     try:
         for frame, keys, sample in stops(boot + psp.parse_route(steps), every):
+            run.run_to(max(frame - SETTLE, 0))
+            drawn += run.take()                 # what comes later may not be on the screen yet: it counts for the next shot
             run.run_to(frame)
-            shot = Path(run.shot("now.png")) if sample and frame >= offset else None
+            if frame < offset:                  # the scene's own run shows these
+                sample = False
+                if drawn:
+                    seen |= read(drawn)
+            shot = Path(run.shot("now.png")) if sample else None
             if shot and shot.read_bytes() != last:
                 last = shot.read_bytes()
-                ram = bytes(run.ws.mem(drawlog.BASE, drawlog.SIZE))
-                if end and end in ram:
-                    end = None
+                if DONE.encode() in drawn:
+                    done = True
                     break
-                ids, jp = log.read(ram)
-                japanese.update(t for t in jp if not HIDDEN.endswith(t))
+                new = read(drawn) - seen
                 small = thumbnail(shot)
-                if ids - seen or all(abs(small - k).mean() > limit for k in kept):
+                if new or all(abs(small - k).mean() > limit for k in kept):
                     kept.append(small)
                     shot.replace(out / f"f{frame:06}.png")
-                    frames[frame] = sorted(ids - seen)
-                seen |= ids
+                    frames[frame] = sorted(new)
+                seen |= new
             run.press(keys)
-        if end:
+        seen |= read(drawn + run.take())
+        if name.startswith(("demos_", "movies_")) and not done:
             raise RuntimeError("not every demo played: more frames")
+        if name.startswith(("skin_", "battle_full")) and not seen & log.battle:
+            raise RuntimeError("the battle never began: no prompt was shown")
+    except Exception as e:
+        if run.crash:
+            raise RuntimeError(f"the game crashed: {run.crash}") from e
+        raise
     finally:
         run.close()
+        if (out / "emu/ppsspp.log").is_file():
+            shutil.copyfile(out / "emu/ppsspp.log", out / "ppsspp.log")
         (out / "japanese.txt").write_text("\n".join(sorted(japanese)), encoding="utf-8")
         shutil.rmtree(out / "emu", ignore_errors=True)
     (out / "log.txt").write_text("".join(f"TEXT {drawlog.number(i):x}\n" for i in sorted(seen)), encoding="utf-8")
@@ -232,6 +265,7 @@ def shoot(images, name, tour, out, frames):
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
     run = psp.Run(psp.find_emu(None), str(images.get(cfg)), str(out / "emu"))
+    run.ws.s.settimeout(drawlog.PATIENCE)
     try:
         route = stops(psp.parse_route(warp.BOOT.read_text(encoding="utf-8")) + psp.parse_route(steps), 0)
         for frame, keys in sorted([(f, k) for f, k, _ in route] + [(f, None) for f in frames], key=lambda x: (x[0], x[1] is not None)):
@@ -329,12 +363,14 @@ def cmd_run(a, jp=False):
     if unknown:
         raise SystemExit(f"no such tour: {', '.join(unknown)}")
     names = a.name or list(everything)
-    if jp:       # viewers and played battles have no twin: their hooks show the texts of our build, their draws drift
-        names = [n for n in names if everything[n][0] == "scene" or n.endswith("_all") or n.startswith("rivals")]
+    if jp:       # viewers and whole battles have no twin: their hooks show the texts of our build, their draws drift
+        names = [n for n in names if everything[n][0] == "scene" or n.endswith("_all") or n.startswith(
+            ("rivals", "skin_", "search_found"))]
     keys = run_keys(base, {n: everything[n] for n in names}, jp)
     if not a.name:
         names = [n for n in names if stamp(folder / n) != keys[n]]
     log = drawlog.Drawlog()
+    log.battle = {i for i, group, _, _ in textboxes.rows(insert.load()) if group == "battle.prompt"}
     drawlog.write_strings(STRINGS, log.texts)
     warp.WORK = QA / ("images_jp" if jp else "images")
 
@@ -365,12 +401,14 @@ def cmd_run(a, jp=False):
 
 
 def cmd_sheets(_):
-    """work/qa/tour/<run>/f<frame>.png: each different screen of all runs once; cards go six to a sheet."""
+    """work/qa/tour/<run>/f<frame>.png: each different screen of all runs once. Cards and demos go six to a sheet, in full
+    size."""
+    import numpy as np
     from PIL import Image
     target, twins = QA / "tour", QA / "tour_jp"
     for folder in (target, twins):
         shutil.rmtree(folder, ignore_errors=True)
-    kept, seen, count, cards = [], set(), 0, []
+    screens, groups = [], {"cards": []}
     for name in tours():
         run = QA / "runs" / name
         if not (run / "frames.json").is_file():
@@ -379,31 +417,44 @@ def cmd_sheets(_):
         new = json.loads((run / "frames.json").read_text(encoding="utf-8"))
         shots = [run / f"f{int(frame):06}.png" for frame in new]
         if name.startswith("cards_"):
-            cards += shots
-            continue
-        for shot, ids in zip(shots, new.values()):
-            small = thumbnail(shot)
+            groups["cards"] += shots
+        else:
+            screens += [(name, shot, set(ids)) for shot, ids in zip(shots, new.values())]
+    seen, count = set(), 0
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        thumbs = list(pool.map(thumbnail, [shot for _, shot, _ in screens]))
+        kept = np.zeros((len(screens), 45, 80), dtype="int16")
+        for (name, shot, ids), small in zip(screens, thumbs):
             if small.max() < 48:            # the middle of a fade
                 continue
-            if set(ids) <= seen and any(abs(small - k).mean() <= 0.6 for k in kept):
+            if ids <= seen and (abs(kept[:count] - small).mean(axis=(1, 2)) <= 0.6).any():
                 continue
-            kept.append(small)
-            seen.update(ids)
+            kept[count] = small
+            seen |= ids
             count += 1
+            if name.startswith(("demos_", "movies_")):
+                groups.setdefault(name, []).append(shot)
+                continue
             (target / name).mkdir(parents=True, exist_ok=True)
             shutil.copyfile(shot, target / name / shot.name)
             twin = QA / "runs_jp" / name / shot.name
             if twin.is_file():
                 (twins / name).mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(twin, twins / name / shot.name)
-    (target / "cards").mkdir(parents=True, exist_ok=True)
-    for n in range(0, len(cards), CARDS_A_SHEET):
+
+    def six(folder, n):
         sheet = Image.new("RGB", (964, 3 * 276), (64, 0, 64))
-        for k, shot in enumerate(cards[n:n + CARDS_A_SHEET]):
+        for k, shot in enumerate(groups[folder][n:n + SHOTS_A_SHEET]):
             with Image.open(shot) as im:
                 sheet.paste(im.convert("RGB"), (k % 2 * 484, k // 2 * 276))
-        sheet.save(target / "cards" / f"sheet_{n // CARDS_A_SHEET + 1:03}.png")
-    print(f"{count} screens, {len(cards)} card windows")
+        sheet.save(target / folder / f"sheet_{n // SHOTS_A_SHEET + 1:03}.png")
+
+    jobs = [(folder, n) for folder, shots in groups.items() for n in range(0, len(shots), SHOTS_A_SHEET)]
+    for folder in groups:
+        (target / folder).mkdir(parents=True, exist_ok=True)
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda job: six(*job), jobs))
+    print(f"{count} screens, {len(groups['cards'])} card windows")
     return 0
 
 

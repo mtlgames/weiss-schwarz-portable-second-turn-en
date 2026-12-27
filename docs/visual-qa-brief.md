@@ -32,12 +32,18 @@ Not bugs, `ok`:
 - text drawn into miniatures (cards in the hand, on the field, in deck lists; the little 3D deck holders) is too small to read,
   in the original too;
 - the series logos that were in Latin letters have a reading of 1-2 px below them, not legible;
-- the mascot Shiyoko's card logo stays Japanese (she has no English name logo); song lyrics inside a movie stay Japanese;
+- the mascot Shiyoko's card logo stays Japanese (she has no English name logo); song lyrics and a banner inside the anime
+  footage of a movie stay Japanese; so do copyright lines at the lower edge of cards, demos and movies, the calligraphy on the
+  wall of "Demon Drill Instructor Saber" and half a price tag on a Haruhi card (no word can be read on them);
+- English that the Japanese game has itself: "I believe a master", "Mr.GIL!!", "Heh.Heh.Heh"; "Zentran" is a Macross word;
 - buttons inside text are icons (circle, cross, square, triangle, L, R, START, SELECT); rules text holds small ability icons;
 - the console's own windows (save, load, message) follow the console; their list shows the game's name and details;
 - a viewer shows texts in the wrong place on purpose: a battle prompt that does not match the moment, or a deck name in the
   pause menu that no player would have, is `ok` as long as it is drawn well and reads as good English;
 - empty deck lists, "----" and 0 on the result screen: the test skipped the battle.
+
+Demo sheets (`demos_.../sheet_...`, `movies_.../sheet_...`) show six moments of climax animations: the card turns, grows, fades and
+leaves the screen, so a card cut by the edge of its picture or half faded is `ok`.
 
 Card sheets (`cards/sheet_...`) show the card window six times: name, number, power, traits, the flavour line and the rules, with
 the card picture on its left, which repeats them in small print. Check that the window's texts are whole, inside their boxes and

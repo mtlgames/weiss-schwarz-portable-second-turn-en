@@ -25,7 +25,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 import brp
 import cardlogo
@@ -50,11 +50,15 @@ LAYOUT = {"CH": CH, "EV": EV, "CX": CX}
 LINE = 5.8          # height of a Japanese rules line
 FLAVOUR = 8.4       # and of a flavour line
 FULL, STRIP = (2.0, 1, -144), (1.88, 15.6, -367.6)       # climax demos: scale, x and y shift against the L picture
+# cards whose Japanese flavour line stands elsewhere: its middle, its room, and how far its letters rise above the usual
+LINES = {"SY_WE09_21": (212, 84, 0), "NS_W04_094": (91, 158, 3)}
+LOW = {"NS_W04_048": 253}       # the card whose rules box ends lower than all others
 ODD = {"SY_W08_075:B31A0": (1.92, -5, -357)}
 
 BODY, SPARE = "RobotoCondensed-wght.ttf", "MPLUS1p-Medium.ttf"
 ICONS = {"ea40": "AUTO", "ea41": "CONT", "ea42": "ACT"}  # as on the English cards; the others are the game's icons
 TOKEN = re.compile(r"\[(ea[0-9a-f]{2})\]")
+HEART = re.compile(r"\[ea(4f|5e|68)\]")         # hearts on the printed cards; the game's icon sheet has nothing there
 
 
 @lru_cache(None)
@@ -385,8 +389,13 @@ def paint(c, card, plates, icons, place=None, only=None):
     elif only == "rules":
         card = {**card, "name": "", "jp_flavour": ""}
     x0, x1, bottom = place["rules"]
+    if "low" in card:
+        bottom = card["low"]
+        place = {**place, "rules": (x0, x1, bottom)}
     top = old_top(c, place, card["jp_rules"])
     middle, room, base = place["flavour"]
+    middle, room, higher = card.get("line", (middle, room, 0))
+    place = {**place, "flavour": (middle, room, base)}
     old = card["jp_flavour"].strip("\u3000 §")
     n = card["jp_flavour"].count("§") + 1 if old else 0
     if n:
@@ -394,7 +403,7 @@ def paint(c, card, plates, icons, place=None, only=None):
         for i, line in enumerate(card["jp_flavour"].split("§")[::-1]):
             whole = len(card["jp_flavour"]) <= 28       # a break the picture may not have
             half = min(sum(1.9 if x.isascii() else 3.4 for x in (old if whole else line)) + 5, room / 2 + 10)
-            erase(c, middle - half, low - FLAVOUR * (i + 1) - 2, middle + half, low - FLAVOUR * i, False)
+            erase(c, middle - half, low - FLAVOUR * (i + 1) - 2 - higher, middle + half, low - FLAVOUR * i, False)
     if card["jp_rules"]:
         erase(c, x0, top, x1, bottom, True)
         top = draw_rules(c, place, card["rules"], top, icons)
@@ -424,7 +433,7 @@ def paint(c, card, plates, icons, place=None, only=None):
 
 # Hand-written signs (docs/decisions.md D18), {card: [(what the Japanese is taken from, [(box, English)], ink, chalk)]}.
 # That is a rectangle on white paper, or a polygon where characters stand close: ink is what is darker than the paper,
-# chalk what is lighter than the board.
+# chalk what is lighter than the board; or (dark, light or red, polygon) for strokes on a drawn background.
 SIGNS = {
     "MK_S11_104": [([(22, 198, 98, 231.5), (98, 198, 235, 230.4)],
                     [((25, 203, 56, 226), "Yay!"), ((69, 202, 234, 226), "Milky Holmes Assembles!")], (40, 56, 56), False)],
@@ -445,6 +454,52 @@ SIGNS = {
          (70, 70, 74), False),
         ([[(251, 179), (254.3, 177.5), (254.3, 191.5),(249.2, 188.5), (249.2, 182.5)]],
          [((249.5, 180, 255, 189.5), "K")], (70, 70, 74), False)],
+    # 団長 on Haruhi's desk sign
+    "SY_W08_010": [([("light", [(74.5, 126), (80.5, 126), (80.5, 141), (78.8, 150), (67.5, 148), (70, 138)])],
+                    [((64.5, 134.5, 86.5, 142.5), "Chief", 101)], (225, 225, 222), False)],
+    # 角川書店; the apron's fold runs through it
+    "SY_W08_015": [([("dark", [(61.5, 160.5), (72, 160.5), (74, 168), (82, 168), (100, 164.5), (108, 166), (108, 185.5),
+                               (77, 185.5), (72, 178), (61.5, 176)])],
+                    [((63, 165.5, 107, 175.5), "Kadokawa"), ((72, 175, 101, 184.5), "Shoten")], (22, 28, 58), False)],
+    # 超編集長 on the armband
+    "SY_W08_058": [([[(31, 139), (45, 131), (58, 130), (65, 136), (68, 149.5), (62, 146.5), (52, 145.8), (43, 148.5),
+                      (31, 154)]],
+                    [((31.5, 135, 66, 143), "Ultra Editor", -10), ((36, 141.5, 61, 149), "in-Chief", -10)],
+                    (30, 8, 8), False)],
+    # 萌え…, 寝… on a board that leaves the picture
+    "SY_W08_089": [([[(147.4, 36.5), (181.5, 43.3), (181.5, 118.5), (132.5, 100.5)]],
+                    [((144, 57, 178, 81), "Moe", 12), ((146, 85, 181, 105), "Sleep", 12)], (14, 14, 14), False)],
+    # みくるの冒険 on the magazine
+    "SY_W08_090": [([("red", [(78, 141.5), (100, 140.5), (138.5, 139.8), (138, 150.6), (114, 150.6), (100, 151.5),
+                              (90, 153), (78, 153.5)], 17, True)],
+                    [((80, 141, 138, 151), "Mikuru's Adventure", -3)], (232, 74, 158), False)],
+    # 午後七時 / 光陽園前公園にて
+    "SY_W08_095": [([("dark", [(54, 26), (72, 26), (82, 98), (63, 98), (56, 70)]),
+                     ("dark", [(29, 48), (45, 48), (52, 92), (56, 122), (62, 160), (66, 193), (48, 193), (44, 158),
+                               (38, 122), (30, 75)])],
+                    [((36, 55, 102, 71), "7:00 p.m.", 80), ((-16, 105, 112, 121), "Koyoen Station Park", 80)],
+                    (62, 50, 54), False)],
+    # 凛 and 士郎 on scrolls
+    "FS_S03_087": [([("dark", [(9.2, 107), (22, 107), (22, 123), (9.2, 123)], 9, True),
+                     ("dark", [(37, 103), (49.8, 103), (49.8, 129.5), (37, 129.5)], 9, True)],
+                    [((9.5, 107, 22, 122), "Rin"), ((29, 112, 58, 121), "Shirou", 90)], (34, 42, 40), False)],
+    # はははははは between two strings
+    "MK_S11_096": [([("dark", [(2.3, 61), (10, 65.5), (20, 71), (20, 92), (12, 91), (2.3, 85)], 9, True),
+                     ("dark", [(22.5, 74.5), (41.5, 74.5), (42, 98), (32.2, 98), (28.5, 88), (25.5, 84), (22.5, 84)], 9, True),
+                     ("dark", [(44, 74), (54, 69), (61.5, 68.5), (61.5, 84), (57.5, 93), (50, 96), (44, 94)], 9, True),
+                     ("dark", [(113, 69.5), (126.5, 69.5), (126.5, 75), (120, 76), (113, 73)], 9, True),
+                     ("dark", [(128, 57.5), (148, 59.5), (148, 82), (128, 80)]),
+                     ("dark", [(149, 61), (168, 61), (168.5, 84), (149, 84)]),
+                     ("dark", [(170, 62.5), (180, 62.5), (180, 85), (170, 85)], 9, True)],
+                    [((3, 69, 21, 87), "Ha", 20), ((24, 74.5, 43, 93), "Ha"), ((44, 73, 62, 90), "Ha", -14),
+                     ((128.5, 61, 147, 79), "Ha", 8), ((150, 64, 168, 82), "Ha", 4), ((170.5, 66, 181, 81), "H")],
+                    (22, 20, 34), False)],
+    # 開運 on a votive tablet, 神 on the box behind it
+    "MF_S13_106": [([("red", [(131.5, 11), (151, 13.5), (151, 33.5), (131.5, 30.5)], 9, True),
+                     ("red", [(156, 15), (176, 15), (176, 39.5), (156, 34)], 9, True)],
+                    [((130, 25, 176, 36), "Good Luck", 9)], (186, 28, 44), False),
+                   ([("dark", [(108.5, 5), (123, 7), (123, 18), (117, 22), (112, 20)])],
+                    [((108.5, 7, 122, 18.5), "God", 8)], (36, 10, 10), False)],
 }
 MARKER = "Fredoka-wght.ttf"
 
@@ -477,18 +532,69 @@ def wipe_polygon(c, points, chalk):
     c.a[..., :3] = np.where(written[..., None] > 0, np.clip(np.rint(ground), 0, 255), c.a[..., :3]).astype(np.uint8)
 
 
+def wipe_strokes(c, kind, points, wide=9, flat=False):
+    """Thin strokes on a drawn background: what is darker, lighter or redder than all around it, up to wide pixels.
+    flat: they give way to the mean colour of the polygon near them, else to what touches them."""
+    rows, cols = c.box(min(x for x, _ in points) - 8, min(y for _, y in points) - 8,
+                       max(x for x, _ in points) + 8, max(y for _, y in points) + 8)
+    near = c.a[rows, cols]
+    rgb = near[..., :3].copy()
+    grey = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    if kind == "light":
+        grey = 255 - grey
+    elif kind == "red":
+        grey = np.clip(255 + rgb[..., 1].astype(int) - rgb[..., 0], 0, 255).astype(np.uint8)
+    k = round(wide * c.s) | 1
+    written = cv2.morphologyEx(grey, cv2.MORPH_BLACKHAT, cv2.getStructuringElement(cv2.MORPH_RECT, (k, k))) > 24
+    inside = np.zeros(grey.shape, np.uint8)
+    cv2.fillPoly(inside, [np.int32([(round(c.s * x + c.dx) - cols.start, round(c.s * y + c.dy) - rows.start)
+                                    for x, y in points])], 1)
+    k = 2 * round(c.s) + 1
+    mask = cv2.dilate(written.astype(np.uint8) & inside, np.ones((k, k), np.uint8)) & inside
+    new = cv2.inpaint(rgb, mask, 3, cv2.INPAINT_TELEA)
+    if flat:
+        bare, size = (inside & (1 - mask)).astype(np.float32), ((0, 0), 3 * c.s)
+        new = cv2.GaussianBlur(rgb.astype(np.float32) * bare[..., None], *size)
+        new = np.clip(np.rint(new / np.maximum(cv2.GaussianBlur(bare, *size), 1e-4)[..., None]), 0, 255).astype(np.uint8)
+    near[..., :3] = np.where(mask[..., None] > 0, new, rgb)
+
+
 def sign(c, card):
     """The English of the signs in the art."""
     for gone, texts, ink, chalk in card.get("sign", ()):
         for place in gone:
-            wipe_polygon(c, place, chalk) if isinstance(place, list) else wipe_paper(c, *place)
+            if isinstance(place, list):
+                wipe_polygon(c, place, chalk)
+            elif isinstance(place[0], str):
+                wipe_strokes(c, *place)
+            else:
+                wipe_paper(c, *place)
         write_sign(c, texts, ink, chalk)
 
 
 def write_sign(c, texts, ink, chalk):
-    """Letters that dance a little like the original's; large ones in chalk are outlines, shaded inside."""
+    """Letters that dance a little like the original's; large ones in chalk are outlines, shaded inside. A third item of
+    a text turns it round the middle of its box, clockwise in degrees."""
+    turned = [t for t in texts if len(t) == 3]
+    texts = [t for t in texts if len(t) == 2]
     k, m = c.s * FINE, c.mask()
-    weight = 600 if chalk else 420
+    high, wide = c.a.shape[:2]
+    for (x0, y0, x1, y1), text, angle in turned:            # written and turned in the middle, where nothing is cut off
+        right, down = (wide / 2 - c.dx) / c.s - (x0 + x1) / 2, (high / 2 - c.dy) / c.s - (y0 + y1) / 2
+        level = letters(c, c.mask(), [((x0 + right, y0 + down, x1 + right, y1 + down), text)], 420)[0]
+        level = level.rotate(-angle, Image.BICUBIC)
+        m = ImageChops.lighter(m, ImageChops.offset(level, round(-right * k), round(-down * k)))
+    m, size = letters(c, m, texts, 600 if chalk else 420)
+    if chalk and size > 12:
+        solid, r = np.asarray(m), 2 * round(0.55 * k) + 1
+        core = cv2.erode(solid, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (r, r)))
+        m = Image.fromarray(np.where(core > 0, solid * 0.5, solid * 0.85).astype(np.uint8))
+    c.lay(m, ink, 1.1)
+
+
+def letters(c, m, texts, weight):
+    """(the mask with the texts in it, the size of the last one)."""
+    k, size = c.s * FINE, 0
     for (x0, y0, x1, y1), text in texts:
         font = ImageFont.truetype(str(ROOT / "fonts" / MARKER), 200)
         font.set_variation_by_axes([weight, 100])
@@ -507,11 +613,7 @@ def write_sign(c, texts, ink, chalk):
                 m.paste(255, (round(middle + c.dx * FINE - tile.width / 2), round(line * k + c.dy * FINE - tile.height / 2)),
                         tile)
             at += font.getlength(letter)
-        if chalk and size > 12:
-            solid, r = np.asarray(m), 2 * round(0.55 * k) + 1
-            core = cv2.erode(solid, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (r, r)))
-            m = Image.fromarray(np.where(core > 0, solid * 0.5, solid * 0.85).astype(np.uint8))
-    c.lay(m, ink, 1.1)
+    return m, size
 
 
 # ---- the game's data
@@ -538,14 +640,17 @@ def load(d):
         def english(i):
             e = text.get(f"eb:{field[i]:x}") if i in field else None
             t = (e["en"] or e["jp"]) if e else raw(i)
-            t = re.sub(r"\[ea(4f|68)\]", "♥", t).replace("--", "—").replace("β", "ß")     # hearts the game has no icon for
+            t = HEART.sub("♥", t).replace("--", "—").replace("β", "ß")
             return unicodedata.normalize("NFKC", t).strip()
+
+        def rule(n):
+            return HEART.sub("♥", rules[n]["en"])
         numbers = [n for n in struct.unpack_from("<4h", elf.data, elf.offset(at) + 0x2C) if n > 0]
         traits = [english(i) for i in (6, 7) if raw(i)]
         slots = traits if len(traits) == 2 else ["", *traits] if traits else ["", ""]      # a lone trait stands right
         out[raw(0)] = {
             "type": raw(4), "colour": raw(5), "name": english(2), "slots": slots, "flavour": english(8),
-            "jp_flavour": raw(8), "rules": [rules[n]["en"] for n in numbers if n in rules],
+            "jp_flavour": raw(8), "rules": [rule(n) for n in numbers if n in rules],
             "jp_rules": [rules[n]["jp"] for n in numbers if n in rules]}
     return out
 
@@ -560,7 +665,8 @@ def with_logos(d, cards):
     def picture(name):
         return upright(gimw.read(d.read(path_of(name, "L")))[1], cards[name])
     logos = cardlogo.places(picture, cards)
-    return {n: {**c, **({"logo": logos[n]} if n in logos else {}), **({"sign": SIGNS[n]} if n in SIGNS else {})}
+    return {n: {**c, **({"logo": logos[n]} if n in logos else {}), **({"sign": SIGNS[n]} if n in SIGNS else {}),
+                **({"line": LINES[n]} if n in LINES else {}), **({"low": LOW[n]} if n in LOW else {})}
             for n, c in cards.items()}
 
 
@@ -706,6 +812,11 @@ def check():
     problems += [f"{n}: a card picture that is neither in the card database nor in UNUSED"
                  for n in sorted(pictures(d, cards) - set(cards) - UNUSED)]
     problems += [f"{n}: in UNUSED, but the game knows the card" for n in sorted(UNUSED & set(cards))]
+
+    @lru_cache(None)
+    def picture(name):
+        return upright(gimw.read(d.read(path_of(name, "L")))[1], cards[name])
+    problems += [f"{n}: its Japanese logo stands at {x}, {y}: cardlogo.MOVED" for n, x, y in cardlogo.astray(picture, cards)]
     for name, card in cards.items():
         place = LAYOUT[card["type"]]
         size, _, lines = fit_rules(card["rules"], place)

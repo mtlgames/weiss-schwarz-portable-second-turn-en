@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phases 0-7 done 2026-12-27; `docs/polish.md` is fully ticked.
+- **Phase:** 8. QA in the emulator: in progress. Phases 0-7 done 2026-12-27; `docs/polish.md` is fully ticked.
 - **Done:** all text a player of this disc can reach is in English. 5166 entries were checked: 4675 have English, 4011
   different pairs, all reviewed by codex (`tools/review.py`); of the 491 without, 476 are out of scope (D10) and 15 have no
   Japanese to translate.
@@ -22,13 +22,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Left from the phase 7 reviews (minor, not fixed):** `bin:deckselect:300:46` "Temp: " is stored 2 px wider than its
   39 px budget (the combination fits the 159 px box); the honorific lint is not configured (D1); no test covers branches
   into the overwritten ability code (`0x1BE18`, bypassed by the new jump at `0x1BDE8`).
-- **Next (phase 8):** record new proof thumbnails for the scenes from the English build (`warp.py regen --update`; the
-  phase 2 check compares with a loose tolerance and still passes), then tour every scene and have the visual-QA verdicts
-  written by codex (`$SKILL/scripts/vqa.py` or `review_agent.py`), and set phase 8's `check` in `docs/status.json` to
-  this repo's `qa_gate.py` command.
-- **For phase 8 (not seen in the emulator yet):** a battle played to its end, with level-up, refresh, a climax demo and a
-  climax movie; the data install screen; the deck editor's search panel with every tab. How to warp to a battle with any
-  skin and rival: docs/re/scripts.md.
+- **Phase 8 so far:** `tools/tour.py` plays every scene, all 1232 card windows, every climax demo and movie, every prompt,
+  question and deck name, the 12 skins, whole battles and the data install screen, and logs the texts shown
+  (`tools/drawlog.py`). Codex reviewed the first 195 screens: 8 real faults, all fixed (a question cut by its window, color
+  names cut in the search panel, shortened series names, a logo off the screen edge, search titles on the panel's edge, ...).
+- **Next (phase 8):** the steps of docs/re/scripts.md §Visual QA until the check in `docs/status.json` exits 0. The tour
+  takes 1-2 hours when other projects use the emulator slots; `tour.py run` goes on where it stopped.
 - **Tight boxes:** traits 88 px (five use condensed letters, as do some names: `cardlint.CONDENSED`, D15), battle key labels 80 px beside their icon, card names
   213 px in the battle side panel (D11: longer names are only cut there), deck names 159 px.
 - **Open bugs:** none.

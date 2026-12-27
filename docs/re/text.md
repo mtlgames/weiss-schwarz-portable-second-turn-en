@@ -51,8 +51,12 @@ All game text is Shift-JIS (cp932). No pointer tables to patch in data files: bo
   half-width kana slot of the font that is drawn as the same Latin letter (`bfont.TWINS`, `cardlint.guard`). It reads the
   same and no longer matches. Traits, card names and deck names too wide for their box use a condensed alphabet in
   other such slots (`bfont.CONDENSED`; the texts: `cardlint.CONDENSED`), in every copy, so they still match each other. A
-  searched name inside them (Archer, Toma) keeps the normal letters. Signs have no condensed form. The slots exist only in
-  FONTDEFAULT, not in FONTSTORY2 (help and popup boxes).
+  searched name inside them (Archer, Toma) keeps the normal letters. Signs have no condensed form. Both fonts we redraw
+  have the slots.
+- **verified** (heap walk at the crash): a letter its font lacks is drawn as a 15 px box. `FONT TEXTRAMSET 'DECKNAME'
+  'NIMAGEDECKRIVAL'` (BATTLEEDITSTATUS.LUA, as a battle loads) draws the rival's deck name with FONTSTORY2 into a picture of
+  256 px without checking: while that font had no condensed letters, 27 such boxes ran over the heap and the battles against
+  rival 5 and super rival 2 crashed. `textboxes.py check` now refuses a letter missing from any font of its boxes.
 
 ## Scope of `script/` (decisions.md D10)
 `tools/extract.py` lists it: the BIN files of the limited menus, battle, deck edit, network and system; the Lua
@@ -75,8 +79,11 @@ FRP, GIM, GMO and AT3 files hold no text strings (kana byte runs in them are pix
 ## Text objects (`tools/drawlog.py`)
 - **verified** (RAM of nine scenes): a text given to a box is kept as NUL-ended UTF-16, decoded from cp932, `§` as a line feed,
   icons and color codes as the kanji of their codes. All of them sit in 0x08B48000-0x08DE4000.
-- Once drawn into its picture the object is freed and a pointer overwrites the first two letters; the rest stays readable
-  until the memory is used again. So a hit says "was given to a box", not "is on screen now".
+- Once drawn into its picture the object is freed. A short text's memory is used again within a few frames, so reading RAM at
+  each shot missed most labels.
+- **verified** (write breakpoint on an object, `jal` search): all text is converted by one function, 0x8835D5C in RAM (link
+  0x31D5C, a0 = the cp932 string, a1 = the UTF-16), called only from the object's setter 0x8835BA8. `drawlog.Run` stops there
+  and keeps the string. A hit says "was given to a box", not "is on screen now".
 
 ## Boxes (`tools/textboxes.py`, `docs/boxes.tsv`)
 - Every box is a FONTINFO record in a layout table (`tools/boxinfo.py` lists them): WIDTH, HEIGHT, glyph set, ALIGN, and

@@ -50,8 +50,11 @@ class Review(unittest.TestCase):
     def test_every_picture_and_logo_is_a_subject(self):
         found = review.pictures()
         drawn = {f"{s} {o}" for g in review.gfx.groups() for s, o, _ in review.gfx.group(g)}
-        self.assertEqual(set(found), drawn | {f"LOGO {n}" for n in review.logo_rows()}
-                         | {"SIGN MK_S11_104", "SIGN NA_W12_050", "SIGN SY_W08_050"})
+        import cardart
+        signs = {n for n in found if n.startswith("SIGN ")}
+        self.assertEqual(set(found) - signs, drawn | {f"LOGO {n}" for n in review.logo_rows()})
+        self.assertEqual(signs, {f"SIGN {n}" for n in cardart.SIGNS})
+        self.assertLessEqual({"SIGN MK_S11_104", "SIGN NA_W12_050", "SIGN SY_W08_050"}, signs)      # the survey's
 
     def test_new_text_on_an_example_card_needs_a_review(self):
         """The rules box of a card grows with its text and may cover the sign or the logo beside it."""
