@@ -9,6 +9,10 @@ carry the original art again (patchaudit.py fails it). Here the original deflate
 - empty blocks before that reopening put the copied bits back at their old position within a byte, so they are the same
   bytes as in the original and a patch can copy them.
 
+The game's inflater copies a stored block in a do-while loop (EBOOT 088AA2C8), so a stored block of length 0, which
+zlib writes at every flush, makes it run off the end of RAM: the game crashed at boot. None is ever written here; the
+empty blocks are Huffman blocks.
+
 The result is an ordinary gzip member. It depends only on (original member, new data), so build.py and writes.py get the
 same bytes. Entries whose length changed are compressed by gzip as before.
 
@@ -23,7 +27,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 CACHE = Path(__file__).resolve().parents[1] / "work/regzip"
-VERSION = b"2"
+VERSION = b"3"
 MERGE = 200         # compressed bytes of unchanged tokens not worth keeping: reopening a block costs about as much
 LEN_EXTRA = (0,) * 8 + (1,) * 4 + (2,) * 4 + (3,) * 4 + (4,) * 4 + (5,) * 4 + (0,)
 LEN_BASE = (3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258)
@@ -59,10 +63,10 @@ class Block:
         self.start, self.body, self.tokens, self.eob, self.end, self.raw = start, 0, [], 0, 0, None
 
 
-def parse(deflate):
-    """(blocks, the plain data) of a raw deflate stream."""
+def parse(deflate, history=b""):
+    """(blocks, the plain data) of a raw deflate stream whose matches may reach back into `history`."""
     src = deflate + bytes(8)
-    out, blocks, pos = bytearray(), [], 0
+    out, blocks, pos = bytearray(history), [], 0
 
     def peek(at):
         return int.from_bytes(src[at >> 3:(at >> 3) + 8], "little") >> (at & 7)
@@ -146,7 +150,7 @@ def parse(deflate):
                 out += (out[-back:] * (size // back + 1))[:size]
         b.end = pos
         blocks.append(b)
-    return blocks, bytes(out)
+    return blocks, bytes(out[len(history):])
 
 
 class Bits:
@@ -182,10 +186,29 @@ class Bits:
             self.held &= ~(1 << (at - len(self.out) * 8))
 
 
-def empty_stored(w):
+def stored_block(w, piece):
+    """A stored block, not final. Never an empty one: see the top."""
     w.put(0, 3)
     w.put(0, -len(w) % 8)
-    w.put(0xFFFF0000, 32)
+    w.put(len(piece) | (len(piece) ^ 0xFFFF) << 16, 32)
+    w.put(int.from_bytes(piece, "little"), len(piece) * 8)
+
+
+def splice(w, piece, history):
+    """Append `piece` compressed by zlib, its matches reaching back into `history`, at whatever bit w stands: zlib's
+    blocks one by one, none of them final."""
+    z = zlib.compressobj(9, zlib.DEFLATED, -15, 9, zlib.Z_DEFAULT_STRATEGY, history) if history \
+        else zlib.compressobj(9, zlib.DEFLATED, -15, 9)
+    comp = z.compress(piece) + z.flush()
+    for b in parse(comp, history)[0]:
+        if b.raw:
+            at, _, size = b.raw
+            if size:
+                stored_block(w, comp[at:at + size])
+        else:
+            flag = len(w)
+            w.copy(comp, b.start, b.end)
+            w.clear(flag)
 
 
 def empty_dynamic(w):
@@ -251,6 +274,9 @@ def pack(stored, data):
                           for c in blocks[n + 1:] if c.tokens or c.raw), len(old))
         if b.raw:
             at, out, size = b.raw
+            if not size:                    # an empty fixed block in its place, final or not as it was
+                w.put(deflate[b.start >> 3] >> (b.start & 7) & 1 | 0b010, 3), w.put(0, 7)
+                continue
             w.put(int.from_bytes(deflate[b.start >> 3:(b.start >> 3) + 1], "little") >> (b.start & 7) & 7, 3)
             w.put(0, -len(w) % 8)
             w.put(size | (size ^ 0xFFFF) << 16, 32)
@@ -269,12 +295,7 @@ def pack(stored, data):
             w.copy(deflate, done, bit)
             w.copy(deflate, b.eob, b.end)
             w.clear(flag)
-            if len(w) % 8:
-                empty_stored(w)
-            z = zlib.compressobj(9, zlib.DEFLATED, -15, 9, zlib.Z_DEFAULT_STRATEGY, data[max(0, at - 32768):at]) \
-                if at else zlib.compressobj(9, zlib.DEFLATED, -15, 9)
-            for byte in z.compress(data[at:stop]) + z.flush(zlib.Z_SYNC_FLUSH):
-                w.put(byte, 8)
+            splice(w, data[at:stop], data[max(0, at - 32768):at])
             align(w, (resume - (b.body - b.start)) % 8)
             flag = len(w)
             w.copy(deflate, b.start, b.body)

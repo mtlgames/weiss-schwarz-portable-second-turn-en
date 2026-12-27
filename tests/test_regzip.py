@@ -41,6 +41,8 @@ def test_unpacks_and_keeps_the_original_bytes(level, strategy):
     member = stored(old, level, strategy)
     got = regzip.pack(member, new)
     assert gzip.decompress(got) == new
+    empty = [b for b in regzip.parse(got[10:-8])[0] if b.raw and not b.raw[2]]
+    assert not empty        # the game's inflater never ends on one: the build crashed at boot
     seen = {member[i:i + 32] for i in range(len(member) - 31)}
     kept = sum(got[i:i + 32] in seen for i in range(0, len(got) - 31, 32)) / (len(got) // 32)
     assert kept > 0.9

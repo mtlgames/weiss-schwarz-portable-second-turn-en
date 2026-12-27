@@ -2,6 +2,8 @@
 
 - pipeline.md §Release: recompressing an edited gzip file turns all its unchanged art into new bytes, so the patch carries
   the original (patchaudit fails). Keep the original deflate tokens where the data did not change (`tools/regzip.py`).
+- platform-psp.md: this game's own inflater loops for ever on a stored block of length 0 (zlib's `Z_SYNC_FLUSH`): crash at
+  boot, while zlib, `check.py` and the patch audit all pass. Boot every change to the packer before committing it.
 - platform-psp.md: `gim.py`/`showgim.py` see only gzip-unpacked files; unpack the game's containers before `gim.py scan`.
 - platform-psp.md: `showgim.py` reads only `work/gim/`, whatever `--out` `gim.py scan` was given.
 - platform-psp.md: `gim.to_rgba` returns (w, h, list of RGBA row bytes), not nested pixel tuples.
