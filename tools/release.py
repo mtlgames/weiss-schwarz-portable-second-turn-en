@@ -31,7 +31,8 @@ WRITES = PY + ["tools/writes.py", "check", BUILT]
 STEPS = {
     "build": PY + ["build.py"],
     "tests": PY + ["tools/check.py"],
-    "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
+    "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke",
+                  "--timeout", "1800"],    # emulators run at idle priority: 443 s was too little on a busy machine
     "jp_left": WRITES,
     "textcover": PY + ["tools/tour.py", "check"],     # every tour ran on this build and showed every text
     "boxes": PY + ["tools/textboxes.py", "check"],

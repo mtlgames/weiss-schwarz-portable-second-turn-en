@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phases 0-7 done 2026-12-27, phase 8 on 2026-12-28; `docs/polish.md` is fully ticked.
+- **Phase:** 9. Release: done 2026-12-28, and with it every phase. `release/WeissSchwarzPortableSecondTurn_EN_v1.0.zip`
+  (not in git) is built and verified: patch re-applied to a clean dump, no original data in it. Published on GitHub as v1.0 (D22).
 - **Done:** all text a player of this disc can reach is in English. 5166 entries were checked: 4675 have English, 4011
   different pairs, all reviewed by codex (`tools/review.py`); of the 491 without, 476 are out of scope (D10) and 15 have no
   Japanese to translate.
@@ -29,11 +30,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   build. Six flags were ruled the game's own behaviour, each compared zoomed with the original
   (`work/qa/verdicts/ruled_r4.tsv`). Faults found and fixed at the end: Japanese left blurred behind the English on some
   cards, the Japanese logo in the save icons, a black line beside "Hand" in 9 battle skins (now tested).
-- **Next (phase 9):** write `tools/release.py` from the skill's `assets/release.py`; agent playtests on the release
-  candidate, with every report fixed or ruled in `docs/bugs.md`; the README (base ROM hashes, placeholders) and the 4
-  screenshots. Stop at a verified zip (D9). The QA records are in `work/qa/` (not in git): don't clean them before the
-  release. Any change to code, fonts or pictures makes the tour stale: `tour.py run` (25 minutes to 2 hours, goes on where it
-  stopped), then docs/re/scripts.md §Visual QA.
+- **Phase 9:** agent playtests of all modes, every report fixed or ruled (`docs/bugs.md`); the whole tour and its visual
+  review again on the released build (944 sheets, rulings in `work/qa/verdicts/ruled_r5.tsv`). Changed gzip files keep
+  the original's compressed bytes (`tools/regzip.py`, D20). **The game's inflater hangs on an empty stored block**: the
+  first version crashed at boot while `check.py` passed, because it boots nothing. Smoke-boot any change to the build.
+- **Next:** players' bug reports, and the owner's say on the points below. The QA records are in `work/qa/` (not in
+  git) and the release command needs them: clean only with the skill's `clean.py`, which keeps them. Any change to code, fonts or
+  pictures makes the tour stale: `tour.py run` (25 minutes to 2 hours), then docs/re/scripts.md §Visual QA. Not tested on
+  a real PSP.
 - **Tight boxes:** traits 88 px (five use condensed letters, as do some names: `cardlint.CONDENSED`, D15), battle key labels 80 px beside their icon, card names
   213 px in the battle side panel (D11: longer names are only cut there), deck names 159 px.
 - **Open bugs:** none.
@@ -41,6 +45,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - This ISO is the limited-edition disc: it needs the main game's save and only plays the limited modes. The whole
     main game, story included (~630k Japanese characters), is also on it but unreachable. Default: translate only what
     is reachable. Say if you want the story translated too (and whether the patch should unlock it).
+  - D20 (patch size limit 48 MB) and D21 (card copyright lines stay Japanese) are defaults too.
   - D11, D12, D17 and D18 in `docs/decisions.md` are defaults you may overrule. D17: the series logos are English now. D18:
     the Japanese writing inside card illustrations is English on 25 cards; the art of all 1232 was searched for it. What
     can't be read, or is cut off by a hand, a head or the edge, stays (the list is in D18).

@@ -16,7 +16,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Reach:    `python -X utf8 tools/reach.py check` (every message the limited modes can show has English; `list`)
 - Review:   `python -X utf8 tools/review.py run` (codex reads every text and picture without a current review; `list`, `rule ID "why"`, `check`; results in `script/review/`), `tools/samewords.py` (same rule, different words)
 - Graphics: `python -X utf8 tools/gfx.py view|draw|check` (`gfx/*.tsv`), `tools/cardart.py sheet OUT.png CARD...` (cards), `tools/artsheets.py` (search all card art for Japanese), `tools/rects.py` (strict look at the rects), `tools/pmf.py sheet OUT.png` (climax movies); docs/re/graphics.md
-- Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9, not written yet; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` -> release/*.zip (all gates, patch, audit; never publish without the user)
 - Archives: `python -X utf8 tools/brp.py x work/iso/PSP_GAME/USRDIR/FILES work/final` (after `tools/skill.py iso9660.py x rom/wsp2.iso work/iso`)
 - Formats:  `tools/unpack.py` (-> `work/unpacked/`), `luac.py`, `bintbl.py`, `bfont.py`, `gfxsheet.py`
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
