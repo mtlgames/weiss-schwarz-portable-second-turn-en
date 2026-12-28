@@ -19,7 +19,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Release:  `python -X utf8 tools/release.py --version X.Y [--force]` -> release/*.zip (all gates, patch, audit; never publish without the user)
 - Archives: `python -X utf8 tools/brp.py x work/iso/PSP_GAME/USRDIR/FILES work/final` (after `tools/skill.py iso9660.py x rom/wsp2.iso work/iso`)
 - Formats:  `tools/unpack.py` (-> `work/unpacked/`), `luac.py`, `bintbl.py`, `bfont.py`, `gfxsheet.py`
-- Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ISO: `rom/wsp2.iso` (renamed from `Weiss Schwarz Portable - Second Turn.iso`; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: PPSSPPHeadless QA fork qa-4, one install per machine in `%LOCALAPPDATA%\translate-retro-game\ppsspp-headless\` (`fetch_emu.py ppsspp-headless`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
