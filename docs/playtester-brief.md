@@ -61,7 +61,7 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   after the last page is a walk or a menu tap, so batch exactly as many taps as there are pages, or tap the hero.
   Tap-to-walk: short legs (a far tap past an obstacle does nothing), tap an NPC twice (walk there, then talk),
   rooms can scroll past the screen edge, and exits are often marked with arrows.
-- **Start:** `play.py SESSION --rom <ROM> --sav work/playtest/save --wait 900` (a save the game wrote itself). At the
+- **Start:** `play.py SESSION --rom <ROM> --sav work/saves/playtest/save --wait 900` (a save the game wrote itself). At the
   title press `start`; the system Load dialog opens: `circle` confirms, then `circle` again once it says "Load
   completed". In system dialogs `cross` is Back.
 - **Controls:** `circle` confirms, `cross` cancels; SELECT on the main menu saves. In battle: `circle` picks a card,
